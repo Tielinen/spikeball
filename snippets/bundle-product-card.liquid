@@ -1,0 +1,414 @@
+{% comment %}
+  Uso del snippet:
+  - Con producto:
+    {% render 'bundle-product-card',
+      product: all_products['titan-set'],
+      title: 'Titan Set',
+      description: 'High-performance training gear set.',
+      button_text: 'Buy Now',
+      show_add_to_cart: true,
+      show_link_button: true,
+      link_button_text: 'View Details',
+      link_button_url: '/products/titan-set'
+    %}
+  - Solo con imagen:
+    {% render 'custom-product-card',
+      image: 'custom-banner.jpg',
+      title: 'Special Offer',
+      description: 'Exclusive promotion — limited time only!',
+      button_text: 'Learn More',
+      show_add_to_cart: false,
+      show_link_button: true,
+      link_button_text: 'Shop Now',
+      link_button_url: '/collections/sale'
+    %}
+{% endcomment %}
+
+<style>
+.custom-product-card {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: none;
+}
+
+/* Imagen */
+.custom-product-card .image-row {
+  flex: 1;
+  width: 100%;
+  overflow: hidden;
+}
+
+.custom-product-card .image-row img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+/* Contenido */
+.custom-product-card .content-row {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background-color: #fff;
+  color: #000;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  text-align: left;
+  height: 250px;
+  justify-content: space-evenly;
+}
+
+/* Hover */
+.custom-product-card:hover .content-row {
+  background-color: #000;
+  color: #fff;
+}
+
+/* Título + Precio */
+.custom-product-card .title-price {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.custom-product-card:hover .title-price .title{
+  color: #FEE100 !important;
+}
+
+.custom-product-card .title-price .title {
+  font-size: 44px;
+  font-family: var(--g-font-UnitedSansReg-Heavy, 'UnitedSansReg-Heavy'), var(--g-font-heading, heading);
+  line-height: 1.1;
+  flex: 1;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+.custom-product-card .title-price .price {
+  font-size: 16px;
+  font-family: var(--g-font-UnitedSansReg-Heavy, 'UnitedSansReg-Heavy'), var(--g-font-heading, heading);
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* Descripción con scroll */
+.custom-product-card .description-container {
+  flex: 1;
+  overflow: hidden;
+  position: relative;
+}
+
+.custom-product-card .description {
+  font-size: 16px;
+  line-height: 1.4;
+  font-family: var(--g-font-Sailec, 'Sailec'), var(--g-font-body, body);
+  max-height: 68px; /* Aproximadamente 3 líneas de texto */
+  overflow-y: auto;
+  padding-right: 5px;
+  margin-right: -5px;
+}
+
+/* Scrollbar personalizada */
+.custom-product-card .description::-webkit-scrollbar {
+  width: 4px;
+}
+
+.custom-product-card .description::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-product-card .description::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 2px;
+}
+
+.custom-product-card:hover .description::-webkit-scrollbar-thumb {
+  background: #666;
+}
+
+.custom-product-card .description::-webkit-scrollbar-thumb:hover {
+  background: #999;
+}
+
+/* Para Firefox */
+.custom-product-card .description {
+  scrollbar-width: thin;
+  scrollbar-color: #ccc transparent;
+}
+
+.custom-product-card:hover .description {
+  scrollbar-color: #666 transparent;
+}
+
+/* Botones */
+.custom-product-card .btn-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: flex-start;
+}
+
+.custom-product-card .add-to-cart,
+.custom-product-card .link-button {
+  background-color: #FEE100;
+  color: #000;
+  border: none;
+  border-radius: 50px;
+  min-width: 250px !important;
+  max-width: 300px;
+  padding: 10px 0;
+  font-family: var(--g-font-Sailec, 'Sailec'), var(--g-font-body, body);
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  height: 50px;
+  text-align: center;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  min-width: 0;
+}
+
+.custom-product-card .add-to-cart:hover,
+.custom-product-card .link-button:hover {
+  background-color: #f5d800;
+}
+
+/* ========== RESPONSIVE ========== */
+
+
+/* Tablet (768px - 1024px) */
+@media screen and (max-width: 1024px) {
+  .custom-product-card .image-row img {
+    height: 250px;
+  }
+  
+  .custom-product-card .content-row {
+    height: auto;
+    min-height: 220px;
+    padding: 15px;
+    gap: 10px;
+  }
+  
+  .custom-product-card .title-price .title {
+    font-size: 36px;
+    line-height: 1.1;
+  }
+  
+  .custom-product-card .description {
+    font-size: 15px;
+    max-height: 60px; /* Aproximadamente 2-3 líneas */
+  }
+  
+  .custom-product-card .btn-container {
+    gap: 8px;
+  }
+  
+  .custom-product-card .add-to-cart,
+  .custom-product-card .link-button {
+    min-width: 200px !important;
+    max-width:300px;
+    height: 45px;
+    font-size: 15px;
+    flex: 1 1 calc(50% - 8px);
+  }
+}
+
+/* Mobile (480px - 767px) */
+@media screen and (max-width: 767px) {
+  .custom-product-card {
+    border-radius: 15px;
+  }
+  
+  .custom-product-card .image-row img {
+    height: 200px;
+  }
+  
+  .custom-product-card .content-row {
+    padding: 12px;
+    gap: 8px;
+    min-height: 200px;
+  }
+  
+  .custom-product-card .title-price {
+    flex-direction: column;
+    gap: 8px;
+    align-items: flex-start;
+    width:100%;
+  }
+  
+  .custom-product-card .title-price .title {
+    font-size: 28px;
+    line-height: 1.2;
+    width: 100%;
+  }
+  
+  .custom-product-card .title-price .price {
+    font-size: 14px;
+    align-self: flex-start;
+    width:100%;
+  }
+  
+  .custom-product-card .description {
+    font-size: 14px;
+    line-height: 1.3;
+    max-height: 52px; /* Aproximadamente 2 líneas */
+  }
+  
+  .custom-product-card .btn-container {
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+  }
+  
+  .custom-product-card .add-to-cart,
+  .custom-product-card .link-button {
+   min-width: 200px !important;
+   max-width:300px;
+    height: 44px;
+    font-size: 14px;
+    flex: none;
+  }
+}
+
+/* Mobile Pequeño (hasta 479px) */
+@media screen and (max-width: 479px) {
+  .custom-product-card .image-row img {
+    height: 180px;
+  }
+  
+  .custom-product-card .content-row {
+    padding: 10px;
+    min-height: 180px;
+  }
+  
+  .custom-product-card .title-price .title {
+    font-size: 24px;
+    flex-direction:column;
+  }
+  
+  .custom-product-card .description {
+    font-size: 13px;
+    max-height: 48px; /* Aproximadamente 2 líneas */
+  }
+  
+  .custom-product-card .add-to-cart,
+  .custom-product-card .link-button {
+    height: 42px;
+    font-size: 13px;
+    min-width:250px;
+  }
+}
+
+/* Ajustes para pantallas muy grandes */
+@media screen and (min-width: 1440px) {
+  .custom-product-card .image-row img {
+    height: 350px;
+  }
+  
+  .custom-product-card .content-row {
+    height: 280px;
+  }
+  
+  .custom-product-card .description {
+    max-height: 76px; /* Un poco más de espacio para texto */
+  }
+}
+
+/* Mejoras de accesibilidad y rendimiento */
+@media (prefers-reduced-motion: reduce) {
+  .custom-product-card .content-row {
+    transition: none;
+  }
+  
+  .custom-product-card .add-to-cart,
+  .custom-product-card .link-button {
+    transition: none;
+  }
+}
+
+/* Soporte para navegadores que no soportan flexbox gap */
+@supports not (gap: 10px) {
+  .custom-product-card .btn-container {
+    margin: -5px;
+  }
+  
+  .custom-product-card .btn-container > * {
+    margin: 5px;
+  }
+}
+</style>
+
+<div class="custom-product-card">
+  <!-- Imagen -->
+  <div class="image-row">
+    {% if product %}
+      <img src="{{ product.featured_image | image_url: width: 600 }}" alt="{{ product.title }}" loading="lazy">
+    {% elsif image %}
+      <img src="{{ image | asset_url }}" alt="{{ title }}" loading="lazy">
+    {% else %}
+      <img src="{{ 'placeholder-image.png' | asset_url }}" alt="{{ title }}" loading="lazy">
+    {% endif %}
+  </div>
+
+  <!-- Contenido -->
+  <div class="content-row">
+    <div class="title-price">
+      <span class="title">{{ title | default: product.title }}</span>
+      {% if product or price %}
+        <span class="price">
+          {% if product %}
+            {{ product.price | money }}
+          {% else %}
+            {{ price }}
+          {% endif %}
+        </span>
+      {% endif %}
+    </div>
+
+    <div class="description-container">
+      <p class="description">
+        {{ description | default: product.description | strip_html }}
+      </p>
+    </div>
+
+    <div class="btn-container">
+      {% if show_add_to_cart != false %}
+        {% if product %}
+          <form method="post" action="/cart/add">
+            <input type="hidden" name="id" value="{{ product.variants.first.id }}">
+            <button type="submit" class="add-to-cart">
+              {{ button_text | default: 'Add to Cart' }}
+            </button>
+          </form>
+        {% else %}
+          <button class="add-to-cart">
+            {{ button_text | default: 'Add to Cart' }}
+          </button>
+        {% endif %}
+      {% endif %}
+
+      {% if show_link_button %}
+        <a href="{{ link_button_url | default: '#' }}" class="link-button">
+          {{ link_button_text | default: 'Learn More' }}
+        </a>
+      {% endif %}
+    </div>
+  </div>
+</div>

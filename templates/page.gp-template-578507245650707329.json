@@ -1,0 +1,101 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "gp_section_578507245701038977": {
+      "settings": {
+        "checksum": "219796d87428248b6c55296fef299cde60cfa1a2c42d1434adac757db0ceeb4e_1_1_1_0__1",
+        "ggaFfc8s6o-_text": "The Set Your Crew's Been Waiting For"
+      },
+      "type": "gp-section-578507245701038977"
+    },
+    "gp_section_578507245701104513": {
+      "settings": {
+        "checksum": "67036882195112396bb23c0999276066abac234c44af6491f30995f92e66c7be_1_1_1_0__1",
+        "gghezoLt1Ay_text": "<p>WHAT THE PEOPLE ARE SAYING</p>",
+        "ggkjzP6YlYc_text": "<p>WHAT THE PEOPLE ARE SAYING</p>"
+      },
+      "type": "gp-section-578507245701104513"
+    },
+    "gp_section_578507245701170049": {
+      "settings": {
+        "checksum": "28ecc9a2e5f33a0b5060429466e039e07a5427e0077344cb58a4c89a9a96c713_1_1_1_0__1",
+        "gg952s5BNrn_text": "$159.00",
+        "ggLxfs2k4ny_label": "Secure Yours Now",
+        "ggPYqn7t_Qo_label": "Add to cart",
+        "ggPYqn7t_Qo_outOfStockLabel": "Out of stock",
+        "ggPYqn7t_Qo_unavailableLabel": "Unavailable",
+        "ggPYqn7t_Qo_variantSelectionRequiredMessage": "Please select a variant to add product to cart",
+        "ggkECLbkkOh_text": "Quantity"
+      },
+      "type": "gp-section-578507245701170049"
+    },
+    "gp_section_578507245701235585": {
+      "settings": {
+        "checksum": "eee3a85243c5774f7b4ac8296fb1f18a2767a98c8ff29799b73f8cebecfcf550_1_1_1_0__1",
+        "ggIwikhPZ0S_text": "<p>That wider rim is diesel, man. It doesn’t move. It’s like it’s weighted.</p>",
+        "ggkXf-1Qp4g_text": "<p>Effortless to assemble and fold up. I didn’t even realize the legs folded in - brilliant design.</p>",
+        "ggxZnjjasyC_text": "<p>This is so much better than the Pro set. Everything’s an upgrade - Looks, feel, gameplay.</p>"
+      },
+      "type": "gp-section-578507245701235585"
+    },
+    "gp_section_578507245701301121": {
+      "settings": {
+        "checksum": "0b0f375c6af6c4248c2c2478f7319e6c5d519c75af8b3cebdc99eb8464b4e94e_1_1_1_0__1",
+        "gg8hSSywvse_text": "<p>When we said engineered, we meant it. Each leg and rim piece clicks securely into place for durability you can trust.&nbsp;</p>",
+        "ggMf8c6TTdt_text": "<p>TITAN's new frame is stronger than before. No more adjusting the set between points, because TITAN was engineered to stay grounded.&nbsp;</p>",
+        "ggdRYf3dgN6_text": "<p>First of its kind, TITAN is equiped with more, stronger hooks for even more consistent net tension. More play + less tightening = MORE FUN!</p>",
+        "ggpEXlGwtQW_text": "<p>TITAN's new rim design has a triangular structure for increased stability, fewer rims, and the easiest and most satisfying set-up to date.&nbsp;</p>",
+        "ggqWMozBgf2_text": "<p>TITAN comes with 1 Pro ball and 1 all-new Atlas Ball. Engineered for competition, Atlas is 18% bigger for even more defensive touches.</p>",
+        "ggvvG8PWDq__text": "<p>TITAN may be bigger and better, but it's as portable as ever. Take your rallies anywhere with the new TITAN carry-bag.&nbsp;</p>"
+      },
+      "type": "gp-section-578507245701301121"
+    },
+    "gp_section_578507245701366657": {
+      "settings": {
+        "checksum": "03e3d7273fa1ac4df1c838db2503b1cd2e71245a2988a4041b1a026c4f7b0c96_1_1_1_0__1"
+      },
+      "type": "gp-section-578507245701366657"
+    },
+    "gp_section_578507245701432193": {
+      "settings": {
+        "checksum": "b791c2f8606de34daf140b95491620cb7dba34b4f79f7c70df4623fc8c696b2a_1_1_1_0__1",
+        "ggDci6JlLD0_text": "<p>Competitive athletes wanted something stronger, so we gave them a war machine.</p><p>&nbsp;</p><p>Sturdier rim. Locked-in legs. An all new Atlas ball for longer rallies.&nbsp;</p><p>&nbsp;</p><p>Engineered for champions, TITAN was made to stand its ground.<br>&nbsp;</p><p>Trust us. You’ve never played like this before.</p>"
+      },
+      "type": "gp-section-578507245701432193"
+    },
+    "gp_section_578507245701497729": {
+      "settings": {
+        "checksum": "1af70f33b5c67ed8c421d47e3b7b7afde42a311d0e8b2f1e5504ed41709a591c_1_1_1_0__1"
+      },
+      "type": "gp-section-578507245701497729"
+    },
+    "gp_section_578507245701563265": {
+      "settings": {
+        "checksum": "ba63735f737ce0ac0c275b03b5da63c99c21b91874ee0823503e2b50db5cfdb4_1_1_1_0__1",
+        "gg_o67KbYOE_text": "<p><strong>Introducing TITAN, a brutally strong set for those who&nbsp;</strong></p><p><strong>&nbsp;play hard and never make excuses.</strong></p>",
+        "ggkWsfv2cea_label": "<p>Get TITAN</p>",
+        "section_preload": "true"
+      },
+      "type": "gp-section-578507245701563265"
+    }
+  },
+  "order": [
+    "gp_section_578507245701563265",
+    "gp_section_578507245701432193",
+    "gp_section_578507245701038977",
+    "gp_section_578507245701301121",
+    "gp_section_578507245701366657",
+    "gp_section_578507245701170049",
+    "gp_section_578507245701104513",
+    "gp_section_578507245701235585",
+    "gp_section_578507245701497729"
+  ]
+}

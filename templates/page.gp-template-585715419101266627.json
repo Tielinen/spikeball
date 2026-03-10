@@ -1,0 +1,97 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "gp_section_585715419185152707": {
+      "settings": {
+        "checksum": "9a54928dc4bfcf44e265c48d0fbebdd8cfb544cfd68d8678fc5aa5c8f3ad3d2c_1_1_1_0__1",
+        "ggLf5aqZcGe_childItem_0": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod?</p>",
+        "ggLf5aqZcGe_childItem_1": "<p>Lorem ipsum dolor sit amet, consectetur?</p>",
+        "ggLf5aqZcGe_childItem_2": "<p>Lorem ipsum dolor sit amet, consectetur elit sed do eiusmod?</p>",
+        "ggLf5aqZcGe_childItem_3": "<p>Lorem ipsum dolor sit amet consectetur?</p>",
+        "ggLf5aqZcGe_childItem_4": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing sed do eiusmod?</p>",
+        "ggSQs_qr6zq_text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+        "ggSaqIemUeZ_text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+        "ggV7WinZc29_text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+        "ggVX6LXQeTu_text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+        "ggja7_rjP8j_text": "Frequently asked questions",
+        "ggmnjF0uxqF_text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
+      },
+      "type": "gp-section-585715419185152707"
+    },
+    "gp_section_585715419185218243": {
+      "settings": {
+        "checksum": "156b1e81c33bc58a2aa6b5458f163e81a28e976a1b0be8282fdcfdd949635b78_1_1_1_0__1",
+        "ggNz8W1EjQr_text": "HOW TO ENTER"
+      },
+      "type": "gp-section-585715419185218243"
+    },
+    "gp_section_585715419185283779": {
+      "settings": {
+        "checksum": "fe1be7407ea2018419f225a18aa7926a1efb46f3c3c4d45f30c73949c9ad3659_1_1_1_0__1"
+      },
+      "type": "gp-section-585715419185283779"
+    },
+    "gp_section_585715419185349315": {
+      "settings": {
+        "checksum": "f62f4174c036eb1b9859658fb7e127e31b0bf1864a3c85c387728c08373b6fcc_1_1_1_0__1"
+      },
+      "type": "gp-section-585715419185349315"
+    },
+    "gp_section_585715419185480387": {
+      "settings": {
+        "checksum": "8469aacb1facb26d413c8ebeb0518640e8260062ad0d3cf86bd366d92f2807cb_1_1_1_0__1",
+        "ggFbXRyP9dF_text": "<p>WIN THE ULTIMATE BACKYARD SETUP</p>",
+        "ggSOEsfnmgV_text": "<p>WIN THE ULTIMATE BACKYARD SETUP</p>",
+        "ggePmPTkGuE_text": "<p>WIN THE ULTIMATE BACKYARD SETUP</p>",
+        "ggmJ6aOjSxx_text": "<p>WIN THE ULTIMATE BACKYARD SETUP</p>"
+      },
+      "type": "gp-section-585715419185480387"
+    },
+    "gp_section_585715419185545923": {
+      "settings": {
+        "checksum": "1c98d0f815d8bfc75df66b5ebd9677f264b37f1b493ae56fe2a496681a26a270_1_1_1_0__1",
+        "ggZmLif7jTm_text": "<p>Spikeball already turned your backyard into <strong>the spot</strong>. Now we’re hooking up one lucky person with the chance to win a <strong>$100K</strong> <strong>backyard upgrade</strong> full of your favorite gear, or<span style=\"background-color:rgba(255,255,255,0.77);\"> </span><span style=\"background-color:rgba(255,255,255,0.77);color:#000000;\"><strong>$100K cash to spend </strong></span><span style=\"background-color:#000000;color:#000000;\"><strong>.</strong></span><span style=\"background-color:#000000;color:#FEE102;\"><strong>exactly how you want.&nbsp;</strong></span></p>",
+        "gg_mS_0FuOf_label": "<p>Enter Now</p>",
+        "ggzdsipUIee_label": "<p>Enter Now</p>",
+        "section_preload": "true"
+      },
+      "type": "gp-section-585715419185545923"
+    },
+    "gp_section_585715419185611459": {
+      "settings": {
+        "checksum": "7c7e3232d359d09704753f1484fd5f5f56f42a6d13538944950dc51a4d5e7ed6_1_1_1_0__1",
+        "ggC7fg1QC3H_text": "<p>Gear up at Spikeball.com and earn extra entries with certain sets and more.</p>",
+        "ggI2RFw1bPG_text": "<p>SHOP</p>",
+        "ggijzRACcYF_text": "<p>Enter for free and earn up to <strong>30 entries </strong>by subscribing to email and SMS updates.&nbsp;</p>",
+        "ggoSOUCSDO2_text": "<p>For every dollar you spend, you'll snag 1 entry. More entries means more chances to win.&nbsp;</p>",
+        "ggrERJT1jbD_text": "<p>Earn Entries</p>",
+        "ggx5PTOLY3n_text": "<p>SUBSCRIBE</p>"
+      },
+      "type": "gp-section-585715419185611459"
+    },
+    "gp_section_590802213933155158": {
+      "settings": {
+        "checksum": "cc21e893b78586442b07c08f35af0d1da6e891b42b9a80cab8f7760aad6e8798_1_1_1_0__1"
+      },
+      "type": "gp-section-590802213933155158"
+    }
+  },
+  "order": [
+    "gp_section_585715419185545923",
+    "gp_section_585715419185480387",
+    "gp_section_585715419185218243",
+    "gp_section_585715419185611459",
+    "gp_section_585715419185152707",
+    "gp_section_590802213933155158",
+    "gp_section_585715419185283779",
+    "gp_section_585715419185349315"
+  ]
+}

@@ -1,0 +1,236 @@
+{% comment %}
+  Snippet: add-bundle-btn
+  -----------------------
+  Logica mejorada:
+  1. Limpia espacios en blanco de los handles.
+  2. Solo agrega productos que existen Y tienen stock.
+  3. Usa 'selected_or_first_available_variant' para evitar errores de variantes.
+{% endcomment %}
+
+{% assign handles_array = handles | split: "," %}
+{% assign valid_items_count = 0 %}
+
+{%- comment -%} GENERACIÓN DEL JSON DE PRODUCTOS {%- endcomment -%}
+{% capture bundle_items_json %}
+[
+  {% for raw_handle in handles_array %}
+    {% assign clean_handle = raw_handle | strip %}
+    {% assign product_obj = all_products[clean_handle] %}
+
+    {%- comment -%} Verificar si el producto existe y está disponible {%- endcomment -%}
+    {% if product_obj != empty and product_obj.available %}
+      
+      {% assign target_variant = product_obj.selected_or_first_available_variant %}
+      
+      {% if target_variant.available %}
+        {% assign valid_items_count = valid_items_count | plus: 1 %}
+        {
+          "id": {{ target_variant.id }},
+          "quantity": 1,
+          "handle_debug": "{{ clean_handle }}" 
+        }{% unless forloop.last %},{% endunless %}
+      {% endif %}
+      
+    {% else %}
+      {%- comment -%} LOG DE ERROR SILENCIOSO EN EL HTML SI EL PRODUCTO NO EXISTE {%- endcomment -%}
+      {% endif %}
+  {% endfor %}
+]
+{% endcapture %}
+
+{%- comment -%} GENERAR ID ÚNICO PARA ESTE BOTÓN {%- endcomment -%}
+{% assign unique_suffix = "now" | date: "%N" %}
+{% assign unique_id = bundle_id | default: 'bundle' | append: '-' | append: unique_suffix %}
+
+<style>
+  /* Estilos del botón */
+  #container-{{ unique_id }} .bundle-cart-button {
+    padding: 15px 35px;
+    font-size: 18px;
+    font-weight: 600;
+    background: black;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    border: none;
+    transition: all 0.3s ease;
+    margin: 20px 0;
+    width: 100%; /* Opcional: ancho completo en móvil */
+    max-width: 400px;
+  }
+  
+  #container-{{ unique_id }} .bundle-cart-button:hover {
+    background: #333;
+    transform: translateY(-2px);
+  }
+  
+  #container-{{ unique_id }} .bundle-cart-button:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+    transform: none;
+    opacity: 0.7;
+  }
+  
+  /* Spinner de carga */
+  #container-{{ unique_id }} .bundle-cart-button.loading {
+    color: transparent;
+    position: relative;
+  }
+  
+  #container-{{ unique_id }} .bundle-cart-button.loading::after {
+    content: "";
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    top: 50%;
+    left: 50%;
+    margin-left: -10px;
+    margin-top: -10px;
+    border: 2px solid #ffffff;
+    border-radius: 50%;
+    border-top-color: transparent;
+    animation: spin 1s ease-in-out infinite;
+  }
+  
+  @keyframes spin { to { transform: rotate(360deg); } }
+  
+  /* Mensajes */
+  #container-{{ unique_id }} .bundle-message {
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 4px;
+    text-align: center;
+    font-size: 14px;
+    display: none;
+  }
+  
+  #container-{{ unique_id }} .bundle-message.success {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+  }
+  
+  #container-{{ unique_id }} .bundle-message.error {
+    background: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+  }
+</style>
+
+<div class="bundle-cart-container" 
+     id="container-{{ unique_id }}" 
+     data-bundle-items='{{ bundle_items_json }}'>
+     
+  <button 
+    class="bundle-cart-button {{ button_class }}" 
+    id="btn-{{ unique_id }}"
+    style="{{ button_style }}"
+    {% if valid_items_count == 0 %}disabled{% endif %}
+  >
+    {{ button_text | default: "Add Bundle to Cart" }}
+    {% if valid_items_count == 0 %} (Products not available){% endif %}
+  </button>
+  
+  <div class="bundle-message" id="msg-{{ unique_id }}"></div>
+</div>
+
+<script>
+(function() {
+  const containerId = "container-{{ unique_id }}";
+  const container = document.getElementById(containerId);
+  
+  if (!container) return;
+
+  const button = container.querySelector('.bundle-cart-button');
+  const message = container.querySelector('.bundle-message');
+  
+  // 1. Obtener y limpiar el JSON
+  // El replace limpia comas extra que Liquid pueda haber dejado si hubo elementos vacíos
+  let rawJson = container.getAttribute('data-bundle-items');
+  // Limpieza basica de JSON malformado por comas extras al final
+  rawJson = rawJson.replace(/,\s*]/, "]"); 
+  
+  let bundleItems = [];
+  try {
+    bundleItems = JSON.parse(rawJson);
+  } catch (e) {
+    console.error("Error parseando JSON del bundle:", e);
+  }
+
+  function showMessage(text, type) {
+    message.textContent = text;
+    message.className = `bundle-message ${type}`;
+    message.style.display = 'block';
+  }
+
+  button.addEventListener("click", function (e) {
+    e.preventDefault(); // Prevenir cualquier comportamiento nativo extraño
+
+    console.log("--- INTENTO DE AÑADIR BUNDLE ---");
+    console.log("Items detectados:", bundleItems);
+
+    // UI Loading
+    button.classList.add('loading');
+    button.disabled = true;
+    message.style.display = 'none';
+
+    // Validación
+    if (!bundleItems || bundleItems.length === 0) {
+      console.warn("Array de items vacío. Revisa los handles en el Liquid.");
+      showMessage('Error: No se encontraron productos válidos para este bundle.', 'error');
+      button.classList.remove('loading');
+      button.disabled = false;
+      return;
+    }
+
+    // Construir FormData estricto para Shopify
+    // Eliminamos propiedades extra como 'handle_debug' antes de enviar
+    const itemsToSend = bundleItems.map(item => ({
+      id: parseInt(item.id),
+      quantity: parseInt(item.quantity)
+    }));
+
+    const formData = {
+      items: itemsToSend
+    };
+
+    console.log("Enviando a Shopify:", formData);
+
+    // Fetch a Shopify
+    fetch(window.Shopify.routes.root + 'cart/add.js', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'Accept': 'application/json'
+      },
+      body: JSON.stringify(formData)
+    })
+    .then(response => {
+      return response.json().then(data => {
+        if (response.ok) {
+          return data;
+        } else {
+          // Si Shopify da error (ej: no stock suficiente), lanzamos excepción con el mensaje
+          throw new Error(data.description || data.message || "Error desconocido de Shopify");
+        }
+      });
+    })
+    .then(data => {
+      console.log("✅ Éxito Shopify:", data);
+      showMessage('¡Bundle added to cart!', 'success');
+      
+      // Redirigir
+      setTimeout(() => {
+        window.location.href = '/cart';
+      }, 500); // Reducido a 0.5s para ser más rápido
+    })
+    .catch((error) => {
+      console.error('❌ Error en la petición:', error);
+      showMessage('There was an error adding: ' + error.message, 'error');
+      button.classList.remove('loading');
+      button.disabled = false;
+    });
+  });
+
+})();
+</script>

@@ -1,0 +1,57 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "header-group.json",
+  "context": {
+    "market": "us"
+  },
+  "sections": {
+    "custom_liquid_PCxWJ": {
+      "type": "custom-liquid",
+      "disabled": false,
+      "settings": {
+        "liquid": "<style>\n  /* Center the button in the images-with-text section */\n  #template--20659910115525__images_with_text_9P8rk .button-wrapper,\n  #template--20659910115525__images_with_text_9P8rk [data-block-type=\"button\"] {\n    display: flex;\n    justify-content: center;\n    margin: 0 auto;\n  }\n  \n  /* Ensure text blocks remain left-aligned */\n  #template--20659910115525__images_with_text_9P8rk [data-block-type=\"text\"],\n  #template--20659910115525__images_with_text_9P8rk [data-block-type=\"heading\"] {\n    text-align: left;\n  }\n</style>",
+        "header-80513e61a0ab27f881cc8195c15e2970": null,
+        "color_text": "",
+        "color_background": "",
+        "gradient_background": "",
+        "color_button_text": "",
+        "color_button_background": "",
+        "color_button_gradient": "",
+        "header-7d456bb115dbcfa0841dc3c9ecdb043a": null,
+        "padding_top": 4,
+        "padding_bottom": 4,
+        "divider": false,
+        "narrow": false,
+        "rounded": false
+      },
+      "blocks": {},
+      "block_order": [],
+      "name": "t:sections.custom-liquid.presets.name"
+    },
+    "announcement-bar": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {
+        "announcement-1": {
+          "disabled": false,
+          "settings": {
+            "text": "Take 20% Off at Checkout: No Code Needed"
+          }
+        }
+      }
+    }
+  },
+  "order": [
+    "announcement-bar",
+    "header",
+    "custom_liquid_PCxWJ"
+  ]
+}

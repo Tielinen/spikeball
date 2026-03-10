@@ -1,0 +1,45 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "header-group.json",
+  "context": {
+    "market": "europe"
+  },
+  "sections": {
+    "custom_liquid_UCyX8": {
+      "type": "custom-liquid",
+      "disabled": false,
+      "settings": {
+        "liquid": "<style>\n.easylockdown-content #shopify-section-sections--18748691349701__announcement-bar {display: none;}\n.easylockdown-content #shopify-section-sections--18748691349701__header {display: none;}\n</style>\n\n<style>\n  /* CSS específico para Spikepong */\n  {% if product.handle == 'spikepong' %}\n  #Inventory-template--20262367199429__main-product-8449435173061,#ProductInfo-template--20262367199429__main-product-8449435173061 > div.product__text.first > div,#ProductInfo-template--20274138087621__main-product-8449435173061 > div.product__text.rte.text-base > p:nth-child(2){\ndisplay:none !important;\n}\n  {% endif %}\n\n  {% if product.handle == 'spikepong' %}\n    {% if request.path contains '/en-eu/products/spikepong' or \n          request.path contains '/fr-eu/products/spikepong' or \n          request.path contains '/de-eu/products/spikepong' or \n          request.path contains '/es-eu/products/spikepong' or \n          request.path contains '/it-eu/products/spikepong' or \n          request.path contains '/nl-eu/products/spikepong' or \n          request.path contains '/pt-eu/products/spikepong' or \n          request.path contains '/pl-eu/products/spikepong' or \n          request.path contains '/sv-eu/products/spikepong' or \n          request.path contains '/da-eu/products/spikepong' or \n          request.path contains '/fi-eu/products/spikepong' or \n          request.path contains '/no-eu/products/spikepong' %}\n      .red-text,#ProductInfo-template--20274138087621__main-product-8449435173061 > div.product__text.rte.text-base > p:nth-child(2),#ProductInfo-template--20274138087621__main-product-8449435173061 > div.product__text.rte.text-base > p:nth-child(3),#ProductInfo-template--20274138087621__main-product-8449435173061 > div.product__text.rte.text-base > p:nth-child(10) > span,#ProductInfo-template--20274138087621__main-product-8449435173061 > div.product__text.rte.text-base > p:nth-child(11),#ProductInfo-template--20394601382085__main-product-8449435173061 > div.product__text.rte.text-base > p:nth-child(13) {\n        display: none !important;\n      }\n    {% endif %}\n  {% endif %}\n</style>",
+        "header-d196f6ed424f256413d7f486508f170f": null,
+        "color_text": "",
+        "color_background": "",
+        "gradient_background": "",
+        "color_button_text": "",
+        "color_button_background": "",
+        "color_button_gradient": "",
+        "header-b2f7d143071b797380687ea6e185454c": null,
+        "padding_top": 4,
+        "padding_bottom": 4,
+        "divider": false,
+        "narrow": false,
+        "rounded": false
+      },
+      "blocks": {},
+      "block_order": [],
+      "name": "t:sections.custom-liquid.presets.name"
+    }
+  },
+  "order": [
+    "announcement-bar",
+    "header",
+    "custom_liquid_UCyX8"
+  ]
+}

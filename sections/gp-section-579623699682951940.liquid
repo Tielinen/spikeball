@@ -1,0 +1,406 @@
+
+
+<style>.gps-579623699682951940 .gp-relative{position:relative}.gps-579623699682951940 .gp-mx-auto{margin-left:auto;margin-right:auto}.gps-579623699682951940 .gp-mb-0{margin-bottom:0}.gps-579623699682951940 .gp-flex{display:flex}.gps-579623699682951940 .gp-inline-flex{display:inline-flex}.gps-579623699682951940 .gp-grid{display:grid}.gps-579623699682951940 .\!gp-hidden{display:none!important}.gps-579623699682951940 .gp-hidden{display:none}.gps-579623699682951940 .gp-h-full{height:100%}.gps-579623699682951940 .gp-w-max{width:-moz-max-content;width:max-content}.gps-579623699682951940 .gp-min-w-max{min-width:-moz-max-content;min-width:max-content}.gps-579623699682951940 .\!gp-max-w-max{max-width:-moz-max-content!important;max-width:max-content!important}.gps-579623699682951940 .gp-max-w-full{max-width:100%}.gps-579623699682951940 .gp-flex-1{flex:1 1 0%}.gps-579623699682951940 .gp-grid-rows-\[1fr\]{grid-template-rows:1fr}.gps-579623699682951940 .gp-flex-col{flex-direction:column}.gps-579623699682951940 .gp-flex-wrap{flex-wrap:wrap}.gps-579623699682951940 .gp-items-center{align-items:center}.gps-579623699682951940 .gp-justify-center{justify-content:center}.gps-579623699682951940 .gp-overflow-hidden{overflow:hidden}.gps-579623699682951940 .gp-break-words{overflow-wrap:break-word}.gps-579623699682951940 .gp-text-center{text-align:center}.gps-579623699682951940 .gp-text-g-text-2{color:var(--g-c-text-2)}.gps-579623699682951940 .gp-text-g-text-3{color:var(--g-c-text-3)}.gps-579623699682951940 .gp-no-underline{text-decoration-line:none}.gps-579623699682951940 .gp-transition-colors{transition-duration:.15s;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1)}.gps-579623699682951940 .gp-duration-200{transition-duration:.2s}.gps-579623699682951940 .gp-ease-in-out{transition-timing-function:cubic-bezier(.4,0,.2,1)}.gps-579623699682951940 .disabled\:gp-btn-disabled:disabled{cursor:default}.gps-579623699682951940 .disabled\:gp-opacity-30:disabled{opacity:.3}.gps-579623699682951940 .gp-group\/button:active .group-active\/button\:\!gp-text-inherit{color:inherit!important}.gps-579623699682951940 .gp-group[data-state=loading] .group-data-\[state\=loading\]\:gp-invisible{visibility:hidden}@media (max-width:1024px){.gps-579623699682951940 .tablet\:\!gp-hidden{display:none!important}.gps-579623699682951940 .tablet\:gp-hidden{display:none}}@media (max-width:767px){.gps-579623699682951940 .mobile\:\!gp-hidden{display:none!important}.gps-579623699682951940 .mobile\:gp-hidden{display:none}}.gps-579623699682951940 .\[\&_\*\]\:gp-max-w-full *{max-width:100%}.gps-579623699682951940 .\[\&_p\]\:gp-whitespace-pre-line p{white-space:pre-line}</style>
+
+
+    
+
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+
+    
+        <section
+          class="gp-mx-auto gp-max-w-full [&_*]:gp-max-w-full {% if section.settings.section_preload == "false" %}gps-lazy {% endif %}"
+          style="--w:100%;--w-tablet:calc(var(--g-ct-w, 100%) + 2 * var(--g-ct-p, 15px));--w-mobile:calc(var(--g-ct-w, 100%) + 2 * var(--g-ct-p, 15px));--pl:none;--pl-tablet:none;--pl-mobile:none;--pr:none;--pr-tablet:none;--pr-mobile:none"
+        >
+          
+    <gp-row gp-data='{"background":{"desktop":{"attachment":"scroll","color":"transparent","image":{"height":0,"src":"","width":0},"position":{"x":50,"y":50},"repeat":"no-repeat","size":"cover","type":"color"}},"uid":"grzzAl2t9F"}' data-id="grzzAl2t9F" id="grzzAl2t9F" data-same-height-subgrid-container class="grzzAl2t9F gp-relative gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]" style="--blockPadding:base;--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--pageType:GP_STATIC;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--pt:var(--g-s-2xl);--pb:var(--g-s-2xl);--pt-mobile:var(--g-s-l);--pl-mobile:var(--g-s-l);--pb-mobile:var(--g-s-l);--pr-mobile:var(--g-s-l);--cg:16px;--rg:0px;--gtc:minmax(0, 12fr);--w:100%;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;--pc:start">
+      
+
+      <div
+      data-same-height-display-contents
+      style="--jc:start"
+      class="gT9Y_mhOTa gp-relative gp-flex gp-flex-col"
+    >
+      
+    
+
+    
+
+    
+    <gp-row gp-data='{"background":{"desktop":{"attachment":"scroll","color":"#FEE102","image":{"height":0,"src":"","width":0},"position":{"x":50,"y":50},"preload":false,"repeat":"no-repeat","size":"cover","type":"color"}},"uid":"gqDdjYmEqY"}' data-id="gqDdjYmEqY" id="gqDdjYmEqY" data-same-height-subgrid-container class="gqDdjYmEqY gp-relative gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]" style="--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--pageType:GP_STATIC;--bblr:20px;--bbrr:20px;--btlr:20px;--btrr:20px;--mb:16px;--pt:var(--g-s-3xl);--pl:var(--g-s-2xl);--pb:var(--g-s-3xl);--pr:var(--g-s-2xl);--mb-mobile:16px;--pt-mobile:var(--g-s-3xl);--pl-mobile:var(--g-s-2xl);--pb-mobile:var(--g-s-3xl);--pr-mobile:var(--g-s-2xl);--mb-tablet:16px;--pt-tablet:var(--g-s-3xl);--pl-tablet:var(--g-s-2xl);--pb-tablet:var(--g-s-3xl);--pr-tablet:var(--g-s-2xl);--cg:16px;--rg:0px;--gtc:minmax(0, 12fr);--w:var(--g-ct-w, 1200px);--h:auto;--bgc:#FEE102;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;--pc:start">
+      
+
+      <div
+      data-same-height-display-contents
+      style="--jc:start"
+      class="geib-8A0RY gp-relative gp-flex gp-flex-col"
+    >
+      
+    
+
+    
+
+    
+    <gp-row gp-data='{"uid":"gmbmmvptP6"}' data-id="gmbmmvptP6" id="gmbmmvptP6" data-same-height-subgrid-container class="gmbmmvptP6 gp-relative gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]" style="--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--pageType:GP_STATIC;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--mb:var(--g-s-2xl);--pt:0px;--pl:0px;--pb:0px;--pr:0px;--mb-mobile:var(--g-s-2xl);--pt-mobile:0px;--pl-mobile:0px;--pb-mobile:0px;--pr-mobile:0px;--mb-tablet:var(--g-s-2xl);--pt-tablet:0px;--pl-tablet:0px;--pb-tablet:0px;--pr-tablet:0px;--cg:16px;--rg:16px;--rg-tablet:16px;--rg-mobile:16px;--gtc:minmax(0, 4fr) minmax(0, 6fr) minmax(0, 2fr);--gtc-mobile:minmax(0, 12fr);--w:var(--g-ct-w, 1200px);--h:auto;--pc:start">
+      
+
+      <div
+      data-same-height-display-contents
+      style="--jc:center"
+      class="gzye6l4mf9 gp-relative gp-flex gp-flex-col"
+    >
+      
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gOM905Lkcb"
+        class="gOM905Lkcb"
+        style="--ta:left;--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--pageType:GP_STATIC;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--dynamic-source-color:#F4F4F4"
+        data-test-force-publish="1755297095736"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--b:none;--bc:#121212;--bw:1px 1px 1px 1px;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--shadow:none;--ts:none;--ta:left;--ta-mobile:center;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--ff:var(--g-font-UnitedSansReg-Heavy, 'UnitedSansReg-Heavy'), var(--g-font-body, body);--weight:400;--size:48px;--size-tablet:48px;--size-mobile:20px;--lh:100%;--lh-tablet:180%;--lh-mobile:180%;--c:#000000;--tt:none;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden;--tdl:"
+        >
+          {{ section.settings.ggOM905Lkcb_text | replace: '$locationOrigin', locationOrigin }}
+        </div>
+      </div>
+    </div>
+    
+    </div><div
+      data-same-height-display-contents
+      style="--jc:center"
+      class="gcuKWSLPOI gp-relative gp-flex gp-flex-col"
+    >
+      <div gp-el-wrapper style="--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--pageType:GP_STATIC;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px" class="gN3jHwmUu0 ">
+      
+    {%- liquid
+      assign standardEndDate = 1759241345995
+      assign typeCountdown = "standard"
+      assign autoHideWhenTimeout = false
+      assign current_time = 'now' | date: '%s' | times: 1000
+
+    -%}
+   {% if standardEndDate == nil or current_time <= standardEndDate or typeCountdown != "standard" or autoHideWhenTimeout != true %}
+      <gp-countdown-timer
+        data-id="gN3jHwmUu0"
+        gp-href
+        class="gp-flex"
+        style="--jc:center"
+        gp-data='{"autoHideWhenTimeout":false,"behaviour":"standard","dateStandard":"2025-09-30T10:09:05.995Z","dayLabel":"Days","enableDay":true,"enableHour":true,"enableMinute":true,"enableSecond":true,"enableWeek":false,"hourLabel":"Hrs","loopAfterFinish":true,"minuteLabel":"Mins","redirectUrl":{"link":"","target":"_self","type":"stay-on-page"},"secondLabel":"Secs","timeZone":"UTC-4","timerDaily":{"format":"am","hours":10,"mins":0},"timerEverygreen":{"days":0,"endTime":1755004145996,"hours":3,"mins":0,"startTime":1754993345996},"translate":"dayLabel,hourLabel,minuteLabel,secondLabel,weekLabel","weekLabel":"Week","uid":"gN3jHwmUu0","builderData":{"advanced":{"border":{"desktop":{"normal":{"border":"none","borderType":"none","borderWidth":"1px","color":"line-3","isCustom":true,"width":"1px 1px 1px 1px"}}},"boxShadow":{"desktop":{"normal":{}}},"d":{"desktop":true,"mobile":true,"tablet":true},"hasBoxShadow":{"desktop":{"normal":false}},"op":{"desktop":"100%"},"pageType":"GP_STATIC","rounded":{"desktop":{"normal":{"bblr":"0px","bbrr":"0px","btlr":"0px","btrr":"0px","radiusType":"none"}}},"spacing-setting":{"desktop":{"margin":{"bottom":0}}}},"label":"Countdown Timer","settings":{"autoHideWhenTimeout":false,"behaviour":"standard","dateStandard":"2025-09-30T10:09:05.995Z","dayLabel":"Days","enableDay":true,"enableHour":true,"enableMinute":true,"enableSecond":true,"enableWeek":false,"hourLabel":"Hrs","loopAfterFinish":true,"minuteLabel":"Mins","redirectUrl":{"link":"","target":"_self","type":"stay-on-page"},"secondLabel":"Secs","timeZone":"UTC-4","timerDaily":{"format":"am","hours":10,"mins":0},"timerEverygreen":{"days":0,"endTime":1755004145996,"hours":3,"mins":0,"startTime":1754993345996},"translate":"dayLabel,hourLabel,minuteLabel,secondLabel,weekLabel","weekLabel":"Week"},"styles":{"backgroundItemColor":"rgba(243, 243, 243, 0)","borderState":{"normal":{"border":"none","borderType":"none","borderWidth":"1px","isCustom":false,"width":"1px 1px 1px 1px"}},"colorLabel":"text-2","colorNumber":"text-2","enableLabelTextStyle":true,"horizontalGap":"16px","itemPadding":{"desktop":{"bottom":"8px","left":"8px","link":false,"right":"8px","top":"8px"}},"labelTypo":{"attrs":{"color":"#000000"},"custom":{"fontFamily":{"type":"custom","value":"Sailec Light"},"fontSize":{"desktop":"18px","mobile":"12px","tablet":"14px"},"fontWeight":"400","hasShadowText":false,"lineHeight":{"desktop":"180%","mobile":"180%","tablet":"180%"},"textShadow":{"angle":37,"blur":"2px","color":"rgba(0, 0, 0, 0.6)","distance":"4px","enable":false,"type":"custom"}},"latestUpdate":"fontSize","type":"paragraph-2"},"numTypo":{"attrs":{"bold":true,"color":"#000000"},"custom":{"fontFamily":{"type":"custom","value":"UnitedSansReg-Heavy"},"fontSize":{"desktop":"25px","mobile":"16px","tablet":"18px"},"fontWeight":"400","hasShadowText":false,"lineHeight":{"desktop":"130%","mobile":"130%","tablet":"130%"},"textShadow":{"angle":37,"blur":"2px","color":"rgba(0, 0, 0, 0.6)","distance":"4px","enable":false,"type":"custom"}},"latestUpdate":"color","type":"subheading-2"},"padding":{"desktop":{"padding":{"bottom":"12px","left":"24px","right":"24px","top":"12px","type":"custom"}}},"roundedState":{"normal":{"bblr":"8px","bbrr":"8px","btlr":"8px","btrr":"8px","radiusType":"rounded"}},"textAlign":{"desktop":"center"},"verticalGap":"4px"},"tag":"Countdown","uid":"gN3jHwmUu0","childrens":[],"type":"component"}}'>
+        <div id="section-countdown" class="gp-flex gp-flex-wrap gp-w-max gp-relative" style="gap:16px;--jc:center">
+          
+          
+          
+    <div style="--pl:8px;--pr:8px;--pt:8px;--pb:8px;--bs:none;--bw:1px 1px 1px 1px;--bblr:8px;--bbrr:8px;--btlr:8px;--btrr:8px;--hvr-bblr:8px;--hvr-bbrr:8px;--hvr-btlr:8px;--hvr-btrr:8px;--focus-bblr:8px;--focus-bbrr:8px;--focus-btlr:8px;--focus-btrr:8px;-undefined-bblr:8px;-undefined-bbrr:8px;-undefined-btlr:8px;-undefined-btrr:8px;--bg:rgba(243, 243, 243, 0)" class="gp-flex-1 gp-text-center gp-min-w-max !gp-max-w-max">
+    
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gN3jHwmUu0-text" id="day"
+        class="gN3jHwmUu0"
+        style="--mb:4px;--c:var(--g-c-text-2, text-2);--dynamic-source-color:#F4F4F4"
+        data-test-force-publish="1755297095738"
+      >
+      <div  >
+        <div
+          data-gp-text
+          class="gp-countdown-number gp-text-g-text-2  gp-text-instant"
+          style="--w:100%;--tdt:auto;--ts:none;--ff:var(--g-font-UnitedSansReg-Heavy, 'UnitedSansReg-Heavy'), var(--g-font-heading, heading);--size:25px;--size-tablet:18px;--size-mobile:16px;--lh:130%;--lh-tablet:130%;--lh-mobile:130%;--weight:bold;--c:#000000;word-break:break-word;overflow:hidden;--tdl:"
+        >
+          00
+        </div>
+      </div>
+    </div>
+    
+    
+         
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gN3jHwmUu0-text"
+        class="gN3jHwmUu0"
+        style="--c:var(--g-c-text-2, text-2);--dynamic-source-color:#F4F4F4"
+        data-test-force-publish="1755297095745"
+      >
+      <div  >
+        <div
+          data-gp-text
+          class=" gp-text-g-text-2  gp-text-instant"
+          style="--w:100%;--tdt:auto;--ts:none;--ff:var(--g-font-Sailec-Light, 'Sailec Light'), var(--g-font-body, body);--weight:400;--size:18px;--size-tablet:14px;--size-mobile:12px;--lh:180%;--lh-tablet:180%;--lh-mobile:180%;--c:#000000;word-break:break-word;overflow:hidden;--tdl:"
+        >
+          {{ section.settings.ggN3jHwmUu0_dayLabel }}
+        </div>
+      </div>
+    </div>
+    
+    
+    </div>
+    
+          
+    <div style="--pl:8px;--pr:8px;--pt:8px;--pb:8px;--bs:none;--bw:1px 1px 1px 1px;--bblr:8px;--bbrr:8px;--btlr:8px;--btrr:8px;--hvr-bblr:8px;--hvr-bbrr:8px;--hvr-btlr:8px;--hvr-btrr:8px;--focus-bblr:8px;--focus-bbrr:8px;--focus-btlr:8px;--focus-btrr:8px;-undefined-bblr:8px;-undefined-bbrr:8px;-undefined-btlr:8px;-undefined-btrr:8px;--bg:rgba(243, 243, 243, 0)" class="gp-flex-1 gp-text-center gp-min-w-max !gp-max-w-max">
+    
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gN3jHwmUu0-text" id="hour"
+        class="gN3jHwmUu0"
+        style="--mb:4px;--c:var(--g-c-text-2, text-2);--dynamic-source-color:#F4F4F4"
+        data-test-force-publish="1755297095745"
+      >
+      <div  >
+        <div
+          data-gp-text
+          class="gp-countdown-number gp-text-g-text-2  gp-text-instant"
+          style="--w:100%;--tdt:auto;--ts:none;--ff:var(--g-font-UnitedSansReg-Heavy, 'UnitedSansReg-Heavy'), var(--g-font-heading, heading);--size:25px;--size-tablet:18px;--size-mobile:16px;--lh:130%;--lh-tablet:130%;--lh-mobile:130%;--weight:bold;--c:#000000;word-break:break-word;overflow:hidden;--tdl:"
+        >
+          00
+        </div>
+      </div>
+    </div>
+    
+    
+         
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gN3jHwmUu0-text"
+        class="gN3jHwmUu0"
+        style="--c:var(--g-c-text-2, text-2);--dynamic-source-color:#F4F4F4"
+        data-test-force-publish="1755297095745"
+      >
+      <div  >
+        <div
+          data-gp-text
+          class=" gp-text-g-text-2  gp-text-instant"
+          style="--w:100%;--tdt:auto;--ts:none;--ff:var(--g-font-Sailec-Light, 'Sailec Light'), var(--g-font-body, body);--weight:400;--size:18px;--size-tablet:14px;--size-mobile:12px;--lh:180%;--lh-tablet:180%;--lh-mobile:180%;--c:#000000;word-break:break-word;overflow:hidden;--tdl:"
+        >
+          {{ section.settings.ggN3jHwmUu0_hourLabel }}
+        </div>
+      </div>
+    </div>
+    
+    
+    </div>
+    
+          
+    <div style="--pl:8px;--pr:8px;--pt:8px;--pb:8px;--bs:none;--bw:1px 1px 1px 1px;--bblr:8px;--bbrr:8px;--btlr:8px;--btrr:8px;--hvr-bblr:8px;--hvr-bbrr:8px;--hvr-btlr:8px;--hvr-btrr:8px;--focus-bblr:8px;--focus-bbrr:8px;--focus-btlr:8px;--focus-btrr:8px;-undefined-bblr:8px;-undefined-bbrr:8px;-undefined-btlr:8px;-undefined-btrr:8px;--bg:rgba(243, 243, 243, 0)" class="gp-flex-1 gp-text-center gp-min-w-max !gp-max-w-max">
+    
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gN3jHwmUu0-text" id="minute"
+        class="gN3jHwmUu0"
+        style="--mb:4px;--c:var(--g-c-text-2, text-2);--dynamic-source-color:#F4F4F4"
+        data-test-force-publish="1755297095745"
+      >
+      <div  >
+        <div
+          data-gp-text
+          class="gp-countdown-number gp-text-g-text-2  gp-text-instant"
+          style="--w:100%;--tdt:auto;--ts:none;--ff:var(--g-font-UnitedSansReg-Heavy, 'UnitedSansReg-Heavy'), var(--g-font-heading, heading);--size:25px;--size-tablet:18px;--size-mobile:16px;--lh:130%;--lh-tablet:130%;--lh-mobile:130%;--weight:bold;--c:#000000;word-break:break-word;overflow:hidden;--tdl:"
+        >
+          00
+        </div>
+      </div>
+    </div>
+    
+    
+         
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gN3jHwmUu0-text"
+        class="gN3jHwmUu0"
+        style="--c:var(--g-c-text-2, text-2);--dynamic-source-color:#F4F4F4"
+        data-test-force-publish="1755297095746"
+      >
+      <div  >
+        <div
+          data-gp-text
+          class=" gp-text-g-text-2  gp-text-instant"
+          style="--w:100%;--tdt:auto;--ts:none;--ff:var(--g-font-Sailec-Light, 'Sailec Light'), var(--g-font-body, body);--weight:400;--size:18px;--size-tablet:14px;--size-mobile:12px;--lh:180%;--lh-tablet:180%;--lh-mobile:180%;--c:#000000;word-break:break-word;overflow:hidden;--tdl:"
+        >
+          {{ section.settings.ggN3jHwmUu0_minuteLabel }}
+        </div>
+      </div>
+    </div>
+    
+    
+    </div>
+    
+          
+    <div style="--pl:8px;--pr:8px;--pt:8px;--pb:8px;--bs:none;--bw:1px 1px 1px 1px;--bblr:8px;--bbrr:8px;--btlr:8px;--btrr:8px;--hvr-bblr:8px;--hvr-bbrr:8px;--hvr-btlr:8px;--hvr-btrr:8px;--focus-bblr:8px;--focus-bbrr:8px;--focus-btlr:8px;--focus-btrr:8px;-undefined-bblr:8px;-undefined-bbrr:8px;-undefined-btlr:8px;-undefined-btrr:8px;--bg:rgba(243, 243, 243, 0)" class="gp-flex-1 gp-text-center gp-min-w-max !gp-max-w-max">
+    
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gN3jHwmUu0-text" id="second"
+        class="gN3jHwmUu0"
+        style="--mb:4px;--c:var(--g-c-text-2, text-2);--dynamic-source-color:#F4F4F4"
+        data-test-force-publish="1755297095746"
+      >
+      <div  >
+        <div
+          data-gp-text
+          class="gp-countdown-number gp-text-g-text-2  gp-text-instant"
+          style="--w:100%;--tdt:auto;--ts:none;--ff:var(--g-font-UnitedSansReg-Heavy, 'UnitedSansReg-Heavy'), var(--g-font-heading, heading);--size:25px;--size-tablet:18px;--size-mobile:16px;--lh:130%;--lh-tablet:130%;--lh-mobile:130%;--weight:bold;--c:#000000;word-break:break-word;overflow:hidden;--tdl:"
+        >
+          00
+        </div>
+      </div>
+    </div>
+    
+    
+         
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gN3jHwmUu0-text"
+        class="gN3jHwmUu0"
+        style="--c:var(--g-c-text-2, text-2);--dynamic-source-color:#F4F4F4"
+        data-test-force-publish="1755297095746"
+      >
+      <div  >
+        <div
+          data-gp-text
+          class=" gp-text-g-text-2  gp-text-instant"
+          style="--w:100%;--tdt:auto;--ts:none;--ff:var(--g-font-Sailec-Light, 'Sailec Light'), var(--g-font-body, body);--weight:400;--size:18px;--size-tablet:14px;--size-mobile:12px;--lh:180%;--lh-tablet:180%;--lh-mobile:180%;--c:#000000;word-break:break-word;overflow:hidden;--tdl:"
+        >
+          {{ section.settings.ggN3jHwmUu0_secondLabel }}
+        </div>
+      </div>
+    </div>
+    
+    
+    </div>
+    
+        </div>
+     </gp-countdown-timer>
+    {% endif %}
+    <script {% if section.settings.section_preload == "false" %}class="gps-link" delay {% else %}src{% endif %}="https://assets.gemcommerce.com/assets-v2/gp-countdown-v7-5.js?v={{ shop.metafields.GEMPAGES.ASSETS_VERSION }}" defer="defer"></script>
+  
+      </div>
+    </div><div
+      data-same-height-display-contents
+      style="--jc:center"
+      class="gzGkqJqaHj gp-relative gp-flex gp-flex-col"
+    >
+      
+    <gp-button
+      gp-data='{"btnLink":{"link":"#g-bdvvmS5U","title":"Section 4","type":"scroll-to"}}'
+      
+      class="gp-flex gp-flex-col"
+    >
+      <div style="--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--pageType:GP_STATIC;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--ta:right;--ta-mobile:center" >
+        <style>[data-id="g48s8n9zwz"].gp-button-base::before, [data-id="g48s8n9zwz-interaction"].gp-button-base::before {
+      
+    content: "";
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    pointer-events: none;
+    top: 0;
+    left: 0;
+    border-style: none;
+  border-width: 1px 1px 1px 1px;
+  border-color: var(--g-c-line-3, line-3);
+  
+    
+      border-bottom-left-radius: 100px;
+      border-bottom-right-radius: 100px;
+      border-top-left-radius: 100px;
+      border-top-right-radius: 100px;
+      
+  
+    }
+  
+      
+  [data-id="g48s8n9zwz"]:hover::before, [data-id="g48s8n9zwz-interaction"]:hover::before {
+    
+    
+  }</style>
+        <a
+            class="gp-trigger-button-link gp-hidden"
+            href=#g-bdvvmS5U
+            target=undefined
+          ></a>
+        <a
+          data-id="g48s8n9zwz" dataId="g48s8n9zwz" data-state="idle" aria-label="<p>Enroll Now</p>"
+          
+          href="#g-bdvvmS5U" target
+          style="--w:Auto;--w-tablet:Auto;--w-mobile:Auto;--h:Auto;--h-tablet:Auto;--h-mobile:Auto;--pl:32px;--pr:32px;--pt:18px;--pb:18px;--bblr:100px;--bbrr:100px;--btlr:100px;--btrr:100px;--hvr-bblr:100px;--hvr-bbrr:100px;--hvr-btlr:100px;--hvr-btrr:100px;--bgi:;--hvr-bgi:;--hvr-bg:#FFFFFF;--bg:#000000;--hvr-c:#000000;--c:var(--g-c-text-3, text-3);--ff:var(--g-font-Sailec-Medium, 'Sailec Medium'), var(--g-font-body, body);--weight:400;--size:20px;--size-tablet:20px;--size-mobile:14px;--lh:100%;--lh-tablet:180%;--lh-mobile:180%"
+          class="g48s8n9zwz gp-text-center gp-button-base gp-group gp-relative gp-inline-flex gp-max-w-full gp-items-center gp-justify-center gp-no-underline gp-transition-colors gp-duration-200 disabled:gp-btn-disabled disabled:gp-opacity-30 gp-text-g-text-3 "
+        >
+        
+        <div class="gp-inline-flex">
+          
+          
+    <span
+      data-gp-text
+      style="--ff:var(--g-font-Sailec-Medium, 'Sailec Medium'), var(--g-font-body, body);--weight:400;--size:20px;--size-tablet:20px;--size-mobile:14px;--lh:100%;--lh-tablet:180%;--lh-mobile:180%;--ts:none;word-break:break-word"
+      class="gp-content-product-button group-active/button:!gp-text-inherit gp-relative gp-flex gp-h-full gp-items-center gp-overflow-hidden gp-break-words group-data-[state=loading]:gp-invisible [&_p]:gp-whitespace-pre-line gp-text button-text"
+    >
+      {{ section.settings.gg48s8n9zwz_label }}
+    </span>
+        </div>
+        
+        </a>
+      </div>
+      <script {% if section.settings.section_preload == "false" %}class="gps-link" delay {% else %}src{% endif %}="https://assets.gemcommerce.com/assets-v2/gp-button-v7-5.js?v={{ shop.metafields.GEMPAGES.ASSETS_VERSION }}" defer="defer"></script>
+    </gp-button>
+  
+    </div>
+
+      
+    </gp-row>
+  
+  
+    
+
+    
+
+    
+    <gp-row gp-data='{"uid":"guqDt_4VVw"}' data-id="guqDt_4VVw" id="guqDt_4VVw" data-same-height-subgrid-container class="guqDt_4VVw gp-relative gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]" style="--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--pageType:GP_STATIC;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--cg:16px;--rg:16px;--rg-tablet:16px;--rg-mobile:16px;--gtc:minmax(0, 12fr);--gtc-mobile:minmax(0, 12fr);--w:var(--g-ct-w, 1200px);--h:auto;--pc:start">
+      
+
+      <div
+      data-same-height-display-contents
+      style="--jc:start"
+      class="gTUZGKoBZr gp-relative gp-flex gp-flex-col"
+    >
+      
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gQlOh0p-5l"
+        class="gQlOh0p-5l"
+        style="--ta:left;--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-3, line-3);--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--pageType:GP_STATIC;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--dynamic-source-color:#F4F4F4"
+        data-test-force-publish="1755297095752"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--b:none;--bc:#121212;--bw:1px 1px 1px 1px;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--shadow:none;--ts:none;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--ff:var(--g-font-Sailec-Light, 'Sailec Light'), var(--g-font-body, body);--weight:400;--size:22px;--size-tablet:22px;--size-mobile:20px;--lh:150%;--lh-tablet:180%;--lh-mobile:180%;--c:#000000;--tt:none;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden;--tdl:"
+        >
+          {{ section.settings.ggQlOh0p-5l_text | replace: '$locationOrigin', locationOrigin }}
+        </div>
+      </div>
+    </div>
+    
+    </div>
+
+      
+    </gp-row>
+  
+  
+    </div>
+
+      
+    </gp-row>
+  
+  
+    </div>
+
+      
+    </gp-row>
+  
+        </section>
+      
+  
+
+
+{% schema %}
+  {
+    
+    "name": "Section 6",
+    "tag": "section",
+    "class": "gps-579623699682951940 gps gpsi",
+    "settings": [{"type":"paragraph","content":"Section design by GemPages. [Click here to start design](https://admin.shopify.com/store/spikeball/apps/gempages-cro/app/shopify/edit?pageType=GP_STATIC&editorId=579615814961857045&sectionId=579623699682951940)"},{"type":"select","label":"Section Preload","id":"section_preload","options":[{"label":"On","value":"true"},{"label":"Off","value":"false"},{"label":"Off Lazy Script","value":"off_lazy_script"}],"default":"off_lazy_script"},{"type":"text","label":"Checksum","id":"checksum"},{"type":"html","id":"ggOM905Lkcb_text","label":"ggOM905Lkcb_text","default":"<p>WIN A PARTY<br>ON SPIKEBALL</p>"},{"type":"html","id":"ggN3jHwmUu0_dayLabel","label":"ggN3jHwmUu0_dayLabel","default":"Days"},{"type":"html","id":"ggN3jHwmUu0_hourLabel","label":"ggN3jHwmUu0_hourLabel","default":"Hrs"},{"type":"html","id":"ggN3jHwmUu0_minuteLabel","label":"ggN3jHwmUu0_minuteLabel","default":"Mins"},{"type":"html","id":"ggN3jHwmUu0_secondLabel","label":"ggN3jHwmUu0_secondLabel","default":"Secs"},{"type":"html","id":"ggN3jHwmUu0_weekLabel","label":"ggN3jHwmUu0_weekLabel","default":"Week"},{"type":"html","id":"gg48s8n9zwz_label","label":"gg48s8n9zwz_label","default":"<p>Enroll Now</p>"},{"type":"html","id":"ggQlOh0p-5l_text","label":"ggQlOh0p-5l_text","default":"<p>One lucky college will win a kick a$$ Spikeball Party for your school. Every student who enrolls between August 15 - September 30 will count as an entry in the raffle. <strong>Enroll now for the chance to win</strong>. We’ll bring the Spikeball Van and the party to you.</p>"}],
+    "blocks": [{"type": "@app"}],
+    "locales": {}
+  }
+{% endschema %}

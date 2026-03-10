@@ -1,0 +1,257 @@
+<style>
+  section.two-images {
+    display: flex;
+    justify-content: space-between;
+    gap: 4%;
+    align-items: flex-start;
+    width: 100%;
+  }
+  .right-col,
+  .left-col{
+    padding:20px;
+}
+  .left-col {
+    width: 35%;
+    box-sizing: border-box;
+  }
+  .right-col {
+    width: 65%;
+    box-sizing: border-box;
+  }
+
+  .image-wrapper {
+    position: relative;
+    width: 100%;
+    display: block;
+  }
+  
+  .left-col img,
+  .right-col img {
+    width: 100%;
+    height: 600px;
+    display: block;
+    border-radius: 20px;
+    object-fit: cover;
+  }
+
+  .right-col > .image-wrapper > img{
+    width:100%;
+    border-radius:20px;
+  }
+
+  .button-link {
+    position: absolute;
+    bottom: 16px;
+    padding: 10px 18px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 1;
+    display: inline-block;
+    background: rgba(0, 0, 0, 0.8);
+    color: #fff;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+    transition: transform 0.12s ease, box-shadow 0.12s ease, opacity 0.12s ease;
+    white-space: nowrap;
+    max-width:300px;
+    width:100%;
+    height:50px;
+    border-radius:20px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+  }
+
+  .button-link:focus,
+  .button-link:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.24);
+    opacity: 0.98;
+  }
+
+  .button-link--left {
+    left: 0;
+    transform: none;
+  }
+
+  .button-link--center {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .button-link--right {
+    right: 10px;
+    transform: none;
+  }
+
+  @media (max-width: 1024px) {
+    section.two-images {
+      flex-direction: column;
+      gap: 12px;
+    }
+    .left-col,
+    .right-col {
+      width: 100%;
+      padding: 10px;
+    }
+    /* Ensure both images use cover on mobile and make right image taller */
+    .left-col img,
+    .right-col img {
+      height:600px;
+      width:100%;
+      max-width: 100%;
+      object-fit:fill;
+    }
+  
+    .button-link {
+      left: 50% !important;
+      right: auto !important;
+      transform: translateX(-50%) !important;
+      bottom: 12px;
+      max-width:150px;
+      width:100%;
+    }
+  }
+
+    @media (min-width: 1024px) and (max-width:1440px) {
+    .left-col img,
+    .right-col img {
+      height:600px;
+      width:100%;
+      max-width: 100%;
+      object-fit:fill;
+    }
+    }
+
+
+  
+</style>
+
+<section class="two-images page-width">
+  <div class="left-col">
+    <span class="image-wrapper">
+      <picture>
+        {% if section.settings.image1_mobile_url != blank %}
+          <source
+            media="(max-width: 740px)"
+            srcset="{{ section.settings.image1_mobile_url | img_url: 'master' }}"
+          >
+        {% endif %}
+        <img
+          src="{{ section.settings.image1_url | img_url: 'master' }}"
+          loading="lazy"
+          alt="{{ section.settings.image1_url.alt | default: 'Image 1' }}"
+        />
+      </picture>
+    </span>
+  </div>
+
+  <div class="right-col">
+    <span class="image-wrapper">
+      <picture>
+        {% if section.settings.image2_mobile_url != blank %}
+          <source
+            media="(max-width: 740px)"
+            srcset="{{ section.settings.image2_mobile_url | img_url: 'master' }}"
+          >
+        {% endif %}
+        <img
+          src="{{ section.settings.image2_url | img_url: 'master' }}"
+          loading="lazy"
+          alt="{{ section.settings.image2_url.alt | default: 'Image 2' }}"
+        />
+      </picture>
+
+      {% assign pos = section.settings.link_position | default: '0' %}
+      {% if pos == '50%' %}
+        {% assign pos_class = 'button-link--center' %}
+      {% elsif pos == '100%' %}
+        {% assign pos_class = 'button-link--right' %}
+      {% else %}
+        {% assign pos_class = 'button-link--left' %}
+      {% endif %}
+
+      <a
+        class="button-link {{ pos_class }} button-background"
+        href="{{ section.settings.link_url }}"
+        role="button"
+        style="background-color:{{ section.settings.button_background_color }};color:{{ section.settings.button_text_color }};"
+        aria-label="{{ section.settings.link_text | escape }}"
+      >
+        {{ section.settings.link_text }}
+      </a>
+    </span>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Two Images Section",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "image1_url",
+      "label": "Image 1"
+    },
+    {
+      "type": "image_picker",
+      "id": "image1_mobile_url",
+      "label": "Image 1 (mobile)",
+      "info": "Optional: provide a smaller/cropped image for mobile; if empty, desktop image is used."
+    },
+    {
+      "type": "image_picker",
+      "id": "image2_url",
+      "label": "Image 2"
+    },
+    {
+      "type": "image_picker",
+      "id": "image2_mobile_url",
+      "label": "Image 2 (mobile)",
+      "info": "Optional: provide a smaller/cropped image for mobile; if empty, desktop image is used."
+    },
+    {
+      "type": "url",
+      "id": "link_url",
+      "label": "Link URL for Image 2"
+    },
+    {
+      "type": "text",
+      "id": "link_text",
+      "label": "Link Text for Image 2",
+      "default": "Learn More"
+    },
+    {
+      "type": "color",
+      "id": "button_background_color",
+      "label": "Button Background Color",
+      "default": "#000000"
+    },
+    {
+        "type": "color",
+        "id": "button_text_color",
+        "label": "Button Text Color",
+        "default": "#ffffff"
+    },
+    {
+      "type": "radio",
+      "id": "link_position",
+      "label": "Link Position",
+      "options": [
+        { "value": "0", "label": "Left" },
+        { "value": "50%", "label": "Center" },
+        { "value": "100%", "label": "Right" }
+      ],
+      "default": "0"
+    },
+  ],
+  "presets": [
+    {
+      "name": "Two Images Section",
+      "category": "Custom"
+    }
+  ]
+}
+{% endschema %}
+

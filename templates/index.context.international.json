@@ -1,0 +1,97 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "index.json",
+  "context": {
+    "market": "international"
+  },
+  "sections": {
+    "slideshow": {
+      "settings": {},
+      "blocks": {
+        "image_MwAXwJ": {
+          "type": "image",
+          "disabled": false,
+          "settings": {
+            "image": "shopify://shop_images/Spring_Break_Fixed_4_1.png",
+            "button_position": "right",
+            "button_position_mobile": "center",
+            "image_position": "center center",
+            "image_mobile": "shopify://shop_images/Spring_Fixed_Mobile.png",
+            "header-359d4ae275a2f0e8abf0006c7b721b0a": null,
+            "heading": "",
+            "sub_heading": "",
+            "heading_size": "title-lg tracking-heading",
+            "heading_tag": "h1",
+            "button_label": "Shop Sets",
+            "link_classes": "",
+            "button_font": "sans_serif_n4",
+            "button_link": "https://spikeball.com/collections/sets-bundles",
+            "button_style": "primary",
+            "button_external": false,
+            "button_icon": false
+          }
+        },
+        "image_4i7UWR": {
+          "type": "image",
+          "disabled": false,
+          "settings": {
+            "image": "shopify://shop_images/Spinrg_HP_Web.gif",
+            "button_position": "center-right",
+            "button_position_mobile": "right",
+            "image_position": "center center",
+            "image_mobile": "shopify://shop_images/Spring_HP_Mobile.gif",
+            "header-230c6c42b05a24ba8877e8b8a0726370": null,
+            "heading": "",
+            "sub_heading": "",
+            "heading_size": "title-lg tracking-heading",
+            "heading_tag": "h1",
+            "button_label": "Gear UP",
+            "link_classes": "",
+            "button_font": "sans_serif_n4",
+            "button_link": "https://spikeball.com/collections/sets-bundles",
+            "button_style": "primary",
+            "button_external": false,
+            "button_icon": false
+          }
+        },
+        "image_LPfWc6": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/SpikePong_Holiday_Desktop-Hero_banner_V4_.2560x1440jpg.jpg",
+            "button_position": "right",
+            "button_position_mobile": "right",
+            "image_position": "bottom left",
+            "image_mobile": "shopify://shop_images/SpikePong_Holiday_Mobile-Hero_banner_V4_1300x1800_1df8ca20-3880-41af-9c30-9319161e6ecd.jpg",
+            "header-944c5a962812b6cde92116eadb8e13be": null,
+            "heading": "",
+            "sub_heading": "",
+            "heading_size": "title-md",
+            "heading_tag": "h1",
+            "button_label": "Shop Gifts",
+            "link_classes": "holiday-btn",
+            "button_font": "sans_serif_n4",
+            "button_link": "shopify://pages/holiday-lander-page-international",
+            "button_style": "primary",
+            "button_external": false,
+            "button_icon": false
+          }
+        }
+      },
+      "block_order": [
+        "image_MwAXwJ",
+        "image_4i7UWR",
+        "image_LPfWc6",
+        "image_tLi3gF"
+      ]
+    }
+  }
+}

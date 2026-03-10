@@ -1,0 +1,70 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "gp_global_section_564118638349517835-1": {
+      "type": "gp-global-section-564118638349517835",
+      "settings": {
+        "section_preload": "false",
+        "checksum": "",
+        "ggVBckq6P6x_text": "Wait a minute...",
+        "ggjMuo1Mpm__text": "Is it 'Spikeball' or 'roundnet'?",
+        "ggYlWV0SkzH_text": "Good question! And one that has raised many a brow in past years.&nbsp;</p><p><strong>In short Spikeball™ = the brand. Roundnet = the sport.</strong>",
+        "gg9qVIDQSdy_label": "if you wanna get real nerdy, read this"
+      }
+    },
+    "gp_section_564031208686683128": {
+      "type": "gp-section-564031208686683128",
+      "settings": {
+        "checksum": "f489f1188d3b4b79a51b319f6d3a79ecc7beb72745f022f65bb681cb7120c9b2_1_1_0_0__1",
+        "gg14U0DXSM5_text": "<strong>Spikebrite</strong>",
+        "ggDynHLpD8Q_text": "<p>The best way to light up your Spikeball Pro or Original Spikeball Kit after dark!&nbsp;</p>"
+      }
+    },
+    "gp_section_564031208703394808": {
+      "type": "gp-section-564031208703394808",
+      "settings": {
+        "checksum": "c3420a16f233da16e696d51ff5d03674701b868bf4cd234f762e8ed71de5dea0_1_1_0_0__1",
+        "ggPZDIkcGGv_text": "New to Spikeball?<br>&nbsp;",
+        "ggl_hPp4ggB_text": "No worries — we’ve got you.&nbsp;<br>From serve to spike, we’ll teach you the basics so you can jump in and start having fun in minutes. &nbsp;",
+        "gg6GDHJlapO_label": "<p>Learn how to play</p>",
+        "ggNSYsoxb9H_text": "Master the basics with SpikeSchool",
+        "ggHekBDFBgC_text": "Check out our video series which covers all the basics and top tips. Get ready to beat all your buds.<br>&nbsp;",
+        "gganLp5AXCx_label": "<p>Go to SpikeSchool</p>",
+        "ggXyjPmxexs_text": "<strong>Different ways to play</strong><br>&nbsp;",
+        "ggf7-UFmTqX_text": "Floor is lava, dino-arms, paddles, 3v3... there are a tonne of ways to mix it up! Perfect for the kiddos or for anyone just looking for a good ol' time.",
+        "ggcEJsOmFiP_label": "<p>How to Set up</p>"
+      }
+    },
+    "gp_section_564031208703460344": {
+      "type": "gp-section-564031208703460344",
+      "settings": {
+        "checksum": "433ecaa60fee1dbb964a43f1a05dec9ec6ff82e46af2fbefce7ab547ae21219c_1_1_0_0__1",
+        "gg7RtracmO8_text": "<strong>Weekender / Pro / Standard Kit</strong>",
+        "ggNu-cqkAs4_text": "<p>Top tip: get your net nice and tight for easier &amp; longer rallies!</p>"
+      }
+    },
+    "gp_section_564031208703525880": {
+      "type": "gp-section-564031208703525880",
+      "settings": {
+        "section_preload": "true",
+        "checksum": "94f1b6a1c80ab58496b30d650600f671d7ffb034b97c855f545ae26a8d09d52b_1_1_0_0__1",
+        "ggOhkVVhT-t_text": "<span style=\"background-color:rgba(254,225,0,0);color:#FEE100;\">HOW TO</span><span style=\"background-color:rgba(254,225,0,0);\"> </span>SET UP YOUR NET"
+      }
+    }
+  },
+  "order": [
+    "gp_section_564031208703525880",
+    "gp_section_564031208703460344",
+    "gp_section_564031208686683128",
+    "gp_section_564031208703394808",
+    "gp_global_section_564118638349517835-1"
+  ]
+}

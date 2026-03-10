@@ -1,0 +1,182 @@
+{% if settings.sweeps_switch %}
+{%- liquid
+  assign p = product
+  assign base_price = p.metafields.sharedsweeps.priceoverride
+  if base_price == blank
+    assign base_price = product.selected_or_first_available_variant.price | divided_by: 100.0
+  endif
+
+  assign global_mult  = shop.metafields.sharedsweeps.global_multiplier | default: 1
+  assign product_mult = p.metafields.sharedsweeps.multiplier
+  assign mult = global_mult
+  if product_mult != blank and product_mult > global_mult
+    assign mult = product_mult
+  endif
+
+  assign bonus = p.metafields.sharedsweeps.bonusEntries | default: 0
+-%}
+{%- if base_price > 0 -%}
+<div class="ss-entries-wrap ss-overlay" data-product-id="{{ p.id }}">
+  <div class="ss-entries-badge"
+       data-product-id="{{ p.id }}"
+       data-mult="{{ mult }}"
+       data-bonus="{{ bonus }}"
+       data-base="{{ base_price }}">
+    <span class="ss-entries-badge__text">
+      Earn <span class="ss-entries-value">{{ base_price | times: mult | floor }}</span>  Entries
+      {%- if bonus > 0 -%}+ <span class="ss-entries-bonus">{{ bonus }}</span> Bonus{%- endif -%}
+    </span>
+    <span class="ss-entries-badge__mult">{{ mult }}X</span>
+  </div>
+</div>
+
+<script>
+(() => {
+  if (window.__ssEntriesQtyInit) return; window.__ssEntriesQtyInit = true;
+
+  const QTY_HOST_SEL  = 'quantity-input[data-product-id]';
+  const QTY_INPUT_SEL = '.quantity__input';
+  const QTY_BTN_SEL   = '.quantity__button';
+
+  const parsePrice = (t)=>{
+    if(!t) return 0;
+    let s = t.replace(/[^0-9,.\-]/g,'').trim();
+    if (s.includes(',') && s.includes('.')) {
+      const lc = s.lastIndexOf(','), ld = s.lastIndexOf('.');
+      s = (lc > ld) ? s.replace(/\./g,'').replace(',', '.') : s.replace(/,/g,'');
+    } else if (s.includes(',')) {
+      s = s.replace(',', '.');
+    }
+    const n = parseFloat(s);
+    return isNaN(n) ? 0 : n;
+  };
+
+  const scopeFrom = (el)=>
+    el?.closest('[data-product-id]') || el?.closest('.product, .product__info, main, form[action*="/cart/add"]') || document;
+
+  const findQtyHostByPid  = (pid)=> document.querySelector(`quantity-input[data-product-id="${pid}"]`) || null;
+  const findQtyInputByPid = (pid)=>{
+    const host = findQtyHostByPid(pid);
+    return host ? host.querySelector(QTY_INPUT_SEL) : null;
+  };
+
+  const readDisplayedBase = (badge)=>{
+    const meta = parseFloat(badge.dataset.base||0);
+    if (meta) return meta;
+    const s = scopeFrom(badge);
+    const priceEl =
+      s.querySelector('.product-price__current-price') ||
+      s.querySelector('.price__container .price-item--sale') ||
+      s.querySelector('.price__container .price-item--regular') ||
+      s.querySelector('.recharge-inner-most-price') ||
+      s.querySelector('.price__regular.whitespace-nowrap') ||
+      s.querySelector('.price__regular') ||
+      s.querySelector('.price');
+    return priceEl ? parsePrice(priceEl.textContent) : 0;
+  };
+
+  const readQtyByPid = (pid)=>{
+    const input = findQtyInputByPid(pid);
+    if (!input) return 1;
+    const min = parseInt(input.getAttribute('min'), 10);
+    const n = parseInt(input.value, 10);
+    if (isNaN(n) || (min && n < min)) return min || 1;
+    return n;
+  };
+
+  // ⬇️ AHORA ACTUALIZA *TODOS* LOS BADGES PARA EL MISMO PRODUCTO
+  function updateByPid(pid){
+    const badges = document.querySelectorAll(`.ss-entries-badge[data-product-id="${pid}"]`);
+    if (!badges.length) return;
+
+    const qty = readQtyByPid(pid);
+    badges.forEach((badge)=>{
+      const mult  = parseFloat(badge.dataset.mult||1) || 1;
+      const bonus = parseInt(badge.dataset.bonus||0,10) || 0;
+      const base  = readDisplayedBase(badge) || 0;
+
+      const entries = Math.floor(base * mult * qty);
+      const v = badge.querySelector('.ss-entries-value');  if (v) v.textContent = entries;
+      const b = badge.querySelector('.ss-entries-bonus');  if (b) b.textContent = bonus * qty;
+    });
+  }
+
+  function bindQtyHost(host){
+    const pid = host.dataset.productId;
+    if (!pid || host.__ssBound) return;
+    host.__ssBound = true;
+
+    host.addEventListener('input', (e)=>{
+      if (e.target.matches(QTY_INPUT_SEL)) updateByPid(pid);
+    }, {passive:true});
+    host.addEventListener('change', (e)=>{
+      if (e.target.matches(QTY_INPUT_SEL)) updateByPid(pid);
+    }, {passive:true});
+    host.addEventListener('click', (e)=>{
+      if (e.target.closest(QTY_BTN_SEL)) requestAnimationFrame(()=>updateByPid(pid));
+    }, {passive:true});
+
+    requestAnimationFrame(()=>updateByPid(pid));
+  }
+
+  document.querySelectorAll(QTY_HOST_SEL).forEach(bindQtyHost);
+
+  const mo = new MutationObserver((muts)=>{
+    for (const m of muts){
+      for (const n of m.addedNodes){
+        if (n.nodeType !== 1) continue;
+        if (n.matches?.(QTY_HOST_SEL)) bindQtyHost(n);
+        n.querySelectorAll?.(QTY_HOST_SEL).forEach(bindQtyHost);
+
+        if (n.matches?.('.ss-entries-badge[data-product-id]')) updateByPid(n.dataset.productId);
+        n.querySelectorAll?.('.ss-entries-badge[data-product-id]').forEach(el=>updateByPid(el.dataset.productId));
+      }
+    }
+  });
+  mo.observe(document.documentElement, {childList:true, subtree:true});
+
+  ['variant:change','variant:changed','product:price:update'].forEach(evt=>{
+    document.addEventListener(evt, (e)=>{
+      const container = e.target.closest?.('[data-product-id]') || document.querySelector(QTY_HOST_SEL);
+      const pid = container?.dataset?.productId;
+      if (pid) requestAnimationFrame(()=>updateByPid(pid));
+    }, {passive:true});
+  });
+
+  // Kickstart: actualiza todos los productos visibles
+  document.querySelectorAll('.ss-entries-badge[data-product-id]').forEach(el=>updateByPid(el.dataset.productId));
+})();
+</script>
+
+
+<style>
+/* Asegura overlay sobre la imagen */
+.productitem--image,
+.card__media,
+.product__media,
+.product-gallery,
+.product__image-wrapper { position: relative; }
+
+.ss-overlay{
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 5;
+}
+
+.ss-entries-wrap{display:inline-block;}
+.ss-entries-badge{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--ss-accent,#000);color:#FFD700;
+  border-radius:6px;padding:4px 12px;
+  font-size:13px;font-weight:600;line-height:1.3;
+  box-shadow:0 2px 6px rgba(0,0,0,.2);
+}
+.ss-entries-badge__mult{
+  background:#FFD700;color:#000;
+  padding:2px 6px;border-radius:4px;
+  font-size:12px;font-weight:700;
+}
+</style>
+{%- endif -%}
+{% endif %}

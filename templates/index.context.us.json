@@ -1,0 +1,755 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "index.json",
+  "context": {
+    "market": "us"
+  },
+  "sections": {
+    "rich_text_WnnWdk": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "text_alignment": "left",
+        "text_alignment_mobile": "left",
+        "header-82133af3484f49a861e686a1fb593b5f": null,
+        "heading": "",
+        "heading_size": "title-md",
+        "heading_alignment": "text-left md:items-end md:flex-row",
+        "heading_width": "small",
+        "heading_tag": "h2",
+        "subheading": "",
+        "description": "",
+        "button_label": "",
+        "button_link": "https://spikeball.com/pages/spikeball-sweepstakes-win-100k-backyard-upgrade-enter-to-win",
+        "button_external": false,
+        "button_icon": true,
+        "header-d1ffc3c2213d91cef1242fd90dd0f3c7": null,
+        "highlighted_text": "none",
+        "highlighted_scribble": "circle",
+        "header-5a77d7cd49aecbd909d2a6c036e9c56b": null,
+        "color_text": "",
+        "color_background": "",
+        "gradient_background": "",
+        "color_highlight": "",
+        "gradient_highlight": "",
+        "color_button_text": "",
+        "color_button_background": "",
+        "color_button_gradient": "",
+        "header-af66dd24087aaaf7a30d3ee3a5b276a3": null,
+        "padding_top": 72,
+        "padding_bottom": 64,
+        "divider": false,
+        "narrow": false,
+        "rounded": false
+      },
+      "blocks": {
+        "heading_xkpntV": {
+          "type": "heading",
+          "disabled": false,
+          "settings": {
+            "heading": "<strong>Earn Entries Toward a $100K Backyard Makeover!</strong>",
+            "heading_size": "title-lg tracking-heading",
+            "heading_tag": "h2",
+            "header-e938067454dc73f2e121d248f9abcf35": null,
+            "highlighted_text": "none",
+            "highlighted_scribble": "circle"
+          }
+        },
+        "text_JY4DC7": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "text": "<p>Every $1 spent = 1 sweepstakes entry. Some products earn bonus entries — look for the points labeled above each product. </p>",
+            "text_size": "subtext-md",
+            "text_max_size": 32,
+            "text_font": "body",
+            "secondary_color": false,
+            "header-cf7a338ae5c0fe54eda35e1dae883a9d": null,
+            "highlighted_text": "none",
+            "highlighted_scribble": "circle"
+          }
+        },
+        "button_DbYdQg": {
+          "type": "button",
+          "disabled": false,
+          "settings": {
+            "button_label": "Learn more",
+            "button_link": "https://spikeball.com/pages/spikeball-sweepstakes-win-100k-backyard-upgrade-enter-to-win",
+            "button_style": "primary",
+            "button_size": "md",
+            "button_external": false,
+            "button_icon": true
+          }
+        }
+      },
+      "block_order": [
+        "heading_xkpntV",
+        "text_JY4DC7",
+        "button_DbYdQg"
+      ],
+      "name": "t:sections.rich-text.presets.name"
+    },
+    "featured_collections_VY66B": {
+      "type": "featured-collections",
+      "disabled": false,
+      "custom_css": [
+        ".tab-list .button--secondary {background: transparent; color: #000;}",
+        ".tab-list .button--secondary::after {border: 1px solid #000;}",
+        ".tab-list .button--secondary:hover::after {border: 1px solid #fee100;}"
+      ],
+      "settings": {
+        "product_limit": 8,
+        "columns": 5,
+        "carousel_on_desktop": false,
+        "show_view_all": false,
+        "header-4222972c84d24d35d0ce98d78830c207": null,
+        "columns_mobile": "1",
+        "swipe_on_mobile": true,
+        "header-a6d43f527591c1c3599de880c295236c": null,
+        "heading": "Gear that says you know what's up",
+        "heading_size": "title-md",
+        "heading_alignment": "text-left md:items-end md:flex-row",
+        "heading_tag": "h2",
+        "subheading": "",
+        "description": "",
+        "header-179b427f00a855ea3e7b6431ef76c2df": null,
+        "highlighted_text": "none",
+        "highlighted_scribble": "circle",
+        "header-7568651a5ffa30f1a32e3439eb0d9b09": null,
+        "color_text": "#000000",
+        "color_background": "#ffffff",
+        "gradient_background": "",
+        "color_highlight": "#fee100",
+        "gradient_highlight": "",
+        "color_button_text": "",
+        "color_button_background": "",
+        "color_button_gradient": "",
+        "header-2f7df630f585294896c4e6990589201d": null,
+        "padding_top": 52,
+        "padding_bottom": 52,
+        "divider": false,
+        "full_width": false,
+        "rounded": false
+      },
+      "blocks": {
+        "collection_Y3c9W": {
+          "type": "collection",
+          "disabled": false,
+          "settings": {
+            "collection": "apparel-accessories",
+            "products": [],
+            "title": "All Apparel"
+          }
+        },
+        "collection_UfWex": {
+          "type": "collection",
+          "disabled": false,
+          "settings": {
+            "collection": "tees",
+            "products": [],
+            "title": "Tees"
+          }
+        },
+        "collection_GTeqf": {
+          "type": "collection",
+          "disabled": false,
+          "settings": {
+            "collection": "hats",
+            "products": [],
+            "title": "Hats"
+          }
+        },
+        "collection_tiGHP": {
+          "type": "collection",
+          "disabled": false,
+          "settings": {
+            "collection": "",
+            "products": [
+              "ambassador-lululemon-mens-hoodie",
+              "spikeball-signature-patch-hoodie-gray"
+            ],
+            "title": "Hoodies"
+          }
+        }
+      },
+      "block_order": [
+        "collection_Y3c9W",
+        "collection_UfWex",
+        "collection_GTeqf",
+        "collection_tiGHP"
+      ],
+      "name": "t:sections.featured-collections.presets.name"
+    },
+    "shop_the_look_FNLjf": {
+      "type": "shop-the-look",
+      "disabled": false,
+      "settings": {
+        "image": "shopify://shop_images/Rectangle_161124300.webp",
+        "image_mobile": "shopify://shop_images/Rectangle_161124300.webp",
+        "header-9c8481c435690a2461cef16110e1cf7c": null,
+        "heading": "Our <em>Newest</em> Drop",
+        "heading_size": "title-md",
+        "heading_alignment": "text-right md:items-end md:flex-row-reverse",
+        "heading_tag": "h2",
+        "subheading": "Built tougher than ever",
+        "description": "",
+        "button_label": "",
+        "button_link": "",
+        "button_external": false,
+        "button_icon": false,
+        "header-03b32c1b612085f12d1d108506a87ba5": null,
+        "highlighted_text": "scribble",
+        "highlighted_scribble": "squiggle-underline",
+        "header-95d1609faa7eb7e72463209e3efca04e": null,
+        "color_text": "#000000",
+        "color_background": "#ffffff",
+        "gradient_background": "",
+        "color_highlight": "#fee100",
+        "gradient_highlight": "",
+        "color_button_text": "",
+        "color_button_background": "",
+        "color_button_gradient": "",
+        "color_overlay": "#171717",
+        "overlay_opacity": 30,
+        "header-760231ccbeb0adbee6f24a0ad0ec58a2": null,
+        "padding_top": 72,
+        "padding_bottom": 72,
+        "divider": false,
+        "full_width": false,
+        "rounded": false
+      },
+      "blocks": {
+        "product_nefkf": {
+          "type": "product",
+          "disabled": false,
+          "settings": {
+            "product": "titan-set",
+            "header-bfe7e2d824bb21d4655ab349b95ab034": null,
+            "color_text": "#ffffff",
+            "vertical": 75,
+            "horizontal": 65,
+            "header-82a3323faa4145477b2809ec198fa52b": null,
+            "vertical_mobile": 75,
+            "horizontal_mobile": 65
+          }
+        },
+        "product_BUknV": {
+          "type": "product",
+          "disabled": true,
+          "settings": {
+            "product": "",
+            "header-e97241be7364627a1e0b2c182a4c584c": null,
+            "color_text": "#ffffff",
+            "vertical": 50,
+            "horizontal": 50,
+            "header-768e4598e8ab36647500ae30793de569": null,
+            "vertical_mobile": 50,
+            "horizontal_mobile": 50
+          }
+        }
+      },
+      "block_order": [
+        "product_nefkf",
+        "product_BUknV"
+      ],
+      "name": "t:sections.shop-the-look.name"
+    },
+    "image_with_button_wVTdH": {
+      "type": "left_right_images",
+      "disabled": false,
+      "settings": {
+        "image1_url": "shopify://shop_images/media_7838f06e-0933-4e80-8d8b-46a076fc4dd8.png",
+        "image1_mobile_url": null,
+        "image2_url": "shopify://shop_images/Spikepong-Section-Vision_2.png",
+        "image2_mobile_url": null,
+        "link_url": "shopify://pages/spikepong",
+        "link_text": "Learn More",
+        "button_background_color": "#fee100",
+        "button_text_color": "#000000",
+        "link_position": "100%"
+      },
+      "blocks": {},
+      "block_order": [],
+      "name": "Image with Animated Button"
+    },
+    "images_with_text_9P8rk": {
+      "type": "images-with-text",
+      "disabled": false,
+      "custom_css": [],
+      "settings": {
+        "image": "shopify://shop_images/Spikeball-SMASH-header-image.png",
+        "image_mobile": "shopify://shop_images/Mobile-SMASH-HP-NEW_3.png",
+        "image_2": null,
+        "image_ratio": "adapt",
+        "image_width": "large",
+        "layout": "image_first",
+        "text_alignment": "center",
+        "header-4fdaefd503f9f18e09ca2247ca19d9d8": null,
+        "text_alignment_mobile": "center",
+        "header-79136ecd5fb4c52ad2aa54efb21f91da": null,
+        "color_text": "",
+        "color_background": "",
+        "gradient_background": "",
+        "color_highlight": "",
+        "gradient_highlight": "",
+        "color_button_text": "",
+        "color_button_background": "",
+        "color_button_gradient": "",
+        "header-19afb35fa49a6090a66f38eda545d174": null,
+        "padding_top": 72,
+        "padding_bottom": 72,
+        "divider": false,
+        "full_width": false,
+        "rounded": false,
+        "enable_parallax": false
+      },
+      "blocks": {
+        "heading_xr7HC": {
+          "type": "heading",
+          "disabled": false,
+          "settings": {
+            "heading": "Spikeball Smash: The Video Game",
+            "heading_size": "title-lg tracking-heading",
+            "heading_tag": "h2",
+            "header-58020aea9ec1899162428e3cdb351f14": null,
+            "highlighted_text": "none",
+            "highlighted_scribble": "circle"
+          }
+        },
+        "text_4zrBi": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "text": "<p>No net required. Spikeball Smash turns the sport you love into a fast-paced video game you can play solo or with friends online. Start playing for just $4.99.</p>",
+            "text_size": "subtext-md",
+            "text_max_size": 32,
+            "text_font": "body",
+            "secondary_color": false,
+            "header-5736d58181a58f03ded06a932c030ddd": null,
+            "highlighted_text": "none",
+            "highlighted_scribble": "circle"
+          }
+        },
+        "button_bdyVc": {
+          "type": "button",
+          "disabled": false,
+          "settings": {
+            "button_label": "Learn More",
+            "button_link": "shopify://pages/landing-page-jan-12-11-00-43",
+            "button_style": "primary",
+            "button_size": "md",
+            "button_external": true,
+            "button_icon": true
+          }
+        },
+        "spacing_ARwhq": {
+          "type": "spacing",
+          "disabled": false,
+          "settings": {
+            "height": 92,
+            "height_mobile": 0
+          }
+        }
+      },
+      "block_order": [
+        "heading_xr7HC",
+        "text_4zrBi",
+        "button_bdyVc",
+        "spacing_ARwhq"
+      ],
+      "name": "t:sections.images-with-text.presets.name"
+    },
+    "featured_collections_AEbpF": {
+      "type": "featured-collections",
+      "disabled": false,
+      "custom_css": [
+        ".tab-list .button--secondary {background: transparent; color: #000;}",
+        ".tab-list .button--secondary::after {border: 1px solid #000;}",
+        ".tab-list .button--secondary:hover::after {border: 1px solid #fee100;}"
+      ],
+      "settings": {
+        "product_limit": 8,
+        "columns": 5,
+        "carousel_on_desktop": false,
+        "show_view_all": false,
+        "header-af44ac2763caaf80f04bb756e936d85e": null,
+        "columns_mobile": "1",
+        "swipe_on_mobile": true,
+        "header-afd64fd64f2c7ad48b57dd91067d0b83": null,
+        "heading": "We got the goods to keep you playing",
+        "heading_size": "title-md",
+        "heading_alignment": "text-left md:items-end md:flex-row",
+        "heading_tag": "h2",
+        "subheading": "",
+        "description": "",
+        "header-13c33bc769e18914b75fde4dde12ed18": null,
+        "highlighted_text": "none",
+        "highlighted_scribble": "circle",
+        "header-219897d2a07e013c2dd00e1013c435cb": null,
+        "color_text": "#000000",
+        "color_background": "#ffffff",
+        "gradient_background": "",
+        "color_highlight": "#fee100",
+        "gradient_highlight": "",
+        "color_button_text": "",
+        "color_button_background": "",
+        "color_button_gradient": "",
+        "header-07ee767f3b6c66f922c0673ec2aef367": null,
+        "padding_top": 52,
+        "padding_bottom": 52,
+        "divider": false,
+        "full_width": false,
+        "rounded": false
+      },
+      "blocks": {
+        "collection_j8qpc": {
+          "type": "collection",
+          "disabled": false,
+          "settings": {
+            "collection": "spare-parts",
+            "products": [],
+            "title": "Spare Parts"
+          }
+        },
+        "collection_BXyCK": {
+          "type": "collection",
+          "disabled": false,
+          "settings": {
+            "collection": "",
+            "products": [
+              "new-rookie-rims-20-pack",
+              "new-rookie-rims-5-pack",
+              "pro-rims-20-pack",
+              "pro-rims-5-pack",
+              "rookie-rims-20-pack",
+              "rookie-rims-5-pack",
+              "standard-rims-20-pack",
+              "weekender-rims-20-pack",
+              "weekender-rims-5-pack"
+            ],
+            "title": "Rims"
+          }
+        },
+        "collection_mWfFf": {
+          "type": "collection",
+          "disabled": false,
+          "settings": {
+            "collection": "",
+            "products": [
+              "new-rookie-set-replacement-net",
+              "rookie-set-net",
+              "pro-combo-replacement-net",
+              "white-combo-pro-replacement-net",
+              "weekender-set-net",
+              "white-weekender-set-replacement-net"
+            ],
+            "title": "Nets"
+          }
+        },
+        "collection_mrRXm": {
+          "type": "collection",
+          "disabled": false,
+          "settings": {
+            "collection": "",
+            "products": [
+              "spikehevvy-weighted-pro-leg-set",
+              "new-rookie-set-replacement-leg",
+              "pro-set-replacement-leg",
+              "rookie-set-replacement-leg",
+              "combo-meal-replacement-leg",
+              "black-combo-meal-replacement-leg",
+              "weekender-set-replacement-leg",
+              "weekender-flag-set-replacement-leg",
+              "white-weekender-set-replacement-leg"
+            ],
+            "title": "Legs"
+          }
+        }
+      },
+      "block_order": [
+        "collection_j8qpc",
+        "collection_BXyCK",
+        "collection_mWfFf",
+        "collection_mrRXm"
+      ],
+      "name": "t:sections.featured-collections.presets.name"
+    },
+    "custom_liquid_E7HM8": {
+      "type": "custom-liquid",
+      "disabled": false,
+      "settings": {
+        "liquid": "<style>\n/* Móvil (default) */\n[id^=\"shopify-section-template--20340880277701__slideshow\"] > div > div > div > div > slideshow-words > div:nth-child(2) > div {\n  position: relative;\n  top: 20px;\n}\n\n/* Tercer elemento en mobile para el nuevo template ID */\n[id^=\"shopify-section-template--20383706874053__slideshow\"] > div > div > div > div > slideshow-words > div:nth-child(3),\n[id^=\"shopify-section-template--20340880277701__slideshow\"] > div > div > div > div > slideshow-words > div:nth-child(3) {\n  position: relative;\n  bottom: 20%;\n}\n\n/* Tablet (900px o menos) */\n@media (max-width: 900px) {\n  [id^=\"shopify-section-template--20340880277701__slideshow\"] > div > div > div > div > slideshow-words > div:nth-child(2) > div {\n    position: relative;\n    bottom: 65%;\n    top: unset;\n  }\n  \n  /* Para el primer elemento en tablet */\n  [id^=\"shopify-section-template--20340880277701__slideshow\"] > div > div > div > div > slideshow-words > div:nth-child(1) {\n    position: relative;\n    bottom: 30%;\n  }\n}\n\n/* BREAKPOINTS PARA SMASH-BUTTON */\n@media (min-width: 1024px) {\n  a.smash-button {\n    margin-right: 8% !important;\n  }\n  \n  /* Primer elemento en desktop (1024px+) - TOP 20% */\n  [id^=\"shopify-section-template--20340880277701__slideshow\"] > div > div > div > div > slideshow-words > div:nth-child(1) {\n    position: relative;\n    top: 20% !important;\n    bottom: unset !important;\n  }\n}\n\n@media (min-width: 1280px) {\n  a.smash-button {\n    margin-right: 10% !important;\n  }\n}\n\n@media (min-width: 1440px) {\n  a.smash-button {\n    margin-right: 16% !important;\n  }\n  \n  /* Para el tercer elemento en desktop grande */\n  [id^=\"shopify-section-template--20340880277701__slideshow\"] > div > div > div > div > slideshow-words > div:nth-child(3) {\n    position: relative;\n    top: 20%;\n  }\n}\n</style>",
+        "header-a95f5938f50e6121c0b7bb2c361b2ea0": null,
+        "color_text": "",
+        "color_background": "",
+        "gradient_background": "",
+        "color_button_text": "",
+        "color_button_background": "",
+        "color_button_gradient": "",
+        "header-12f413ca7043887d3124c368ed9acb1d": null,
+        "padding_top": 72,
+        "padding_bottom": 72,
+        "divider": false,
+        "narrow": false,
+        "rounded": false
+      },
+      "blocks": {},
+      "block_order": [],
+      "name": "t:sections.custom-liquid.presets.name"
+    },
+    "slideshow": {
+      "custom_css": [
+        ".button--primary:hover::after {border: 2px solid #000;}",
+        "split-words strong {color: #fee100;}"
+      ],
+      "settings": {
+        "image_height": "adapt",
+        "banner_object_fit_tablet": "contain",
+        "image_height_mobile": "500px"
+      },
+      "blocks": {
+        "image_TH6xrk": {
+          "type": "image",
+          "disabled": false,
+          "settings": {
+            "image": "shopify://shop_images/Spring_Break_Fixed_4_1.png",
+            "button_position": "right",
+            "button_position_mobile": "center",
+            "image_position": "center center",
+            "image_mobile": "shopify://shop_images/Spring_Fixed_Mobile.png",
+            "header-b306818fa4ec599caaf07346ba6c1506": null,
+            "heading": "",
+            "sub_heading": "",
+            "heading_size": "title-lg tracking-heading",
+            "heading_tag": "h1",
+            "button_label": "Shop Sets",
+            "link_classes": "",
+            "button_font": "sans_serif_n4",
+            "button_link": "https://spikeball.com/collections/sets-bundles",
+            "button_style": "primary",
+            "button_external": false,
+            "button_icon": false
+          }
+        },
+        "image_tLi3gF": {
+          "disabled": false,
+          "settings": {
+            "image": "shopify://shop_images/Spinrg_HP_Web.gif",
+            "button_position_mobile": "center",
+            "image_mobile": "shopify://shop_images/Spring_HP_Mobile.gif",
+            "heading": "",
+            "heading_size": "title-lg tracking-heading",
+            "button_label": "Gear UP",
+            "button_link": "https://spikeball.com/collections/sets-bundles"
+          }
+        },
+        "image_MYHmG": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/SMASH-HP-New_1.png",
+            "button_position": "right",
+            "button_position_mobile": "center",
+            "image_position": "center center",
+            "image_mobile": "shopify://shop_images/SMASH_Holiday_HP_Mobile.png",
+            "header-fa84742f776e42ea20f8098462c64c72": null,
+            "heading": "",
+            "sub_heading": "",
+            "heading_size": "title-lg tracking-heading",
+            "heading_tag": "h2",
+            "button_label": "",
+            "link_classes": "",
+            "button_font": "sans_serif_n4",
+            "button_link": "shopify://pages/landing-page-jan-12-11-00-43",
+            "button_style": "primary",
+            "button_external": true,
+            "button_icon": false
+          }
+        },
+        "image_7idJA": {
+          "type": "image",
+          "disabled": false,
+          "settings": {
+            "image": "shopify://shop_images/Good_Times_Ahead_HP.png",
+            "button_position": "right",
+            "button_position_mobile": "center",
+            "image_position": "center center",
+            "image_mobile": "shopify://shop_images/mobile-good-times.png",
+            "header-3737e2eb3642b6f2c773f882d3903eed": null,
+            "heading": "",
+            "sub_heading": "",
+            "heading_size": "title-lg tracking-heading",
+            "heading_tag": "h2",
+            "button_label": "BUY NOW",
+            "link_classes": "spike-button",
+            "button_font": "sans_serif_n4",
+            "button_link": "shopify://products/titan-set",
+            "button_style": "primary",
+            "button_external": false,
+            "button_icon": false
+          }
+        },
+        "image_6higR": {
+          "type": "image",
+          "disabled": false,
+          "settings": {
+            "image": "shopify://shop_images/Patch-Hoodie-Sale_Edit_1600x900_cc58d7f0-ccd4-4d4b-9123-340386964ede.png",
+            "button_position": "right",
+            "button_position_mobile": "center",
+            "image_position": "bottom center",
+            "image_mobile": "shopify://shop_images/Mobile-Hoodie-Patch_Edit_350x500_47db8346-8dc4-4011-87b4-455daa723eeb.png",
+            "header-bd411616e8e6a6e81cd8228f9bb8aaa6": null,
+            "heading": "",
+            "sub_heading": "",
+            "heading_size": "title-lg tracking-heading",
+            "heading_tag": "h2",
+            "button_label": "BUY NOW",
+            "link_classes": "spike-button",
+            "button_font": "sans_serif_n4",
+            "button_link": "shopify://products/spikeball-signature-patch-hoodie-gray",
+            "button_style": "primary",
+            "button_external": false,
+            "button_icon": false
+          }
+        }
+      },
+      "block_order": [
+        "image_TH6xrk",
+        "image_tLi3gF",
+        "image_MYHmG",
+        "image_7idJA",
+        "image_6higR"
+      ]
+    },
+    "featured-collections": {
+      "custom_css": [
+        ".tab-list .button--secondary {background: transparent; color: #000;}",
+        ".tab-list .button--secondary::after {border: 1px solid #000;}",
+        ".tab-list .button--secondary:hover::after {border: 1px solid #fee100;}"
+      ],
+      "settings": {
+        "product_limit": 8,
+        "columns": 5,
+        "heading": "Grab your set",
+        "description": "",
+        "padding_top": 52
+      },
+      "blocks": {
+        "collection_hKAPkf": {
+          "settings": {
+            "collection": "",
+            "products": [
+              "titan-set",
+              "spikeball-pro-set",
+              "spikeball-weekender-kit",
+              "spikebuoy-2-0",
+              "spikepong"
+            ]
+          }
+        },
+        "collection-1": {
+          "settings": {
+            "products": [
+              "the-new-rookie-kit",
+              "spikeball-weekender-kit"
+            ]
+          }
+        },
+        "collection_UhpGUC": {
+          "settings": {
+            "collection": "apparel-accessories",
+            "products": [
+              "replacement-ball-pump",
+              "pro-combo-replacement-net",
+              "white-combo-pro-replacement-net",
+              "weekender-kit-spares",
+              "white-weekender-set-replacement-net",
+              "weekender-set-net"
+            ]
+          }
+        },
+        "collection-3": {
+          "settings": {
+            "products": [
+              "spikebrite",
+              "spikebrite-ball",
+              "spikebrite-pro-kit-bundle",
+              "glow-in-the-dark-spikeballs",
+              "limited-edition-blackout-pro-set",
+              "spikepaddle-bundle",
+              "spikebuoy-2-0",
+              "retro-weekender-regular-ball",
+              "standard-brite-bundle"
+            ]
+          }
+        },
+        "collection_ApaxQk": {
+          "settings": {
+            "collection": "",
+            "products": [
+              "ball-kit-10",
+              "ball-kit-20",
+              "pro-ball-2-pack",
+              "pro-ball-kit-10-count",
+              "pro-balls-20-pack",
+              "glow-in-the-dark-spikeballs",
+              "fourth-of-july-ball-bundle",
+              "spikepaddle-4-pack"
+            ]
+          }
+        }
+      }
+    },
+    "shop-the-feed": {
+      "settings": {},
+      "blocks": {
+        "feed-1": {
+          "settings": {
+            "hotspot_product_2": "spikeball-set"
+          }
+        },
+        "feed-3": {
+          "settings": {
+            "hotspot_product_2": "spikeball-pro-set"
+          }
+        },
+        "feed_VNN4kf": {
+          "settings": {
+            "hotspot_product_1": "spikebuoy-2-0",
+            "hotspot_product_2": "spikeball-pro-set"
+          }
+        }
+      },
+      "block_order": [
+        "feed-1",
+        "feed-2",
+        "feed-3",
+        "feed_VNN4kf"
+      ]
+    }
+  },
+  "order": [
+    "slideshow",
+    "rich_text_WnnWdk",
+    "featured-collections",
+    "featured_collections_VY66B",
+    "video-with-text-overlay",
+    "shop_the_look_FNLjf",
+    "image_with_button_wVTdH",
+    "images_with_text_9P8rk",
+    "featured_collections_AEbpF",
+    "rich-text-1",
+    "shop-the-feed",
+    "testimonials_P8Lmjm",
+    "17457707526307583d",
+    "custom_liquid_E7HM8"
+  ]
+}

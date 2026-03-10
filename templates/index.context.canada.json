@@ -1,0 +1,399 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "index.json",
+  "context": {
+    "market": "canada"
+  },
+  "sections": {
+    "image_with_text_overlay_QUt7eg": {
+      "type": "image-with-text-overlay",
+      "disabled": true,
+      "settings": {
+        "transparent_header": false,
+        "image": "shopify://shop_images/hero_titan_people01.jpg",
+        "image_height": "750px",
+        "content_width": "small",
+        "content_position": "md:items-center md:justify-center",
+        "text_alignment": "center",
+        "header-9efedae4166c73d1ef8fa28633e77665": null,
+        "image_mobile": "shopify://shop_images/hero_titan_people01.jpg",
+        "image_height_mobile": "500px",
+        "content_position_mobile": "items-center justify-center",
+        "text_alignment_mobile": "center",
+        "header-0529f576103030af40b72f85c8a670ad": null,
+        "color_text": "#ffffff",
+        "color_highlight": "#e0a580",
+        "gradient_highlight": "",
+        "color_button_text": "#171717",
+        "color_button_background": "#fee100",
+        "color_button_gradient": "",
+        "color_overlay": "#171717",
+        "overlay_opacity": 0,
+        "header-5462049f36344fa8fff4667ad205294c": null,
+        "padding_top": 20,
+        "padding_bottom": 20,
+        "divider": false,
+        "full_width": false,
+        "rounded": true,
+        "enable_parallax": true,
+        "parallax_direction": "vertical"
+      },
+      "blocks": {
+        "image_qEXGg9": {
+          "type": "image",
+          "disabled": false,
+          "settings": {
+            "image": "shopify://shop_images/Spikeball-Logo-linear-yellow_aae5a939-430b-4f4a-8947-9d456e5277ad.png",
+            "image_width": "custom",
+            "image_max_width": 400,
+            "image_max_width_mobile": 180
+          }
+        },
+        "image_qHyMMY": {
+          "type": "image",
+          "disabled": false,
+          "settings": {
+            "image": "shopify://shop_images/Spikeball-TITAN-Logo---white.webp",
+            "image_width": "custom",
+            "image_max_width": 600,
+            "image_max_width_mobile": 280
+          }
+        },
+        "text_mKfMp7": {
+          "type": "text",
+          "disabled": false,
+          "settings": {
+            "text": "<p>Keeps up with your hustle. And your trash talk.</p>",
+            "text_size": "subtext-xl",
+            "text_max_size": 70,
+            "text_font": "body",
+            "secondary_color": false,
+            "header-68b2f9897afc5433483bea495499ab6f": null,
+            "highlighted_text": "none",
+            "highlighted_scribble": "circle"
+          }
+        },
+        "button_MVMycB": {
+          "type": "button",
+          "disabled": false,
+          "settings": {
+            "button_label": "GET TITAN",
+            "button_link": "shopify://pages/titan-spikeball-gear",
+            "button_style": "primary",
+            "button_size": "md",
+            "button_external": false,
+            "button_icon": false
+          }
+        }
+      },
+      "block_order": [
+        "image_qEXGg9",
+        "image_qHyMMY",
+        "text_mKfMp7",
+        "button_MVMycB"
+      ],
+      "name": "Hero Banner Static - Image with text overlay"
+    },
+    "slideshow_n4b6kd": {
+      "type": "slideshow",
+      "disabled": false,
+      "settings": {
+        "autoplay": true,
+        "autoplay_speed": 7,
+        "show_navigation": true,
+        "image_height": "900px",
+        "banner_object_fit_desktop": "cover",
+        "banner_object_fit_tablet": "contain",
+        "banner_object_fit_mobile": "cover",
+        "content_width": "large",
+        "header-a57c2c0ee8577c7746052eb51a47d155": null,
+        "image_height_mobile": "500px",
+        "header-2ccd6a5c72b0130c2ca75bf36b04a23c": null,
+        "color_text": "#ffffff",
+        "color_background": "#ffffff",
+        "gradient_background": "",
+        "color_button_text": "#000000",
+        "color_button_background": "#fee100",
+        "color_button_gradient": "",
+        "color_overlay": "#000000",
+        "overlay_opacity": 5,
+        "header-d59c7f917f26083e08f3f17135791cf5": null,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "divider": false,
+        "full_width": true,
+        "rounded": false,
+        "enable_parallax": false,
+        "parallax_direction": "vertical"
+      },
+      "blocks": {
+        "image_PyDnh": {
+          "type": "image",
+          "disabled": false,
+          "settings": {
+            "image": "shopify://shop_images/Spring_Break_Fixed_4_1.png",
+            "button_position": "right",
+            "button_position_mobile": "center",
+            "image_position": "center center",
+            "image_mobile": "shopify://shop_images/Spring_Fixed_Mobile.png",
+            "header-5c189dd6a38e8d0ffe42d72f7717560d": null,
+            "heading": "",
+            "sub_heading": "",
+            "heading_size": "title-lg tracking-heading",
+            "heading_tag": "h1",
+            "button_label": "Shop Sets",
+            "link_classes": "",
+            "button_font": "sans_serif_n4",
+            "button_link": "https://spikeball.com/collections/sets-bundles",
+            "button_style": "primary",
+            "button_external": false,
+            "button_icon": false
+          }
+        },
+        "image_tgdBe": {
+          "type": "image",
+          "disabled": false,
+          "settings": {
+            "image": "shopify://shop_images/Spinrg_HP_Web.gif",
+            "button_position": "center-right",
+            "button_position_mobile": "center",
+            "image_position": "center center",
+            "image_mobile": "shopify://shop_images/Spring_HP_Mobile.gif",
+            "header-f9c8c8adf314ea6662a936b3a5227557": null,
+            "heading": "",
+            "sub_heading": "",
+            "heading_size": "title-md",
+            "heading_tag": "h1",
+            "button_label": "Gear UP",
+            "link_classes": "holiday-btn",
+            "button_font": "sans_serif_n4",
+            "button_link": "https://spikeball.com/collections/sets-bundles",
+            "button_style": "primary",
+            "button_external": false,
+            "button_icon": false
+          }
+        },
+        "image_qQ7fY": {
+          "type": "image",
+          "disabled": false,
+          "settings": {
+            "image": "shopify://shop_images/image.png",
+            "button_position": "right",
+            "button_position_mobile": "center",
+            "image_position": "center center",
+            "image_mobile": "shopify://shop_images/IMG_8143.png",
+            "header-070c20d252a6d6c26d9703824ac00efc": null,
+            "heading": "",
+            "sub_heading": "",
+            "heading_size": "title-lg tracking-heading",
+            "heading_tag": "h2",
+            "button_label": "BUY NOW",
+            "link_classes": "spike-button",
+            "button_font": "sans_serif_n4",
+            "button_link": "shopify://products/spikeball-titan-set",
+            "button_style": "primary",
+            "button_external": false,
+            "button_icon": false
+          }
+        },
+        "image_gF9CP": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Spikeball_App_HP_Web.png",
+            "button_position": "right",
+            "button_position_mobile": "right",
+            "image_position": "center center",
+            "image_mobile": "shopify://shop_images/Spikeball_App_HP_Mobile.png",
+            "header-9be446b3b18d64c38517935b262168b6": null,
+            "heading": "",
+            "sub_heading": "",
+            "heading_size": "title-lg tracking-heading",
+            "heading_tag": "h2",
+            "button_label": "GET THE APP",
+            "link_classes": "",
+            "button_font": "sans_serif_n4",
+            "button_link": "https://spikeball.com/pages/spikeball-app/",
+            "button_style": "primary",
+            "button_external": false,
+            "button_icon": false
+          }
+        },
+        "image_69MFb": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Smash_Holiday_HP.png",
+            "button_position": "right",
+            "button_position_mobile": "center",
+            "image_position": "center center",
+            "image_mobile": "shopify://shop_images/SMASH_Holiday_HP_Mobile.png",
+            "header-e428959c7ee62c092aa0a931c89fce8d": null,
+            "heading": "",
+            "sub_heading": "",
+            "heading_size": "title-lg tracking-heading",
+            "heading_tag": "h2",
+            "button_label": "GET THE GAME",
+            "link_classes": "smash-button",
+            "button_font": "sans_serif_n4",
+            "button_link": "https://linktr.ee/spikeballsmash",
+            "button_style": "primary",
+            "button_external": true,
+            "button_icon": false
+          }
+        }
+      },
+      "block_order": [
+        "image_PyDnh",
+        "image_tgdBe",
+        "image_qQ7fY",
+        "image_gF9CP",
+        "image_69MFb"
+      ],
+      "name": "Dynamic Hero - Slideshow"
+    },
+    "custom_liquid_6PiHy": {
+      "type": "custom-liquid",
+      "disabled": false,
+      "settings": {
+        "liquid": "<style>\n/* Móvil (default) */\n[id^=\"shopify-section-template--20340880277701__slideshow\"] > div > div > div > div > slideshow-words > div:nth-child(2) > div {\n  position: relative;\n  top: 20px;\n}\n\n/* Tablet (900px o menos) */\n@media (max-width: 900px) {\n  [id^=\"shopify-section-template--20340880277701__slideshow\"] > div > div > div > div > slideshow-words > div:nth-child(2) > div {\n    position: relative;\n    bottom: 65%;\n    top: unset;\n  }\n  \n  /* Para el primer elemento en tablet */\n  [id^=\"shopify-section-template--20340880277701__slideshow\"] > div > div > div > div > slideshow-words > div:nth-child(1) {\n    position: relative;\n    bottom: 30%;\n  }\n}\n\n/* BREAKPOINTS PARA SMASH-BUTTON */\n@media (min-width: 1024px) {\n  a.smash-button {\n    margin-right: 8% !important;\n  }\n}\n\n@media (min-width: 1280px) {\n  a.smash-button {\n    margin-right: 10% !important;\n  }\n}\n\n@media (min-width: 1440px) {\n  a.smash-button {\n    margin-right: 16% !important;\n  }\n  \n  /* Para el tercer elemento en desktop grande */\n  [id^=\"shopify-section-template--20340880277701__slideshow\"] > div > div > div > div > slideshow-words > div:nth-child(3) {\n    position: relative;\n    top: 20%;\n  }\n}\n</style>",
+        "header-2b67d876ee4c93d05cf2c05d741cad59": null,
+        "color_text": "",
+        "color_background": "",
+        "gradient_background": "",
+        "color_button_text": "",
+        "color_button_background": "",
+        "color_button_gradient": "",
+        "header-24addb206dec9ce3031dd4337b0cb520": null,
+        "padding_top": 72,
+        "padding_bottom": 72,
+        "divider": false,
+        "narrow": false,
+        "rounded": false
+      },
+      "blocks": {},
+      "block_order": [],
+      "name": "t:sections.custom-liquid.presets.name"
+    },
+    "slideshow": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {
+        "image_9FwQVm": {
+          "type": "image",
+          "disabled": false,
+          "settings": {
+            "image": "shopify://shop_images/Spinrg_HP_Web.gif",
+            "button_position": "center",
+            "button_position_mobile": "right",
+            "image_position": "center center",
+            "image_mobile": "shopify://shop_images/Spring_HP_Mobile.gif",
+            "header-2aedea5ac359d4fd0112f8ef79236a1d": null,
+            "heading": "",
+            "sub_heading": "",
+            "heading_size": "title-md",
+            "heading_tag": "h1",
+            "button_label": "Shop Gifts",
+            "link_classes": "holiday-btn",
+            "button_font": "sans_serif_n4",
+            "button_link": "https://spikeball.com/en-can/pages/holiday-lander-page-ca",
+            "button_style": "primary",
+            "button_external": false,
+            "button_icon": false
+          }
+        },
+        "image_tLi3gF": {
+          "disabled": false,
+          "settings": {
+            "image": "shopify://shop_images/clipboard-image-1748050638_webp.webp",
+            "heading": "Calling all pros, the standard has been raised. Introducing<strong> TITAN</strong>",
+            "button_label": "Check it Out",
+            "button_link": "shopify://pages/titan-spikeball-gear"
+          }
+        },
+        "image_hN8p6x": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/SpikePong_Holiday_Desktop-Hero_banner_V4_.2560x1440jpg.jpg",
+            "button_position": "right",
+            "button_position_mobile": "right",
+            "image_position": "center center",
+            "image_mobile": "shopify://shop_images/SpikePong_Holiday_Mobile-Hero_banner_V4_1300x1800_1df8ca20-3880-41af-9c30-9319161e6ecd.jpg",
+            "header-af7c805add24499dc5df4f863e34e2cc": null,
+            "heading": "",
+            "sub_heading": "",
+            "heading_size": "title-md",
+            "heading_tag": "h1",
+            "button_label": "Claim Your Title",
+            "link_classes": "holiday-btn",
+            "button_font": "sans_serif_n4",
+            "button_link": "https://spikeball.com/en-can/pages/holiday-lander-page-ca",
+            "button_style": "primary",
+            "button_external": false,
+            "button_icon": false
+          }
+        },
+        "image_8iJDMU": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Live-on-Kickstarter_ac358c73-6135-476a-86cb-57aabdd3e869.png",
+            "button_position": "right",
+            "button_position_mobile": "right",
+            "image_position": "center center",
+            "image_mobile": "shopify://shop_images/spikepong_vertical_9x16_v2_c75e888c-8aca-4099-8be2-ff823315abf7.jpg",
+            "header-b9aa7149e16914fcb23fb0c3531025c6": null,
+            "heading": ".",
+            "sub_heading": "",
+            "heading_size": "title-sm",
+            "heading_tag": "p",
+            "button_label": "Claim Yours Now",
+            "link_classes": "",
+            "button_font": "sans_serif_n4",
+            "button_link": "https://www.kickstarter.com/projects/spikepong/spikepong-by-spikeball",
+            "button_style": "primary",
+            "button_external": false,
+            "button_icon": false
+          }
+        }
+      },
+      "block_order": [
+        "image_9FwQVm",
+        "image_tLi3gF",
+        "image_hN8p6x",
+        "image_8iJDMU"
+      ]
+    },
+    "featured-collections": {
+      "settings": {},
+      "blocks": {
+        "collection_UhpGUC": {
+          "disabled": true,
+          "settings": {}
+        }
+      }
+    }
+  },
+  "order": [
+    "image_with_text_overlay_QUt7eg",
+    "slideshow_n4b6kd",
+    "slideshow",
+    "featured-collections",
+    "collection-list",
+    "rich-text-1",
+    "video-with-text-overlay",
+    "shop-the-feed",
+    "testimonials_P8Lmjm",
+    "17457707526307583d",
+    "custom_liquid_6PiHy"
+  ]
+}

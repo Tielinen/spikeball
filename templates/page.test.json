@@ -1,0 +1,89 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "slideshow_BHcwXb": {
+      "type": "slideshow",
+      "blocks": {
+        "image_aXgNpy": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/BFCM-2560x1440.png",
+            "button_position": "right",
+            "image_position": "center center",
+            "image_mobile": "shopify://shop_images/BFCM-1300x1800_2.png",
+            "heading": "",
+            "sub_heading": "",
+            "heading_size": "title-md",
+            "heading_tag": "h1",
+            "button_label": "Shop now",
+            "link_classes": "",
+            "button_font": "sans_serif_n4",
+            "button_link": "shopify://pages/access-spikeball-titan-set-preview",
+            "button_style": "primary",
+            "button_external": false,
+            "button_icon": false
+          }
+        }
+      },
+      "block_order": [
+        "image_aXgNpy"
+      ],
+      "name": "Dynamic Hero - Slideshow",
+      "settings": {
+        "autoplay": true,
+        "autoplay_speed": 7,
+        "show_navigation": true,
+        "image_height": "750px",
+        "content_width": "large",
+        "image_height_mobile": "500px",
+        "color_text": "#ffffff",
+        "color_background": "#ffffff",
+        "gradient_background": "",
+        "color_button_text": "#000000",
+        "color_button_background": "#fee100",
+        "color_button_gradient": "",
+        "color_overlay": "#000000",
+        "overlay_opacity": 5,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "divider": false,
+        "full_width": true,
+        "rounded": false,
+        "enable_parallax": false,
+        "parallax_direction": "vertical"
+      }
+    },
+    "main-page": {
+      "type": "main-page",
+      "settings": {
+        "heading_size": "title-xl tracking-heading",
+        "heading_alignment": "text-left",
+        "heading_tag": "h1",
+        "text_size": "text-base",
+        "padding_top": 72,
+        "padding_bottom": 120,
+        "divider": false,
+        "narrow": true,
+        "rounded": false
+      }
+    },
+    "lookbook_with_button_HVaDEJ": {
+      "type": "left_right_images",
+      "name": "Image with Animated Button",
+      "settings": {}
+    }
+  },
+  "order": [
+    "slideshow_BHcwXb",
+    "main-page",
+    "lookbook_with_button_HVaDEJ"
+  ]
+}

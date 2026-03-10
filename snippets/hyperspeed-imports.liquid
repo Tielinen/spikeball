@@ -1,0 +1,70 @@
+{% comment %}DO NOT MODIFY. Any changes made here may be overwritten by Hyperspeed.{% endcomment %}
+<!-- Hyperspeed:346708 -->
+<!-- hs-shared_id:009d472b -->
+
+{% render 'hs-critical-css' %}
+
+<script>window.HS_JS_OVERRIDES = {{ shop.metaobjects['app--2675107--hyperspeed_script_settings']['app--2675107--hyperspeed-script-settings-ms4sct36'].scripts.value.smart_defer_js | json }};</script>
+<script>!function(e,t){if("object"==typeof exports&&"object"==typeof module)module.exports=t();else if("function"==typeof define&&define.amd)define([],t);else{var n=t();for(var o in n)("object"==typeof exports?exports:e)[o]=n[o]}}(self,(()=>(()=>{"use strict";var e={};(e=>{"undefined"!=typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(e,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(e,"__esModule",{value:!0})})(e);const t="hyperscript/defer-load",n="ON_ACTION",o=["window.Station.Apps.Tabs",".replace('no-js', 'js')","onLoadStylesheet()","window.onpageshow","spratlyThemeSettings","lazysizes","window.MinimogSettings","onloadt4relcss","asyncLoad","_bstrLocale","window.PandectesSettings","window.Rivo.common","__engine_loaded"],s=window.HS_JS_OVERRIDES||[];function r(e,t){const n=!e||"string"!=typeof e,r=t&&t.hasAttribute("hs-ignore"),i=t&&t.innerHTML,c=t&&"application/ld+json"===t.getAttribute("type")||i&&o.some((e=>t.innerHTML.includes(e)));if(!t&&n||r||c)return null;{const n=s.find((n=>e&&e.includes(n.match)||i&&t.innerHTML.includes(n.match)));return n?function(e,t){let n=t;if(e.cdn){n=`https://cdn.hyperspeed.me/script/${t.replace(/^(http:\/\/|https:\/\/|\/\/)/,"")}`}return{load_method:e.load_method||"default",src:n}}(n,e):null}}window.HS_LOAD_ON_ACTION_SCRIPTS=window.HS_LOAD_ON_ACTION_SCRIPTS||[];const i=document.createElement,c={src:Object.getOwnPropertyDescriptor(HTMLScriptElement.prototype,"src"),type:Object.getOwnPropertyDescriptor(HTMLScriptElement.prototype,"type")},l=HTMLScriptElement.prototype.setAttribute,p=Symbol("hs-setting");function d(e,n){window.HS_LOAD_ON_ACTION_SCRIPTS.push([e,n]),e.type=t;const o=function(n){e.getAttribute("type")===t&&n.preventDefault(),e.removeEventListener("beforescriptexecute",o)};e.addEventListener("beforescriptexecute",o)}return document.createElement=function(...e){if("script"!==e[0].toLowerCase()||window.hsUnblocked)return i.apply(document,e);const o=i.apply(document,e);try{Object.defineProperties(o,{src:{...c.src,set(e){if(this[p])c.src.set.call(this,e);else{this[p]=!0;try{const o=r(e,null),s=o&&o.load_method===n,i=o?o.src:e;s&&c.type.set.call(this,t),c.src.set.call(this,i)}finally{this[p]=!1}}}},type:{...c.type,set(e){if(this[p])return void c.type.set.call(this,e);const s=r(o.src,null),i=s&&s.load_method===n;c.type.set.call(this,i?t:e)}}}),o.setAttribute=function(e,t){if("src"===e||"type"===e){if(this[p])return void c[e].set.call(this,t);this[p]=!0;try{this[e]=t}finally{this[p]=!1}}else l.call(this,e,t)}}catch(e){console.warn("HyperScripts: unable to prevent script execution for script src ",o.src,".\n",'A likely cause would be because you are using a third-party browser extension that monkey patches the "document.createElement" function.')}return o},window.hsScriptObserver=new MutationObserver((e=>{for(let o=0;o<e.length;o++){const{addedNodes:s}=e[o];for(let e=0;e<s.length;e++){const o=s[e];if(1===o.nodeType&&"SCRIPT"===o.tagName)if(o.type===t)d(o,null);else{const e=r(o.src,o);e&&e.load_method===n&&d(o,o.type===t?null:o.type)}}}})),window.hsScriptObserver.observe(document.documentElement,{childList:!0,subtree:!0}),e})()));</script>
+
+<!-- Lazyload + Responsive Images-->
+<script defer src="{{ 'hs-lazysizes.min.js' | asset_url }}"></script>
+<link rel="stylesheet" href="{{ 'hs-image-blur.css' | asset_url }}" media="print" onload="this.media='all'; this.onload = null">
+<!-- Third party app optimization -->
+<!-- Is an app not updating? Just click Rebuild Cache in Hyperspeed. -->
+<!-- Or, stop deferring the app by clicking View Details on App Optimization in your Theme Optimization settings. -->
+<script hs-ignore>{% render 'hs-3p-optimize.js' %}</script>
+
+<!-- instant.load -->
+<script defer src="{{ 'hs-instantload.min.js' | asset_url }}"></script>
+
+<!-- defer JS until action -->
+<script async src="{{ 'hs-script-loader.min.js' | asset_url }}"></script>
+
+{%- assign preloads = shop.metaobjects['app--2675107--hyperspeed_image_preloads']['app--2675107--hyperspeed-image-preloads-tefjf5gb'].image_preloads.value -%}
+
+{% if template.name == 'index' %}
+<!-- Preload LCP Image -->
+{% assign base_url = 'https://' | append: request.host -%}
+{%- for preload in preloads.home -%}
+{%- assign preload_sizes = preload.sizes -%}
+{%- assign preload_src = preload.src | replace: 'HS_URL_PLACEHOLDER', base_url -%}
+{%- assign preload_srcset = preload.srcset | replace: 'HS_URL_PLACEHOLDER', base_url -%}
+{%- assign preload_media = preload.media -%}
+<link
+    rel="preload"
+    as="image"
+    href="{{ preload_src }}"
+    imagesrcset="{{ preload_srcset }}"
+    imagesizes="{{ preload_sizes }}"
+    media="{{ preload_media }}"
+/>
+{%- endfor -%}
+{%- endif -%}
+
+{% if template.name == 'product' %}
+<!-- Preload LCP Product Image -->
+{% for preload in preloads.product -%}
+{%- assign preload_src_width = preload.src -%}
+{%- assign preload_product = product.selected_or_first_available_variant.featured_media | default: product.featured_media -%}
+{%- assign widths = preload.srcset | split: "," -%}
+{%- if preload.tag_type == 'img_url' -%}
+<link
+    rel="preload"
+    as="image"
+    href="{{ preload_product.src | img_url: preload_src_width }}"
+    imagesizes="{{ preload.sizes }}"
+    {% if widths -%}imagesrcset="{% for width in widths %}{{ preload_product.src | img_url: width }} {{ width }}w{% unless forloop.last %}, {% endunless %}{% endfor %}"{%- endif -%}
+/>
+{%- elsif preload.tag_type == 'image_url' -%}
+<link
+    rel="preload"
+    as="image"
+    href="{{ preload_product.src | image_url: width: preload_src_width }}"
+    imagesizes="{{ preload.sizes }}"
+    {% if widths -%}imagesrcset="{% for width in widths %}{{ preload_product.src | image_url: width: width }} {{ width }}w{% unless forloop.last %}, {% endunless %}{% endfor %}"{%- endif -%}
+/>
+{%- endif -%}
+{%- endfor -%}
+{%- endif -%}
+

@@ -1,0 +1,60 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "product.json",
+  "context": {
+    "market": "us"
+  },
+  "sections": {
+    "main-product": {
+      "settings": {
+        "image_ratio": "adapt",
+        "image_zoom": "hover"
+      },
+      "blocks": {
+        "back_in_stock_VyMJw": {
+          "type": "back_in_stock",
+          "disabled": false,
+          "settings": {
+            "paragraph-048eba8f8851f4c751169e8b885ba9de": null,
+            "paragraph-120b88636bc473d9c82f0f5469877b18": null,
+            "heading": "",
+            "description": "<p>Sign up to be the first to know when it's backk</p>"
+          }
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "description",
+        "countdown",
+        "variant_picker",
+        "inventory",
+        "buy_buttons",
+        "liquid_8wYQiz",
+        "back_in_stock_VyMJw",
+        "pickup_availability",
+        "share",
+        "complementary",
+        "text-1",
+        "text-2",
+        "text-3",
+        "text-4",
+        "sticky_buy_button"
+      ]
+    },
+    "custom_liquid_LKbUge": {
+      "settings": {
+        "liquid": "<style>\n  /* CSS específico para Spikepong */\n  {% if product.handle == 'spikepong' %}\n#Inventory-template--20274138087621__main-product-8449435173061,#ProductInfo-template--20274138087621__main-product-8449435173061 > div.product__text.first{\ndisplay:none;\n}\n  {% endif %}\n</style>"
+      },
+      "blocks": {}
+    }
+  }
+}

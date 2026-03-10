@@ -1,0 +1,294 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main-collection-banner": {
+      "type": "main-collection-banner",
+      "blocks": {
+        "description_Y4pjRT": {
+          "type": "description",
+          "disabled": true,
+          "settings": {
+            "text_size": "subtext-sm",
+            "text_max_size": 20,
+            "text_font": "body",
+            "secondary_color": false
+          }
+        },
+        "breadcrumb": {
+          "type": "breadcrumb",
+          "disabled": true,
+          "settings": {
+            "show_collections_link": false
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {
+            "title_size": "title-md"
+          }
+        }
+      },
+      "block_order": [
+        "description_Y4pjRT",
+        "breadcrumb",
+        "title"
+      ],
+      "settings": {
+        "transparent_header": true,
+        "show_image": true,
+        "image_height": "450px",
+        "content_position": "md:items-end md:justify-start",
+        "text_alignment": "left",
+        "image_height_mobile": "200px",
+        "content_position_mobile": "items-end justify-start",
+        "text_alignment_mobile": "left",
+        "color_text": "#ffffff",
+        "color_overlay": "#000000",
+        "overlay_opacity": 40,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "divider": false,
+        "full_width": true,
+        "rounded": true,
+        "enable_parallax": true,
+        "parallax_direction": "vertical"
+      }
+    },
+    "main-collection": {
+      "type": "main-collection",
+      "blocks": {
+        "description_qYDBn8": {
+          "type": "description",
+          "disabled": true,
+          "settings": {}
+        },
+        "subcollections": {
+          "type": "subcollections",
+          "settings": {
+            "menu": "",
+            "per_row": 5,
+            "show_count": false
+          }
+        },
+        "promotion_video_ndUjKb": {
+          "type": "promotion_video",
+          "disabled": true,
+          "settings": {
+            "position": 4,
+            "column_size": "1",
+            "video": "shopify://files/videos/BRITE_W_O_TEXT.mp4",
+            "video_url": "",
+            "description": "",
+            "heading": "Find Your Circle",
+            "content": "<p>Whether you’re new to the game or looking to rally with others, there’s a crew waiting for you. Discover clubs, camps, leagues, and more.</p>",
+            "button_label": "Explore Communities",
+            "button_link": "shopify://pages/communities",
+            "button_style": "secondary",
+            "button_external": false,
+            "button_icon": true,
+            "content_position": "md:items-center",
+            "text_alignment": "center",
+            "video_url_mobile": "",
+            "content_position_mobile": "items-center",
+            "text_alignment_mobile": "center",
+            "color_text": "#ffffff",
+            "color_button_text": "#171717",
+            "color_button_background": "#ffffff",
+            "color_button_gradient": "",
+            "color_overlay": "#171717",
+            "overlay_opacity": 40
+          }
+        },
+        "promotion_8R68iJ": {
+          "type": "promotion",
+          "disabled": true,
+          "settings": {
+            "position": 5,
+            "column_size": "1",
+            "image": "shopify://shop_images/clipboard-image-1751039126.webp",
+            "heading": "You're about to win $2.200",
+            "content": "<p>+flights, gear and title of a lifetime</p>",
+            "button_label": "Claim your giveaway!",
+            "button_link": "https://spikeball.com/pages/official-sponsor-of-summer-giveaway",
+            "button_style": "secondary",
+            "button_external": false,
+            "button_icon": true,
+            "content_position": "md:items-end",
+            "text_alignment": "left",
+            "image_mobile": "shopify://shop_images/clipboard-image-1751039126.webp",
+            "content_position_mobile": "items-end",
+            "text_alignment_mobile": "left",
+            "color_text": "#ffffff",
+            "color_button_text": "#4d5940",
+            "color_button_background": "#ffffff",
+            "color_button_gradient": "",
+            "color_overlay": "#000000",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "description_qYDBn8",
+        "subcollections",
+        "promotion_video_ndUjKb",
+        "promotion_8R68iJ"
+      ],
+      "custom_css": [
+        ".facet-wrapper .button--secondary::after {border: 1px solid #000000;}",
+        ".facet-wrapper .button--secondary:hover::after {border: 1px solid #fee100;}",
+        ".facet-wrapper .button--secondary:hover {background: #fee100;}",
+        ".facet-wrapper .button--secondary span {color: #000000;}",
+        "facet-sort .button--secondary::after {border: 1px solid #000000;}",
+        "facet-sort .button--secondary .btn-text .sort-header {color: #000000;}",
+        ".product-card--promo .product-card__media {min-height: 280px;}"
+      ],
+      "settings": {
+        "products_per_page": 12,
+        "columns": 4,
+        "columns_mobile": "2",
+        "pagination": "paginated",
+        "enable_filtering": true,
+        "filter_collapsed": false,
+        "filter_type": "drawer",
+        "filter_color_swatches": true,
+        "enable_sorting": true,
+        "padding_top": 40,
+        "padding_bottom": 60,
+        "divider": false,
+        "full_width": false,
+        "rounded": true
+      }
+    },
+    "images-with-text-overlay": {
+      "type": "images-with-text-overlay",
+      "blocks": {
+        "image": {
+          "type": "image",
+          "settings": {
+            "image_width": "custom",
+            "image_max_width": 50,
+            "image_max_width_mobile": 50
+          }
+        },
+        "spacing": {
+          "type": "spacing",
+          "settings": {
+            "height": 80,
+            "height_mobile": 20
+          }
+        },
+        "subheading": {
+          "type": "subheading",
+          "settings": {
+            "subheading": "Built for Big Plays.",
+            "subheading_size": "subtitle-md",
+            "secondary_color": false
+          }
+        },
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Find the Perfect Kit, Ball, or Upgrade",
+            "heading_size": "title-md",
+            "heading_tag": "h2",
+            "highlighted_text": "none",
+            "highlighted_scribble": "circle"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>From beginner sets to pro-level gear, we’ve got everything you need to start playing or take your game to the next level.<br/><br/>Explore Spikeball sets, spare parts, apparel, and bundles—designed for epic rallies, fierce tournaments, and backyard showdowns.<br/><br/><em>Find your circle</em>, upgrade your setup, and get ready to play your way.</p>",
+            "text_size": "subtext-md",
+            "text_max_size": 32,
+            "text_font": "body",
+            "secondary_color": false,
+            "highlighted_text": "scribble",
+            "highlighted_scribble": "squiggle-underline"
+          }
+        }
+      },
+      "block_order": [
+        "image",
+        "spacing",
+        "subheading",
+        "heading",
+        "text"
+      ],
+      "settings": {
+        "transparent_header": false,
+        "image_height": "650px",
+        "content_width": "small",
+        "content_position": "md:items-center md:justify-start",
+        "text_alignment": "left",
+        "image_1": "shopify://shop_images/spikeball-bg-sets.jpg",
+        "image_2": "shopify://shop_images/media_7fbc8782-5f07-4518-a6cb-f58298618da4.png",
+        "image_3": "shopify://shop_images/SpikeBuoy-Weekender-Lifestyle-6-crop_1.jpg",
+        "image_4": "shopify://shop_images/clipboard-image-1747673135.webp",
+        "image_5": "shopify://shop_images/media_40192995-9183-402c-bd4a-358fe755f002.jpg",
+        "image_height_mobile": "500px",
+        "content_position_mobile": "items-center justify-start",
+        "text_alignment_mobile": "left",
+        "color_text": "#ffffff",
+        "color_highlight": "#fee100",
+        "gradient_highlight": "",
+        "color_button_text": "#171717",
+        "color_button_background": "#ffffff",
+        "color_button_gradient": "",
+        "color_overlay": "#171717",
+        "overlay_opacity": 100,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "divider": false,
+        "full_width": true,
+        "rounded": true,
+        "enable_parallax": true
+      }
+    },
+    "recently-viewed": {
+      "type": "recently-viewed",
+      "settings": {
+        "product_limit": 6,
+        "columns": 4,
+        "carousel_on_desktop": true,
+        "columns_mobile": "1",
+        "swipe_on_mobile": true,
+        "heading": "Players Also Purchased",
+        "heading_size": "title-md",
+        "heading_alignment": "text-left md:items-end md:flex-row",
+        "heading_tag": "h2",
+        "subheading": "",
+        "description": "",
+        "highlighted_text": "none",
+        "highlighted_scribble": "circle",
+        "color_text": "",
+        "color_background": "",
+        "gradient_background": "",
+        "color_highlight": "",
+        "gradient_highlight": "",
+        "color_button_text": "",
+        "color_button_background": "",
+        "color_button_gradient": "",
+        "padding_top": 72,
+        "padding_bottom": 80,
+        "divider": false,
+        "full_width": false,
+        "rounded": true
+      }
+    }
+  },
+  "order": [
+    "main-collection-banner",
+    "main-collection",
+    "images-with-text-overlay",
+    "recently-viewed"
+  ]
+}

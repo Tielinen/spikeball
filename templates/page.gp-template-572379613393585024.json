@@ -1,0 +1,29 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "gp_section_572380037655823175": {
+      "settings": {
+        "checksum": "c034490bf17a05ee1e3d83f3bae802ca37ece3f5e47d3bd47b9756d7c715ea90_1_1_1_0__1",
+        "gg1mNaJ0RRF_text": "<p>Don’t forget you can also email your content to us at <a href=\"mailto: gameon@spikeball.com\" target=\"_blank\"><u>gameon@spikeball.com</u></a></p>",
+        "ggCoAU5W2iv_label": "<p>Upload media</p>",
+        "ggJHjiYFx7z_text": "<p>Send us your best photos and videos for a chance to be featured on our social channels.&nbsp;</p>",
+        "ggOgjuLunfv_text": "Got Spikeball Content?! 😏",
+        "ggXUSGUV-Yw_label": "<p>Send through email</p>",
+        "ggyS04Pp6tI_text": "Upload your content and don't forget to drop your social handles so we can tag you 😎🔥",
+        "section_preload": "true"
+      },
+      "type": "gp-section-572380037655823175"
+    }
+  },
+  "order": [
+    "gp_section_572380037655823175"
+  ]
+}

@@ -1,0 +1,55 @@
+{% doc %}
+  @prompt
+    Remove or disable 3D interactive product viewer that only works on desktop but not mobile devices. Hide the 3D model element completely from the product page.
+
+{% enddoc %}
+{% assign ai_gen_id = block.id | replace: '_', '' | downcase %}
+
+{% style %}
+  .ai-3d-model-remover-{{ ai_gen_id }} {
+    display: none;
+  }
+  
+  {% if block.settings.hide_3d_model %}
+    .product-media-modal__model,
+    .product__media-icon--model,
+    .product__media--model,
+    model-viewer,
+    .shopify-model-viewer-ui {
+      display: none !important;
+    }
+  {% endif %}
+{% endstyle %}
+
+<div class="ai-3d-model-remover-{{ ai_gen_id }}" {{ block.shopify_attributes }}>
+  <!-- This block has no visible content, it only applies CSS to hide 3D model elements -->
+</div>
+
+{% schema %}
+{
+  "name": "3D Model Remover",
+  "tag": null,
+  "settings": [
+    {
+      "type": "header",
+      "content": "3D Model Settings"
+    },
+    {
+      "type": "checkbox",
+      "id": "hide_3d_model",
+      "label": "Hide 3D model viewer",
+      "default": true,
+      "info": "Completely removes the 3D model viewer from product pages"
+    },
+    {
+      "type": "paragraph",
+      "content": "Use this block to hide 3D model viewers that may not work properly on all devices."
+    }
+  ],
+  "presets": [
+    {
+      "name": "3D Model Remover"
+    }
+  ]
+}
+{% endschema %}

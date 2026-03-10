@@ -1,0 +1,162 @@
+{% comment %}
+🟡 Snippet totalmente parametrizable (sin section)
+Acepta parámetros:
+  - products: "titan-set,spikepong,spikepaddle-4-pack" | split: ","
+  - title
+  - highlight_text
+  - button_text
+  - section_id
+{% endcomment %}
+
+{% assign sid = section_id | default: 'multiplier-products-custom' %}
+
+{%- assign raw_products = products | join: ',' -%}
+{%- assign product_handles = raw_products | split: ',' -%}
+
+<section id="{{ sid }}" class="multiplier-products-section" style="padding: 60px 0;">
+  <div class="page-width">
+
+    {% if title %}
+      <h2 style="margin-bottom:10px;text-align:left;font-size:45px;font-weight:900;">{{ title }}</h2>
+    {% endif %}
+
+    {% if highlight_text %}
+      <span style="display:inline-block;background-color:#000;color:#FFD700;padding:6px 14px;border-radius:4px;font-weight:600;margin-bottom:30px;text-align:left;">
+        {{ highlight_text }}
+      </span>
+    {% endif %}
+
+    <div class="multiplier-row" style="display:flex;flex-wrap:wrap;gap:24px;margin-top:30px;align-items:center;justify-content:center;">
+      {% for handle in product_handles %}
+        {% assign trimmed = handle | strip %}
+        {% assign product = all_products[trimmed] %}
+        {% if product %}
+          <div class="multiplier-item" style="flex:0 1 300px;min-width:250px;text-align:center;">
+            {% render 'product-card-2', product: product, show_variant_selectors: true, section_id: sid, product_id: product.id %}
+          </div>
+          {% unless forloop.last %}
+            <div class="multiplier-item" style="flex:0 0 100px;display:flex;align-items:center;justify-content:center;height:100%;">
+              <img src="https://cdn.shopify.com/s/files/1/0152/1325/files/Plus_2.jpg?v=1761328887"
+                alt="Separador" style="max-width:80px;height:auto;display:block;" width="80" height="80" loading="lazy">
+            </div>
+          {% endunless %}
+        {% endif %}
+      {% endfor %}
+    </div>
+
+    <div style="margin-top:40px;text-align:center;">
+      <button type="button" class="multiplier-bundle-add-to-cart"
+        style="display:inline-block;padding:12px 28px;background-color:#FFD700;color:#000;font-size:18px;font-weight:bold;text-decoration:none;border-radius:20px;border:none;cursor:pointer;width:100%;max-width:300px;">
+        {{ button_text }}
+      </button>
+      <div class="multiplier-cart-message" style="display:none;margin-top:10px;padding:10px;border-radius:4px;font-weight:bold;"></div>
+    </div>
+
+  </div>
+</section>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const sid = "{{ sid }}";
+  const sectionEl = document.getElementById(sid);
+  if (!sectionEl) return;
+
+  (function initBundle(section) {
+    function setupVariantSystem(section) {
+      const productCards = section.querySelectorAll('.product-card');
+      productCards.forEach(card => {
+        const handle = card.dataset.productHandle;
+        initializeDefaultVariant(card, handle);
+        card.querySelectorAll('.variant-option-select').forEach(select => {
+          if (!select.hasAttribute('data-listener-added')) {
+            select.setAttribute('data-listener-added', 'true');
+            select.addEventListener('change', () => updateVariantSelection(card, handle));
+          }
+        });
+      });
+    }
+
+    async function initializeDefaultVariant(card, handle) {
+      try {
+        const variantInput = card.querySelector('.selected-variant-id');
+        if (!variantInput || variantInput.value) return;
+        const res = await fetch(`/products/${handle}.js`);
+        const product = await res.json();
+        const v = product.variants.find(v => v.available) || product.variants[0];
+        if (v) {
+          variantInput.value = v.id;
+          syncSelectors(card, v);
+        }
+      } catch (err) { console.error(err); }
+    }
+
+    function syncSelectors(card, v) {
+      const selects = card.querySelectorAll('.variant-option-select');
+      selects.forEach((s, i) => { if (v.options[i]) s.value = v.options[i]; });
+    }
+
+    async function updateVariantSelection(card, handle) {
+      try {
+        const selects = card.querySelectorAll('.variant-option-select');
+        const selected = Array.from(selects).map(s => s.value);
+        const res = await fetch(`/products/${handle}.js`);
+        const product = await res.json();
+        const variant = product.variants.find(v => JSON.stringify(v.options) == JSON.stringify(selected))
+          || product.variants.find(v => v.available) || product.variants[0];
+        if (variant) {
+          const input = card.querySelector('.selected-variant-id');
+          input.value = variant.id;
+          updatePrice(card, variant);
+          syncSelectors(card, variant);
+        }
+      } catch (err) { console.error(err); }
+    }
+
+    function updatePrice(card, variant) {
+      const p = card.querySelector('.price');
+      if (p && variant.price) p.textContent = `$${(variant.price / 100).toFixed(2)}`;
+    }
+
+    function setupCartButton(section) {
+      const btn = section.querySelector('.multiplier-bundle-add-to-cart');
+      if (!btn || btn.hasAttribute('data-listener-added')) return;
+      btn.setAttribute('data-listener-added', 'true');
+      btn.addEventListener('click', async e => {
+        e.preventDefault();
+        const msg = section.querySelector('.multiplier-cart-message');
+        btn.textContent = 'Adding...';
+        btn.disabled = true;
+        const cards = section.querySelectorAll('.product-card');
+        const items = [];
+        for (const c of cards) {
+          const id = parseInt(c.querySelector('.selected-variant-id')?.value);
+          if (id) items.push({ id, quantity: 1 });
+        }
+        try {
+          const res = await fetch('/cart/add.js', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ items })
+          });
+          if (res.ok) {
+            msg.textContent = '✅ Bundle added to cart!';
+            msg.style.cssText = 'display:block;background:#d4edda;border:1px solid #c3e6cb;color:#155724;';
+            setTimeout(() => window.location.href = '/cart', 1500);
+          } else {
+            const data = await res.json();
+            throw new Error(data.description || 'Error');
+          }
+        } catch (err) {
+          msg.textContent = '❌ ' + err.message;
+          msg.style.cssText = 'display:block;background:#f8d7da;border:1px solid #f5c6cb;color:#721c24;';
+          btn.textContent = 'Try Again';
+          btn.disabled = false;
+        }
+      });
+    }
+
+    setupVariantSystem(section);
+    setupCartButton(section);
+  })(sectionEl);
+});
+</script>

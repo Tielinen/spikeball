@@ -1,0 +1,52 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "index.json",
+  "context": {
+    "market": "united-kingdom"
+  },
+  "sections": {
+    "slideshow": {
+      "settings": {},
+      "blocks": {
+        "image_zkz9Q4": {
+          "type": "image",
+          "disabled": false,
+          "settings": {
+            "image": "shopify://shop_images/slideshow-element.webp",
+            "image_mobile": null,
+            "header-1b5602343a8c0ac060b8b443fc42177b": null,
+            "heading": "Back to Campus, <strong>Back to Play</strong>",
+            "sub_heading": "<p style=\"font-size: 24px;\">New semester, new friends and epic rallies.</p>",
+            "heading_size": "title-md",
+            "heading_tag": "h2",
+            "button_label": "Grab Your Gear",
+            "button_link": "shopify://collections/spikeball-sets",
+            "button_style": "primary",
+            "button_external": false,
+            "button_icon": false
+          }
+        },
+        "image_tLi3gF": {
+          "settings": {
+            "image": "shopify://shop_images/hero_titan_people.jpg",
+            "heading": "Calling all pros, the standard has been raised. Introducing<strong> TITAN</strong>",
+            "button_label": "Check it Out",
+            "button_link": "shopify://pages/titan-spikeball-gear"
+          }
+        }
+      },
+      "block_order": [
+        "image_zkz9Q4",
+        "image_tLi3gF"
+      ]
+    }
+  }
+}

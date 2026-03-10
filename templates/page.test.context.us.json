@@ -1,0 +1,190 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "page.test.json",
+  "context": {
+    "market": "us"
+  },
+  "sections": {
+    "left_right_images_cHVcT": {
+      "type": "left_right_images",
+      "disabled": false,
+      "settings": {
+        "image1_url": "shopify://shop_images/Spikepong-Section-Vision_1.png",
+        "image2_url": "shopify://shop_images/Spikepong-Section-Vision_1.png",
+        "link_url": "",
+        "link_text": "Learn More",
+        "button_background_color": "#000000",
+        "button_text_color": "#ffffff",
+        "link_position": "0"
+      },
+      "blocks": {},
+      "block_order": [],
+      "name": "Two Images Section"
+    },
+    "custom_liquid_jDBDP": {
+      "type": "custom-liquid",
+      "disabled": false,
+      "settings": {
+        "liquid": "",
+        "header-9f1e51126301e73412f488b5958b8404": null,
+        "color_text": "",
+        "color_background": "",
+        "gradient_background": "",
+        "color_button_text": "",
+        "color_button_background": "",
+        "color_button_gradient": "",
+        "header-dc109963f2b43378144609e5fa0f256a": null,
+        "padding_top": 72,
+        "padding_bottom": 72,
+        "divider": false,
+        "narrow": false,
+        "rounded": false
+      },
+      "blocks": {},
+      "block_order": [],
+      "name": "t:sections.custom-liquid.presets.name"
+    },
+    "featured_collections_Hbratf": {
+      "type": "featured-collections",
+      "disabled": false,
+      "settings": {
+        "product_limit": 8,
+        "columns": 5,
+        "carousel_on_desktop": false,
+        "show_view_all": false,
+        "header-57b84c1aea89a137716460d0510e3d44": null,
+        "columns_mobile": "1",
+        "swipe_on_mobile": true,
+        "header-2814546c7fd360ee4ea26c2450a09410": null,
+        "heading": "Gift Like a Champion",
+        "heading_size": "title-md",
+        "heading_alignment": "text-left md:items-end md:flex-row",
+        "heading_tag": "h2",
+        "subheading": "",
+        "description": "",
+        "header-f51e831a3c6bf5d23a6ff481196ec8e3": null,
+        "highlighted_text": "half_text",
+        "highlighted_scribble": "circle",
+        "header-337dc74bc8f62d4be8b78f91cb5865bf": null,
+        "color_text": "#000000",
+        "color_background": "#ffffff",
+        "gradient_background": "",
+        "color_highlight": "#fee100",
+        "gradient_highlight": "",
+        "color_button_text": "",
+        "color_button_background": "",
+        "color_button_gradient": "",
+        "header-ba6f74e1039702b208ee95082fc207a0": null,
+        "padding_top": 52,
+        "padding_bottom": 52,
+        "divider": false,
+        "full_width": false,
+        "rounded": false
+      },
+      "blocks": {
+        "collection_qdiAyn": {
+          "type": "collection",
+          "disabled": false,
+          "settings": {
+            "collection": "",
+            "products": [
+              "titan-set",
+              "spikeball-pro-set",
+              "spikeball-weekender-kit",
+              "spikebuoy-2-0",
+              "spikepong"
+            ],
+            "title": "Best Sellers"
+          }
+        },
+        "collection_AQ6AkD": {
+          "type": "collection",
+          "disabled": false,
+          "settings": {
+            "collection": "bundles",
+            "products": [
+              "the-new-rookie-kit",
+              "spikeball-weekender-kit"
+            ],
+            "title": "Starter Sets"
+          }
+        },
+        "collection_RjXTiG": {
+          "type": "collection",
+          "disabled": false,
+          "settings": {
+            "collection": "apparel-accessories",
+            "products": [
+              "replacement-ball-pump",
+              "pro-combo-replacement-net",
+              "white-combo-pro-replacement-net",
+              "weekender-kit-spares",
+              "white-weekender-set-replacement-net",
+              "weekender-set-net"
+            ],
+            "title": "Accessories & Spares"
+          }
+        },
+        "collection_hybq9L": {
+          "type": "collection",
+          "disabled": false,
+          "settings": {
+            "collection": "all",
+            "products": [
+              "spikebrite",
+              "spikebrite-ball",
+              "spikebrite-pro-kit-bundle",
+              "glow-in-the-dark-spikeballs",
+              "limited-edition-blackout-pro-set",
+              "spikepaddle-bundle",
+              "spikebuoy-2-0",
+              "retro-weekender-regular-ball",
+              "standard-brite-bundle"
+            ],
+            "title": "Glow & Special Editions"
+          }
+        },
+        "collection_GrnEcA": {
+          "type": "collection",
+          "disabled": false,
+          "settings": {
+            "collection": "",
+            "products": [
+              "ball-kit-10",
+              "ball-kit-20",
+              "pro-ball-2-pack",
+              "pro-ball-kit-10-count",
+              "pro-balls-20-pack",
+              "glow-in-the-dark-spikeballs",
+              "fourth-of-july-ball-bundle",
+              "spikepaddle-4-pack"
+            ],
+            "title": "Under $100"
+          }
+        }
+      },
+      "block_order": [
+        "collection_qdiAyn",
+        "collection_AQ6AkD",
+        "collection_RjXTiG",
+        "collection_hybq9L",
+        "collection_GrnEcA"
+      ]
+    }
+  },
+  "order": [
+    "slideshow_BHcwXb",
+    "main-page",
+    "featured_collections_Hbratf",
+    "left_right_images_cHVcT",
+    "custom_liquid_jDBDP"
+  ]
+}

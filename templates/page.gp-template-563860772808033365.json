@@ -1,0 +1,134 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "gp_section_563860772824810581": {
+      "settings": {
+        "checksum": "f9e9044444cf673970eab29541f21ea038dcbc38a458714b191122494941a960_1_1_0_0__1",
+        "ggBZow2kP7R_text": "Free 11 lesson curriculum",
+        "ggLsTibEo0X_text": "Teaching Roundnet",
+        "ggYJTzrvZ5v_label": "<p>Download</p>",
+        "gg_VNj78VF1_label": "<p>Explore Playlist</p>",
+        "gge3PryRRX3_text": "Youtube Playlist",
+        "ggjXCmaintf_text": "Spikeball Curriculum",
+        "ggr_F1LBlgu_text": "Video Lessons",
+        "ggtEQA2UPVM_label": "<p>Explore Playlist</p>",
+        "ggwx4vU1QLr_text": "<strong>SpikeSchool</strong>"
+      },
+      "type": "gp-section-563860772824810581"
+    },
+    "gp_section_563860772824876117": {
+      "settings": {
+        "checksum": "8fa1cef1cb7f31125b7421536266b0780b36e65b984aa655b49d9a0114ce5d63_1_1_0_0__1",
+        "ggOhkVVhT-t_text": "LEVEL UP YOUR <span style=\"color:#FEE100;\">PE CLASS</span>",
+        "section_preload": "true"
+      },
+      "type": "gp-section-563860772824876117"
+    },
+    "gp_section_563860772841587797": {
+      "settings": {
+        "checksum": "9549964845653c732a9e2533b389427a7d90d04b0d79a68f7f3f1a6106b978cc_1_1_0_0__1",
+        "gg0DixZn5BW_text": "<p>2</p>",
+        "gg1OLSGvjzg_text": "<p>3</p>",
+        "gg9F0hCC8n9_text": "<p>Grab our ready-to-go lesson plans and activity guides. Developed with PE teachers in mind, they give you everything you need to introduce Spikeball effectively and keep the energy high.</p>",
+        "gg9otyKTyYi_label": "<p>Explore Free Resources</p>",
+        "ggK3ffUkCq6_text": "<p>Hit the Court</p>",
+        "ggNgBspmaKA_text": "<p>Gear up</p>",
+        "ggPhblgAjAI_text": "<p>Explore our educator-friendly equipment packages. We've got durable sets designed for school use, easy storage, and budgets that won't make your admin flinch.</p>",
+        "ggRAf7Rqu1M_text": "<p>Check out our quick videos and resources showing how Spikeball fits perfectly into a PE curriculum and why kids actually ask to play it.</p>",
+        "gghZLGWN_Z8_text": "<p>1</p>",
+        "ggqPJq3ORQg_text": "How It Works",
+        "ggu5Xe_G2Pd_text": "<p>See the Vibe</p>",
+        "ggz92gK30-R_text": "Bringing Spikeball to Your School? Easy Peasy."
+      },
+      "type": "gp-section-563860772841587797"
+    },
+    "gp_section_563860772841653333": {
+      "settings": {
+        "checksum": "75fd4f15583e690856ac87f1f37f7f9d9f1df077aa277b1d1d63a6e4a326596e_1_1_0_0__1",
+        "gg0tAP4cnBd_text": "<p><span style=\"font-size:18px;\"><strong>-- Joe McCarthy</strong></span></p>",
+        "gg2kXgRxXW6_text": "<p>\"Spikeball™ is the hottest activity we have going for our NW Minnesota \"Get Moving\" PEP grant! The students love Spikeball™ so much! We have even had family nights and everyone had a blast!Up in the Midwest where the winters are cold and the summers are pleasantly warm we need activities that can be played both indoors and outside. Spikeball™ is the perfect solution!\"</p>",
+        "gg3XdrXpLK-_text": "<p><span style=\"font-size:14px;\">Project Director for W-A-O PEP Grant</span></p>",
+        "gg55e3DgpOB_text": "<p>“I cannot remember a time when an activity has motivated our students to achieve moderate to vigorous physical activity in such a fun, educational way. Spikeball™ gets all the students so pumped to play. They come in and see it laid out and they get so excited and swarm to the nets. Before they know it they are moving, smiling and spiking the ball!&nbsp;</p>",
+        "ggIEwqq6dGL_text": "Real Teachers, Real Results (Real Fun!)",
+        "ggNJGZkIUoV_text": "<p>“We have introduced Spikeball™ to many new teachers at a recent professional development session. It was a wild scene as they became active immediately, started creating adaptations for all levels of play. Spikeball™ has a wow factor from the start! Spikeball™ now moves to the top of the leader board for new and innovative sports for active play.\"</p>",
+        "ggPMKYs5jX1_text": "<p><span style=\"font-size:14px;\">(@JoeMcCarthy09) - 2012 MN Elementary PE TOY&nbsp;</span></p>",
+        "ggR7f0mQ-kp_text": "<p><span style=\"font-size:18px;\"><strong>-- John L. Smith&nbsp;</strong></span></p>",
+        "ggWQK7K66TM_text": "<p><span style=\"font-size:14px;\">Michigan AHPERD Preseident</span></p>",
+        "ggZAIGK4Wp9_text": "<p>\"Every few years a great product explodes on to the physical education and recreation market. This time it is Spikeball™! It’s game for all ages and abilities that stimulates the “player” in all of us. The games is simple to set up, easy to learn and challenges players on all levels. Spikeball™ can be used indoors or out, on the beach, lawn, gym or playground. I love the game! The fact that it includes levels of play for all abilities, skills and talents is a plus for the teachers and recreational professionals that use this game in their curriculum. There are lead-up activities, striking skills, strategies and team play all in one game. If you have not tried it as a player or used it as a teacher, now is the time.\"</p>",
+        "ggi9XuQgjWz_text": "<p><span style=\"font-size:18px;\"><strong>-- Mike LeMerise</strong></span></p>",
+        "ggjsszsIw9K_text": "<p><span style=\"font-size:18px;\"><strong>-- Lois Mauch</strong></span></p>",
+        "ggxioOWnM0M_text": "<p><span style=\"font-size:14px;\">1989 NASPE National TOY</span></p>"
+      },
+      "type": "gp-section-563860772841653333"
+    },
+    "gp_section_563860772841718869": {
+      "settings": {
+        "checksum": "32b09b2f697c660048d811bcb609c544493915b4325cc937d38f276ea480c577_1_1_0_0__1",
+        "ggBkhWWi23H_label": "<p>Request Free Spikeball™ Training</p>",
+        "ggVNjwEQFnx_text": "Why Bring Spikeball to Your School?",
+        "ggwIin3MmAI_text": "<p>It naturally encourages teamwork and communication (no room for ball hogs here!), sharpens hand-eye coordination and agility, and is incredibly adaptable for all skill levels and abilities. Seriously, anyone can jump in and have a blast within minutes. Plus, setup is a breeze – indoors or out – making your class planning way easier. Did we mention it's ridiculously fun? Because it is.</p><p>&nbsp;</p><p><span style=\"font-size:20px;\"><strong>Ready to see it in action at your school?</strong></span><br><br>We offer FREE professional development sessions for PE teachers. Let us come to you and lead a training that’s hands-on, fun, and curriculum-ready.</p>"
+      },
+      "type": "gp-section-563860772841718869"
+    },
+    "gp_section_563860772841784405": {
+      "settings": {
+        "checksum": "f668fb658eb06c64f30c19fe8a7be22c232df2d5b9ebf2e196fec175ea5d40e7_1_1_0_0__1",
+        "gg8E-7bt6ke_text": "Resources to Make You the Class Hero",
+        "ggCy_ftzNpx_text": "<span style=\"font-size:px;\">Inside Your PE Toolkit:</span>",
+        "ggQ6fu7YBUF_text": "<ul><li>Step-by-step lesson guides (beginner to advanced)</li><li>Quick setup and rules videos</li><li>Ideas for inclusive play and modifications</li><li>Info on equipment bundles for schools</li></ul>",
+        "ggf9o2ISOGR_text": "<p>You've got a million things to juggle. Let us help. We've built a stash of resources specifically for PE pros like you – lesson plans, setup tips, game variations, safety guidelines, and more. Everything you need to introduce Spikeball smoothly and make it a class favorite.</p>",
+        "ggmdk0FjkvY_label": "<p>Access to the PE Shop</p>"
+      },
+      "type": "gp-section-563860772841784405"
+    },
+    "gp_section_563860772858365013": {
+      "settings": {
+        "checksum": "3dc38225275582de603faa46d93d062a788dff46fbd81a7baf442c0c83ad1cfe_1_1_0_0__1",
+        "gg1m4SauKr8_placeholder": "Name of School",
+        "gg43D5VjlI__label": "Send",
+        "gg5MJ7kouae_placeholder": "Last Name",
+        "ggA_LMrBRF7_errorMessage": "Can’t send email. Please try again later.",
+        "ggA_LMrBRF7_successMessage": "Thanks for contacting us. We'll get back to you as soon as possible.",
+        "ggC9xTAg9bj_text": "<p><strong>Less Groans, More Game Ons</strong><br>Spikeball is your partner in creating active, memorable experiences that help students find their circle and develop a love for movement. Let's get your students rallying!</p>",
+        "ggLBTLtE85g_placeholder": "Email",
+        "ggT5i87zTpc_text": "Ready to Level Up Your PE Program?",
+        "ggootOgMAN5_placeholder": "Hey Spikeball, I'm looking to find out more about your PE program.....",
+        "ggsIgFvMlLI_placeholder": "First name"
+      },
+      "type": "gp-section-563860772858365013"
+    },
+    "gp_section_563860772858430549": {
+      "settings": {
+        "checksum": "7b867e65a71cc290eb23389623d8f7d7876b3d377a40967638fe32ca054359dd_1_1_0_0__1",
+        "gg6GDHJlapO_label": "<p>Explore Curriculum</p>",
+        "ggC_OmQc2re_text": "Video Lessons",
+        "ggEsD3xanv3_text": "Open Roundnet: Grades 9-12",
+        "ggLTyWOqYFV_text": "Open Roundnet: Grades 6-8",
+        "ggboNa6z9Ca_label": "<p>Explore Playlist</p>",
+        "ggeQ89tNOJy_text": "Tools for learning",
+        "ggfETlsRsmY_label": "<p>Explore Curriculum</p>",
+        "ggjj4mbdW8u_text": "<strong>How To Play Spikeball Rookie™</strong>",
+        "ggtz36bDfGc_text": "Tools for learning"
+      },
+      "type": "gp-section-563860772858430549"
+    }
+  },
+  "order": [
+    "gp_section_563860772824876117",
+    "gp_section_563860772841718869",
+    "gp_section_563860772841587797",
+    "gp_section_563860772841653333",
+    "gp_section_563860772841784405",
+    "gp_section_563860772824810581",
+    "gp_section_563860772858430549",
+    "gp_section_563860772858365013"
+  ]
+}

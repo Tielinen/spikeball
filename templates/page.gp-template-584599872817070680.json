@@ -1,0 +1,127 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "gp_section_584599872884179544": {
+      "settings": {
+        "checksum": "5be6725c3294306462a0431a8960190cb15ffa975b617dc314e126aaecb368c7_1_1_1_0__1",
+        "ggZmLif7jTm_text": "<p>Spikeball already turned your backyard into <strong>the spot</strong>. Now we’re hooking up one lucky person with the chance to win a <strong>$100K</strong> <strong>backyard upgrade</strong> full of your favorite gear, or<span style=\"background-color:rgba(255,255,255,0.77);\"> </span><span style=\"background-color:rgba(255,255,255,0.77);color:#000000;\"><strong>$100K cash to spend </strong></span><span style=\"background-color:#000000;color:#000000;\"><strong>.</strong></span><span style=\"background-color:#000000;color:#FEE102;\"><strong>exactly how you want.&nbsp;</strong></span></p>",
+        "gg_mS_0FuOf_label": "<p>Enter Now</p>",
+        "ggzdsipUIee_label": "<p>Enter Now</p>",
+        "section_preload": "true"
+      },
+      "type": "gp-section-584599872884179544"
+    },
+    "gp_section_584599872884245080": {
+      "settings": {
+        "checksum": "f34a8984504666099a6036c17c723b864a19c8d9e30c547da033b2364b5a3add_1_1_1_0__1",
+        "ggFbXRyP9dF_text": "<p>WIN THE ULTIMATE BACKYARD SETUP</p>",
+        "ggSOEsfnmgV_text": "<p>WIN THE ULTIMATE BACKYARD SETUP</p>",
+        "ggePmPTkGuE_text": "<p>WIN THE ULTIMATE BACKYARD SETUP</p>",
+        "ggmJ6aOjSxx_text": "<p>WIN THE ULTIMATE BACKYARD SETUP</p>"
+      },
+      "type": "gp-section-584599872884245080"
+    },
+    "gp_section_584642785060062068": {
+      "settings": {
+        "checksum": "42c05befc2b805a7f404f0e8cf965807d07d7645cb68df7d7d9f40f72d19624b_1_1_1_0__1",
+        "ggC7fg1QC3H_text": "<p>Gear up at Spikeball.com and earn extra entries with certain sets and more.</p>",
+        "ggI2RFw1bPG_text": "<p>SHOP</p>",
+        "ggijzRACcYF_text": "<p>Enter for free and earn up to <strong>30 entries </strong>by subscribing to email and SMS updates.&nbsp;</p>",
+        "ggoSOUCSDO2_text": "<p>For every dollar you spend, you'll snag 1 entry. More entries means more chances to win.&nbsp;</p>",
+        "ggrERJT1jbD_text": "<p>Earn Entries</p>",
+        "ggx5PTOLY3n_text": "<p>SUBSCRIBE</p>"
+      },
+      "type": "gp-section-584642785060062068"
+    },
+    "gp_section_584642808145511284": {
+      "settings": {
+        "checksum": "7340c9998241f0ed82694c38654f4155631fc209a1e52fd1cd3802f658f3da70_1_1_1_0__1",
+        "ggNz8W1EjQr_text": "HOW TO ENTER"
+      },
+      "type": "gp-section-584642808145511284"
+    },
+    "gp_section_584648712349811572": {
+      "settings": {
+        "checksum": "161b6bfdff4f165627f4711ca71799228ba2f01767eec786021e2de57a07aff1_1_1_1_0__1",
+        "gg1qjnjMTo8_text": "$100K",
+        "ggNUub7v_bs_label": "<p>Enter now</p>",
+        "ggNsv_CD_uI_text": "<p>NO PURCHASE NECESSARY. Ends 12/02/25. Must be: i) a legal US resident of the 50 US or DC and age of majority or ii) a legal resident of Canada (excl. Quebec) and age of majority at time of entry. Subject to Official Rules available at <a href=\"https://spikeball.com/pages/spikeball-sweepstakes-official-rules\" target=\"_blank\"><u>bit.ly/4hgH6jF</u></a>. Void where prohibited.</p>",
+        "ggQRZT-vSl3_label": "<p>Enter Now</p>",
+        "ggS0_zufjH1_text": "<p>AND SPEND IT YOUR WAY</p>",
+        "ggVxvi0I5UH_text": "$100K",
+        "ggWVQ_FRiow_text": "WIN A $100K&nbsp;<br>BACKYARD UPGRADE",
+        "gggGN9D25Gn_label": "<p>Enter now</p>",
+        "gggTzQodSLx_text": "<p>WHAT'S IN THE&nbsp;</p>",
+        "ggiVJaGBbRg_text": "<p>OR TAKE</p>",
+        "ggjUBglA4X2_label": "<p>Enter &nbsp;Now</p>",
+        "ggoywtp0Yw0_text": "<p>GRAND PRIZE PACKAGE?</p>"
+      },
+      "type": "gp-section-584648712349811572"
+    },
+    "gp_section_584656058958480138": {
+      "settings": {
+        "checksum": "1b17339c0120491c9932d1ea105680a9fa3e838b1717f6cdbaf6028d2b8fe04a_1_1_1_0__1",
+        "gg2Z2ERkSME_text": "<p>17 ENTRIES</p>",
+        "gg4FXHwBjfs_text": "<p>99 ENTRIES</p>",
+        "gg4JzRgvh7X_text": "<p>636 ENTRIES</p>",
+        "ggDP9N_LzAq_text": "<p>89 ENTRIES</p>",
+        "ggDp4GvSba1_text": "<p>69 ENTRIES</p>",
+        "ggE9vJqlqSf_text": "<p>49 ENTRIES</p>",
+        "ggFlAy-awWH_text": "<p>49 ENTRIES</p>",
+        "ggOQik8A5pG_text": "<p>99 ENTRIES</p>",
+        "ggRZMWppY6H_text": "<p>29 ENTRIES</p>",
+        "ggUCShYC7cV_text": "gear up &amp; win",
+        "ggbF7CZIMpw_text": "<p>636 ENTRIES</p>"
+      },
+      "type": "gp-section-584656058958480138"
+    },
+    "gp_section_584727888142533386": {
+      "settings": {
+        "checksum": "34601f77261d4f2466844fab7782b076b2b7b126184663b4697488cb7e00dd88_1_1_1_0__1",
+        "ggLf5aqZcGe_childItem_0": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod?</p>",
+        "ggLf5aqZcGe_childItem_1": "<p>Lorem ipsum dolor sit amet, consectetur?</p>",
+        "ggLf5aqZcGe_childItem_2": "<p>Lorem ipsum dolor sit amet, consectetur elit sed do eiusmod?</p>",
+        "ggLf5aqZcGe_childItem_3": "<p>Lorem ipsum dolor sit amet consectetur?</p>",
+        "ggLf5aqZcGe_childItem_4": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing sed do eiusmod?</p>",
+        "ggSQs_qr6zq_text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+        "ggSaqIemUeZ_text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+        "ggV7WinZc29_text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+        "ggVX6LXQeTu_text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+        "ggja7_rjP8j_text": "Frequently asked questions",
+        "ggmnjF0uxqF_text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
+      },
+      "type": "gp-section-584727888142533386"
+    },
+    "gp_section_584848674081735434": {
+      "settings": {
+        "checksum": "55a4c8b65a3536fecf5c9ba7f961d6954155a8e6489610b1161571786bdd6c7c_1_1_1_0__1"
+      },
+      "type": "gp-section-584848674081735434"
+    },
+    "gp_section_584891689924035444": {
+      "settings": {
+        "checksum": "4d2e0a84ac7ede2b41c3c7b4f5cf45986ccce66127f3dc03a27ce84c30e6fa0b_1_1_1_0__1"
+      },
+      "type": "gp-section-584891689924035444"
+    }
+  },
+  "order": [
+    "gp_section_584599872884179544",
+    "gp_section_584599872884245080",
+    "gp_section_584642808145511284",
+    "gp_section_584642785060062068",
+    "gp_section_584656058958480138",
+    "gp_section_584648712349811572",
+    "gp_section_584727888142533386",
+    "gp_section_584848674081735434",
+    "gp_section_584891689924035444"
+  ]
+}

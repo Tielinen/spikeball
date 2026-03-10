@@ -1,0 +1,262 @@
+
+    {% render 'gp-head', isThemeSection: true %}
+    
+    <style {% if section.settings.section_preload == "false" %} class="gps-link gps-style" type="text/disabled-css" {% endif %}>.gps-566747032790762405.gps.gpsil [style*="--ai:"]{align-items:var(--ai)}.gps-566747032790762405.gps.gpsil [style*="--bg:"]{background:var(--bg)}.gps-566747032790762405.gps.gpsil [style*="--bga:"]{background-attachment:var(--bga)}.gps-566747032790762405.gps.gpsil [style*="--bgc:"]{background-color:var(--bgc)}.gps-566747032790762405.gps.gpsil [style*="--bgi:"]{background-image:var(--bgi)}.gps-566747032790762405.gps.gpsil [style*="--bgp:"]{background-position:var(--bgp)}.gps-566747032790762405.gps.gpsil [style*="--bgr:"]{background-repeat:var(--bgr)}.gps-566747032790762405.gps.gpsil [style*="--bgs:"]{background-size:var(--bgs)}.gps-566747032790762405.gps.gpsil [style*="--b:"]{border:var(--b)}.gps-566747032790762405.gps.gpsil [style*="--bb:"]{border-bottom:var(--bb)}.gps-566747032790762405.gps.gpsil [style*="--bc:"]{border-color:var(--bc)}.gps-566747032790762405.gps.gpsil [style*="--bblr:"]{border-bottom-left-radius:var(--bblr)}.gps-566747032790762405.gps.gpsil [style*="--bbrr:"]{border-bottom-right-radius:var(--bbrr)}.gps-566747032790762405.gps.gpsil [style*="--radius:"]{border-radius:var(--radius)}.gps-566747032790762405.gps.gpsil [style*="--bs:"]{border-style:var(--bs)}.gps-566747032790762405.gps.gpsil [style*="--bt:"]{border-top:var(--bt)}.gps-566747032790762405.gps.gpsil [style*="--btlr:"]{border-top-left-radius:var(--btlr)}.gps-566747032790762405.gps.gpsil [style*="--btrr:"]{border-top-right-radius:var(--btrr)}.gps-566747032790762405.gps.gpsil [style*="--bw:"]{border-width:var(--bw)}.gps-566747032790762405.gps.gpsil [style*="--shadow:"]{box-shadow:var(--shadow)}.gps-566747032790762405.gps.gpsil [style*="--c:"]{color:var(--c)}.gps-566747032790762405.gps.gpsil [style*="--cg:"]{-moz-column-gap:var(--cg);column-gap:var(--cg)}.gps-566747032790762405.gps.gpsil [style*="--gtc:"]{grid-template-columns:var(--gtc)}.gps-566747032790762405.gps.gpsil [style*="--h:"]{height:var(--h)}.gps-566747032790762405.gps.gpsil [style*="--jc:"]{justify-content:var(--jc)}.gps-566747032790762405.gps.gpsil [style*="--op:"]{opacity:var(--op)}.gps-566747032790762405.gps.gpsil [style*="--o:"]{order:var(--o)}.gps-566747032790762405.gps.gpsil [style*="--of:"]{overflow:var(--of)}.gps-566747032790762405.gps.gpsil [style*="--pc:"]{place-content:var(--pc)}.gps-566747032790762405.gps.gpsil [style*="--p:"]{padding:var(--p)}.gps-566747032790762405.gps.gpsil [style*="--pb:"]{padding-bottom:var(--pb)}.gps-566747032790762405.gps.gpsil [style*="--pl:"]{padding-left:var(--pl)}.gps-566747032790762405.gps.gpsil [style*="--pr:"]{padding-right:var(--pr)}.gps-566747032790762405.gps.gpsil [style*="--pt:"]{padding-top:var(--pt)}.gps-566747032790762405.gps.gpsil [style*="--rg:"]{row-gap:var(--rg)}.gps-566747032790762405.gps.gpsil [style*="--ta:"]{text-align:var(--ta)}.gps-566747032790762405.gps.gpsil [style*="--t:"]{transform:var(--t)}.gps-566747032790762405.gps.gpsil [style*="--w:"]{width:var(--w)}@media only screen and (max-width:1024px){.gps-566747032790762405.gps.gpsil [style*="--gtc-tablet:"]{grid-template-columns:var(--gtc-tablet)}.gps-566747032790762405.gps.gpsil [style*="--of-tablet:"]{overflow:var(--of-tablet)}.gps-566747032790762405.gps.gpsil [style*="--pl-tablet:"]{padding-left:var(--pl-tablet)}.gps-566747032790762405.gps.gpsil [style*="--pr-tablet:"]{padding-right:var(--pr-tablet)}.gps-566747032790762405.gps.gpsil [style*="--w-tablet:"]{width:var(--w-tablet)}}@media only screen and (max-width:767px){.gps-566747032790762405.gps.gpsil [style*="--cg-mobile:"]{-moz-column-gap:var(--cg-mobile);column-gap:var(--cg-mobile)}.gps-566747032790762405.gps.gpsil [style*="--gtc-mobile:"]{grid-template-columns:var(--gtc-mobile)}.gps-566747032790762405.gps.gpsil [style*="--of-mobile:"]{overflow:var(--of-mobile)}.gps-566747032790762405.gps.gpsil [style*="--pl-mobile:"]{padding-left:var(--pl-mobile)}.gps-566747032790762405.gps.gpsil [style*="--pr-mobile:"]{padding-right:var(--pr-mobile)}.gps-566747032790762405.gps.gpsil [style*="--rg-mobile:"]{row-gap:var(--rg-mobile)}.gps-566747032790762405.gps.gpsil [style*="--w-mobile:"]{width:var(--w-mobile)}}.gps-566747032790762405 .gp-relative{position:relative}.gps-566747032790762405 .\!gp-m-auto{margin:auto!important}.gps-566747032790762405 .gp-mx-auto{margin-left:auto;margin-right:auto}.gps-566747032790762405 .gp-mb-0{margin-bottom:0}.gps-566747032790762405 .gp-flex{display:flex}.gps-566747032790762405 .gp-grid{display:grid}.gps-566747032790762405 .\!gp-hidden{display:none!important}.gps-566747032790762405 .gp-hidden{display:none}.gps-566747032790762405 .gp-w-full{width:100%}.gps-566747032790762405 .gp-max-w-full{max-width:100%}.gps-566747032790762405 .gp-grid-rows-\[1fr\]{grid-template-rows:1fr}.gps-566747032790762405 .gp-flex-col{flex-direction:column}.gps-566747032790762405 .gp-transition-colors{transition-duration:.15s;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1)}.gps-566747032790762405 .gp-duration-200{transition-duration:.2s}.gps-566747032790762405 .gp-ease-in-out{transition-timing-function:cubic-bezier(.4,0,.2,1)}@media (max-width:1024px){.gps-566747032790762405 .tablet\:\!gp-hidden{display:none!important}.gps-566747032790762405 .tablet\:gp-hidden{display:none}}@media (max-width:767px){.gps-566747032790762405 .mobile\:\!gp-hidden{display:none!important}.gps-566747032790762405 .mobile\:gp-hidden{display:none}}.gps-566747032790762405 .\[\&_\*\]\:gp-max-w-full *{max-width:100%}.gps-566747032790762405 .\[\&_\*\]\:gp-max-w-none *{max-width:none}</style>
+    
+  
+    
+    
+    
+
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+
+    
+        <section
+          class="gp-mx-auto gp-max-w-full [&_*]:gp-max-w-full {% if section.settings.section_preload == "false" %}gps-lazy {% endif %}"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--pl:none;--pl-tablet:none;--pl-mobile:none;--pr:none;--pr-tablet:none;--pr-mobile:none"
+        >
+          
+    <gp-row gp-data='{"background":{"desktop":{"attachment":"scroll","color":"transparent","image":{"height":0,"src":"","width":0},"position":{"x":50,"y":50},"repeat":"no-repeat","size":"cover","type":"color"}},"uid":"g3qY4pwPlu"}' data-id="g3qY4pwPlu" id="g3qY4pwPlu" data-same-height-subgrid-container class="g3qY4pwPlu gp-relative gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]" style="--bs:solid;--bw:0px;--bc:#121212;--shadow:none;--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--pt:var(--g-s-2xl);--pb:var(--g-s-2xl);--cg:32px;--gtc:minmax(0, 12fr);--w:100%;--w-tablet:100%;--w-mobile:100%;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;--pc:start">
+      
+
+      <div
+      data-same-height-display-contents
+      style="--jc:start"
+      class="g6U_4A8vZp gp-relative gp-flex gp-flex-col"
+    >
+      
+    
+        <script {% if section.settings.section_preload == "false" %}class="gps-link" delay {% else %}src{% endif %}="https://assets.gemcommerce.com/assets-v2/gp-product-v7-5.js?v={{ shop.metafields.GEMPAGES.ASSETS_VERSION }}" defer="defer"></script>
+        
+        
+
+    
+    <div
+      class="gp-relative gp-flex gV4JAnTkTv"
+      style="--d:block;--d-mobile:block;--d-tablet:block"
+    >
+      <div class='gp-flex gp-w-full' style="--jc:center">
+        <div
+          style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--op:100%;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--w:100%;--w-tablet:100%;--w-mobile:100%"
+        >
+          {%- assign gpBkProduct = product -%}
+          {%- assign gpBkProducts = products -%}
+          
+      {%- liquid
+        assign productHandles = ''| split: ','
+        assign products = null
+        assign target_collection = null
+        assign productSrc = 'Collection'
+        assign c = 0
+        assign limit = 1
+
+        if request.page_type == 'collection' or preview_page_type == 'collection'
+          assign target_collection = collection
+          if target_collection == empty or target_collection == null
+            if '312462442693' == 'latest'
+              assign target_collection = collections | sort: 'updated_at'  | first
+            else
+              
+          for collection in collections
+            if collection.id == 312462442693
+              assign target_collection = collection
+              break
+            endif
+          endfor
+        
+            endif
+          endif
+          paginate target_collection.products by 1
+            assign products = target_collection.products  
+          endpaginate
+        else
+          if productSrc == 'RelatedProduct'
+            
+    
+  
+          elsif productSrc == 'PickProduct'
+            unless false
+              assign products = null | sort
+              for handle in productHandles
+                assign productH = all_products[handle] | sort
+                assign products = products | concat: productH
+              endfor
+              assign limit = products.length
+            else
+              if 0 == 0
+                paginate collections.all.products by 100000
+                  assign products = collections.all.products  | sort : "created_at"  | reverse
+                endpaginate
+              endif
+            endunless
+          else
+            if '312462442693' == 'latest'
+              assign target_collection = collections | sort: 'updated_at'  | first
+            else
+              
+          for collection in collections
+            if collection.id == 312462442693
+              assign target_collection = collection
+              break
+            endif
+          endfor
+        
+            endif
+            paginate target_collection.products by 1
+              assign products = target_collection.products  
+            endpaginate
+          endif
+        endif
+      -%}
+    
+          
+    {%- if products == null -%}
+    {%- if count == 0 and 0 == 0 -%}
+      {% if 'Collection' == 'RelatedProduct' -%}
+          <div>{{ 'gempages.ProductList.no_related_products' | t }}</div>
+        {% else %}
+          <div>{{ 'gempages.ProductList.no_products_found' | t }}</div>
+      {%- endif -%}
+    {%- endif -%}
+    {%-else-%}
+      
+    <div
+      items-repeat="true" data-id="gV4JAnTkTv"
+      style="--rg:16px;--rg-mobile:16px;--cg:8px;--cg-mobile:8px;--gtc:repeat(1, minmax(0, 1fr));--gtc-tablet:repeat(3, minmax(0, 1fr));--gtc-mobile:repeat(2, minmax(0, 1fr))"
+      class="!gp-m-auto gp-grid gp-w-full"
+    >
+      
+      
+      {%- assign count = 0 -%}
+      {%- for product in products limit: limit -%}
+      {%- if product.id != empty -%}
+      {%- assign count = count | plus: 1 -%}
+      {%- assign variant = product.selected_or_first_available_variant -%}
+      {%- assign product_form_id = 'product-form-' | append: "gV4JAnTkTv" | append: product.id -%}
+        
+      <gp-product
+        gp-context='{"variantSelected": {{ variant | json | escape }}, "inventory_management": {{ variant.inventory_management | json | escape  }}, "inventory_policy": {{ variant.inventory_policy | json | escape }}, "quantity": 1 , "inventoryQuantity": {{ variant.inventory_quantity | default: 0 }},  "formId": "{{ product_form_id }}"}'
+        gp-data='{"variantSelected": {{ variant | json | escape }}, "quantity": 1, "productUrl":{{ product.url | json | escape }}, "productHandle":{{ product.handle | json | escape }}, "collectionUrl": {{ collection.url | json | escape }}, "collectionHandle": {{ collection.handle | json | escape }},"pageContext" : {"pageType":"","sectionName":"","isPreviewing":false,"isOptimizePlan":false,"isTranslateWithLocale":false,"isLazyLoadSection":true,"isLazyLoadImage":false,"hasCollectionHandle":false,"numberOfProductOfProductList":0,"pageBackground":"","fontType":"","primaryLocale":"","showPriceCurrency":false,"enableLazyLoadImage":false}}'
+        
+
+      >
+        {%- form 'product', product, id: product_form_id, class: 'form contents gp-child-item-gV4JAnTkTv',  data-type: 'add-to-cart-form', autocomplete: 'off' -%}
+        <input type="hidden" name="id" value="{{ variant.id }}" />
+        <input type="hidden" min="1" name="quantity"  value="{{ quantity }}" />
+        <button type="submit" onclick="return false;" style="display:none;"></button>
+          
+      
+            
+    
+
+    
+
+    
+    <gp-row gp-data='{"background":{"desktop":{"attachment":"scroll","color":"transparent","image":{"height":0,"src":"","width":0},"position":{"x":50,"y":50},"repeat":"no-repeat","size":"cover","type":"color"}},"uid":"gwy_3wDVGL"}' data-id="gwy_3wDVGL" id="gwy_3wDVGL" data-same-height-subgrid-container class="gwy_3wDVGL gp-relative gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]" style="--bs:none;--bw:1px 1px 1px 1px;--bc:var(--g-c-line-1, line-1);--shadow:none;--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--radius:var(--g-radius-medium);--cg:var(--g-s-2xl);--gtc:minmax(0, 12fr);--w:var(--g-ct-w, 1200px);--h:auto;--of:hidden;--of-tablet:hidden;--of-mobile:hidden;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;--pc:start">
+      
+
+      <div
+      data-same-height-display-contents
+      style="--ai:normal;--jc:start;--o:0"
+      class="gAD5rb9qe1 gp-relative gp-flex gp-flex-col"
+    >
+      <div gp-el-wrapper style="--bs:none;--bw:1px 1px 1px 1px;--bc:#121212;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px" class="gL1qqGyDuA ">
+      
+    <div
+      class="[&_*]:gp-max-w-none "
+      style="--ta:center"
+    >
+      {% assign widget = 'reviews' %}
+      {% assign appKey = '' %}
+      {% if widget == 'reviews' %}
+        <div
+          class="yotpo yotpo-main-widget"
+          data-product-id="{{ product.id }}"
+          data-name="{{ product.title | escape }}"
+          data-url="{{ shop.url }}{{ product.url }}"
+          data-image-url="{{ product.featured_image | product_img_url: 'large' |replace: '?', '%3F' | replace: '&','%26'}}"
+          data-description="{{ product.description | escape }}">
+        </div>
+      {% elsif widget == 'star-rating' %}
+        <div class="yotpo bottomLine" style="display:inline-block"
+          data-appkey="{{appKey}}"
+          data-domain="{{ shop.permanent_domain | escape }}"
+          data-product-id="{{ product.id }}"
+          data-product-models="{{ product.id }}"
+          data-name="{{ product.title | escape }}"
+          data-url="{{ shop.url }}{{ product.url }}"
+          data-image-url="{{ product.featured_image | product_img_url: 'large' |replace: '?', '%3F' | replace: '&','%26'}}"
+          data-description="{{ product.description | escape }}"
+          data-bread-crumbs="{% for tag in product.tags %}{{ tag | escape }};{% endfor %}">
+            {%- assign yotpo_offload_content = shop.metafields.yotpo.yotpo_offload_content %}
+            {%- assign time_now = 'now' | date: '%s' %}
+            {%- assign yotpo_live_time = shop.metafields.yotpo.yotpo_live | date: '%s' %}
+            {%- assign diff_seconds_from_live = time_now | minus: yotpo_live_time %}
+            {%- assign yotpo_bottomline_last_updated = product.metafields.yotpo.bottomline_update_time | date: '%s' %}
+            {%- assign diff_seconds_from_last_bottomline_update = time_now | minus: yotpo_bottomline_last_updated %}
+            {%- if yotpo_live_time and diff_seconds_from_live < 86400 or yotpo_bottomline_last_updated and diff_seconds_from_last_bottomline_update < 86400 -%}
+              {%- assign yotpo_bottomline_obsolete = false %}
+            {%- else %}
+              {%- assign yotpo_bottomline_obsolete = true %}
+            {%- endif %}
+            {%- if yotpo_offload_content == 'yes' and yotpo_bottomline_obsolete != true -%}
+              {{ product.metafields.yotpo.bottomline }}
+            {%- endif %}
+        </div>
+      {% elsif widget == 'reviewHighlights' %}
+        <div class="yotpo yotpo-shoppers-say"  data-product-id="{{ product.id }}">&nbsp;</div>
+      {% endif %}
+    </div>
+  
+      </div>
+    </div>
+
+      
+    </gp-row>
+  
+  
+          
+    
+        {%- endform -%}
+      </gp-product>
+  
+      {%- endif -%}
+      {% endfor %}
+      {%- if count == 0 and 0 == 0 -%}
+        {% if 'Collection' == 'RelatedProduct' -%}
+          <div>{{ 'gempages.ProductList.no_related_products' | t }}</div>
+        {% else %}
+          <div>{{ 'gempages.ProductList.no_products_found' | t }}</div>
+        {%- endif -%}
+      {%- endif -%}
+    
+    </div>
+  
+    {%- endif -%}
+    
+          {%- assign product = gpBkProduct -%}
+          {%- assign products = gpBkProducts -%}
+        </div>
+      </div>
+    </div>
+  
+    </div>
+
+      
+    </gp-row>
+  
+        </section>
+      
+  
+    
+{% schema %}
+  {
+    "presets": [{ "name": "Yotpo Reviews" }],
+    "name": "Yotpo Reviews",
+    "tag": "section",
+    "class": "gps-566747032790762405 gps gpsil",
+    "settings": [{"type":"paragraph","content":"Section design by GemPages. [Click here to start design](https://admin.shopify.com/store/spikeball/apps/gempages-cro/app/shopify/edit?pageType=THEME_SECTION&editorId=566747032790762405)"},{"type":"select","label":"Section Preload","id":"section_preload","options":[{"label":"On","value":"true"},{"label":"Off","value":"false"},{"label":"Off Lazy Script","value":"off_lazy_script"}],"default":"off_lazy_script"},{"type":"text","label":"Checksum","id":"checksum"}],
+    "blocks": [{"type": "@app"}],
+    "locales": {}
+  }
+{% endschema %}

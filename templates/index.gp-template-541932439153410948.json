@@ -1,0 +1,165 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "gp_section_541932439354737540": {
+      "settings": {
+        "checksum": "5ae293f8be4fa739f623ae6f2d8688ceb92f9ebc21aa42e6247c5872459359b3_1_1_0_0__1",
+        "gg-NNCg0K_r_text": "<p>05/03/24</p>",
+        "gg-jxcK0emu_text": "<p>Matt</p>",
+        "gg0bRZE0GjR_text": "<p>05/20/24</p>",
+        "ggCb-QndLMH_text": "Thank you Spikeball",
+        "ggKgCOHLFSS_text": "<p>Kyle K</p>",
+        "ggL7YjQyRo1_text": "<p>Tal</p>",
+        "ggY83eL3ZAX_text": "<p>05/14/24</p>",
+        "gg_WBIedWn0_text": "Easy to pick up &amp; play",
+        "ggcfbwzW7ag_text": "<p>Best backyard game of all time hands down. I’m 32 y/o and play with a lot of the other dads in my neighborhood. We just wish this came out when we were younger lol. Great for everyone to play. It’s fun, great exercise, and so easy to pick up &amp; play.</p>",
+        "ggclRLNddMW_text": "<p>11/10. Spikeball and Roundnet are amazing. Roundnet also has an AWESOME community. It is so much fun and if you ever get the chance to go to a tournament you should definitely go. It is an amazing experience. Thank you Spikeball for all that you do! :)</p>",
+        "ggsSdsFKcnZ_text": "<p>I am a college freshman and I have been playing since my senior year of highschool so not that long. But let me say this product has got me outside so much this past summer and I have made so many friends playing spikeball here at college. I would recommend getting this not only for the product but the community is so nice!</p>",
+        "ggwNbj0EhYt_text": "The community&nbsp;is so nice"
+      },
+      "type": "gp-section-541932439354737540"
+    },
+    "gp_section_541932439354803076": {
+      "settings": {
+        "checksum": "bd762c6cc27003fbb39a64355e371a5ff27b64e701661410dc4ba971536cdef9_1_1_0_0__1",
+        "ggBjnwUbQiO_text": "Best Sellers",
+        "ggiaihHcdZm_text": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(22,22,22);font-size:16px;\">Explore our top sports best sellers for inspiration and strategies to elevate your game!</span></p>"
+      },
+      "type": "gp-section-541932439354803076"
+    },
+    "gp_section_541932439354868612": {
+      "settings": {
+        "checksum": "4fe09a4242715af0cb5cc78c45f26f6edd9edbb41d05587b55090fe05da10f73_1_1_0_0__1",
+        "gg7mnqXv3Hn_label": "<p>See more</p>",
+        "gg9RlHVRCKB_label": "<p>See more</p>",
+        "ggATDuBTrur_text": "<p>Explore our curated sections, from soccer to fitness, for the perfect read to fuel your sporting passions!</p>",
+        "ggSuqalT6nE_text": "Balls",
+        "ggZFuj6PqNg_label": "<p>See more</p>",
+        "gg_I_a3hME6_label": "<p>See more</p>",
+        "gga5lY2OfhS_text": "Spare Parts",
+        "ggbbBRF48N-_text": "Apparel",
+        "ggd0PU0jntf_label": "<p>See more</p>",
+        "ggh5AfDUAmZ_text": "Shop by Category",
+        "ggiNSfilV37_label": "<p>See more</p>",
+        "ggrKMj8BRNH_text": "Sets",
+        "ggxJuG-tXtI_text": "Attachments",
+        "ggycgjK8S45_text": "SpikePaddles"
+      },
+      "type": "gp-section-541932439354868612"
+    },
+    "gp_section_541932439354934148": {
+      "settings": {
+        "checksum": "f6e14b4bf8ff887e608f7bbb0f5a415f8e70a3bba1f46db184e8c170390ac6b5_1_1_0_0__1",
+        "gg3_4Sknghi_text": "How to play",
+        "gg3h2t-KQz9_text": "<p>Join our inside club, earn spikepoints and work your way up to some serious perks.</p>",
+        "ggIZJwqndSW_label": "<p>See more</p>",
+        "ggK1zWbAs5X_text": "Spikeball App",
+        "ggQvRUrDZ29_label": "<p>See more</p>",
+        "ggTMJOSSp8r_text": "Join&nbsp;<br>The Inner Circle",
+        "ggXDNhXZ0kk_text": "The greatest community you've never heard of",
+        "ggb2Bn-L5_u_label": "<p>See more</p>",
+        "ggeFk2JJl4g_label": "<p>See more</p>",
+        "gghjxk0pFSI_label": "<p>See more</p>",
+        "gglNxVLno09_text": "Paddles",
+        "ggp4o2CNYyV_text": "Spikeball Tournaments"
+      },
+      "type": "gp-section-541932439354934148"
+    },
+    "gp_section_541932439354999684": {
+      "settings": {
+        "checksum": "d0e1a211794ea3af5fec3a9637642b7388f4bb9415d09ab0fb7cb1eb99e5f532_1_1_0_0__1",
+        "ggDebU0DaEI_label": "<p>Explore Our Shop</p>",
+        "ggTb6PyBv0i_label": "Add to Cart",
+        "ggTb6PyBv0i_outOfStockLabel": "Out Of Stock",
+        "ggTb6PyBv0i_unavailableLabel": "Unavailable"
+      },
+      "type": "gp-section-541932439354999684"
+    },
+    "gp_section_541932439355065220": {
+      "settings": {
+        "checksum": "70efd27741956cc5926fa5c05febf9cc0ea245d7d4b825bfe63da763ad2880ae_1_1_0_0__1",
+        "gg1_3Lr1_ls_childItem_0": "<p>Do you ship overseas?</p>",
+        "gg1_3Lr1_ls_childItem_1": "<p>How long will it take to get my order?</p>",
+        "gg1_3Lr1_ls_childItem_2": "<p>Which Spikeball kits should I get?</p>",
+        "gg1_3Lr1_ls_childItem_3": "<p>Where can I find tournaments?</p>",
+        "gg1_3Lr1_ls_childItem_4": "<p>How can I find local players?</p>",
+        "ggCz6iXVCl6_text": "FAQ",
+        "ggMed1m-iXY_text": "<p>Our customer support team is prettyrad.<br>Average answer time: 24h</p>",
+        "ggQ-rf66Xwl_text": "<p><span style=\"background-color:rgba(255,255,255,0.05);color:#4F4F4F;font-size:16px;\"><strong>You're in luck. We've got </strong></span><a href=\"https://spikeball.com/pages/download-the-app\" target=\"_blank\"><span style=\"color:#4F4F4F;\"><strong><u>an app</u></strong></span></a><span style=\"background-color:rgba(255,255,255,0.05);color:#4F4F4F;font-size:16px;\"><strong> for that 😉 Find players near you, set up games, share content and more.</strong></span></p>",
+        "ggWoz5s5LmO_text": "<p><span style=\"background-color:rgba(255,255,255,0.05);color:#4F4F4F;font-size:16px;\"><strong>Nothing would make us more stoked than if you played in a tourney. Find local tournaments on </strong></span><a href=\"https://fwango.io/\" target=\"_blank\"><span style=\"color:#4F4F4F;\"><strong><u>fwango.io</u></strong></span></a></p>",
+        "ggY2zNks8_c_text": "<p><span style=\"background-color:rgba(255,255,255,0.05);color:#4F4F4F;font-size:16px;\"><strong>Ah, the golden question. Thankfully we have a quiz for that. It's kind of like the sorting hat in Harry Potter, but less wizardy. </strong></span><a href=\"https://spikeball.com/tools/perfect-product-finder/kit-quiz#/questions/1\" target=\"_blank\"><span style=\"background-color:rgba(255,255,255,0.05);color:#4F4F4F;font-size:16px;\"><strong><u>Take a Quiz</u></strong></span></a></p>",
+        "ggcNMDHnPD3_text": "<p><span style=\"background-color:rgba(255,255,255,0.05);color:#4F4F4F;font-size:16px;\"><strong>It depends on where you are. Orders processed here will take 2-3 business days to arrive. Overseas deliveries can take longer. Delivery details will be provided in your confirmation email.</strong></span></p>",
+        "ggf_idi6z5W_label": "<p>Get Support</p>",
+        "ggp5bmckGu__text": "<p><span style=\"background-color:rgba(242, 242, 242, 0.05);color:#4F4F4F;font-size:16px;\"><strong>Yep, we ship all over the world! Shipping costs will apply, and will be added at checkout.</strong></span></p>"
+      },
+      "type": "gp-section-541932439355065220"
+    },
+    "gp_section_541932439355130756": {
+      "settings": {
+        "checksum": "ad6b976efe538abe68ca9a4810be23790bdd00e44b42aa2b4c58723015ebe3fd_1_1_0_0__1",
+        "gg0ciPyF_Sh_label": "<p>Join to our Inner Circle</p>",
+        "gg3Hz0JiUG7_text": "2018-2024",
+        "gg3urbDGAcX_text": "Belgium 2022",
+        "gg97ATMNcFf_text": "IRF World Championships",
+        "ggIbJf3dWZK_text": "European Roundnet Association Tour Series",
+        "ggVDj3at3qg_text": "Proud sponsors of:",
+        "ggcIzsGobNx_text": "US National &amp; College Championships",
+        "gglo3-bMJCg_text": "Europe 2024",
+        "ggpNDYBf-gx_text": "<p>We love roundnet (the proper name of the sport) and have been at it for 15 years.</p>",
+        "ggqi3bO-dNe_text": "London 2024"
+      },
+      "type": "gp-section-541932439355130756"
+    },
+    "gp_section_541932439355261828": {
+      "settings": {
+        "checksum": "f878f4b37f1acabc8aa13180c2d8dd15e911223b5e5ce3d5d5e677255caa373b_1_1_0_0__1",
+        "gg98hZjugTB_label": "<p>Shop Now and Save $50</p>",
+        "ggWf1Yvc3-b_text": "<p>Are you ready to dominate? The Mammoth brings <strong>a new level of size, power, and excitement to Spikeball</strong>—challenging you to rally like never before.</p>",
+        "ggqIL7S4ErS_text": "Step Up. Go Bigger. <span style=\"color:#FEE100;\">Play MAMMOTH™</span>"
+      },
+      "type": "gp-section-541932439355261828"
+    },
+    "gp_section_541932439355327364": {
+      "settings": {
+        "checksum": "c818a1e72193e2de323457f076c9485632a064ac92316ff92370272dfc6cbe4d_1_1_0_0__1",
+        "ggMfiKFlIS7_text": "Dude Perfect",
+        "ggMlg9jUlRJ_text": "\"Baller baby! You guys are killing it!\"",
+        "ggOpfBepVNa_text": "Marshall Harris, ESPN",
+        "ggTHi6MvoKW_text": "\"Personal favorite here at DP HQ\"",
+        "gggltqjtBIe_text": "\"Easy to learn, but difficult to master\"",
+        "ggh2L6IP61t_text": "Mark Cuban, Shark Tank"
+      },
+      "type": "gp-section-541932439355327364"
+    },
+    "gp_section_541932699300922542": {
+      "settings": {
+        "checksum": "7900bb35a43e04f535cf3065d13bd3020622e24e017cfec520f5bf166ca0d316_1_1_0_0__1",
+        "ggGXhBcI_Ur_text": "<p>Unleash your game with a bigger ball, a taller net, and unmatched durability. Score yours today for <strong>$249</strong> (Reg $299) and <strong>save $50 on the ultimate upgrade.</strong></p>",
+        "ggSUnNg4amg_text": "<span style=\"color:#FEE100;\">The MAMMOTH™</span> Colossal Power, Endless Endurance",
+        "gglR2NUBhhe_label": "<p>Shop Now and Save $50</p>",
+        "section_preload": "true"
+      },
+      "type": "gp-section-541932699300922542"
+    }
+  },
+  "order": [
+    "gp_section_541932699300922542",
+    "gp_section_541932439354803076",
+    "gp_section_541932439354999684",
+    "gp_section_541932439355327364",
+    "gp_section_541932439355261828",
+    "gp_section_541932439355130756",
+    "gp_section_541932439354934148",
+    "gp_section_541932439354737540",
+    "gp_section_541932439354868612",
+    "gp_section_541932439355065220"
+  ]
+}

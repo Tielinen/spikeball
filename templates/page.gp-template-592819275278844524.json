@@ -1,0 +1,146 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "gp_section_592819275379507820": {
+      "settings": {
+        "checksum": "a37aff22434db95078ab8f73052eef856dd780ed3f5ba659dfeb9a74e0878d57_1_1_0_0__1",
+        "gg0jzxJ9WNA_text": "<p>Get 15% OFF When your Bundle!</p>",
+        "gg6yhBCyZef_label": "<p>Shop bundles</p>",
+        "ggVUoaeuC5p_text": "And Gift like a Champion",
+        "ggj16oxCIGl_text": "Win the Holidays",
+        "section_preload": "true"
+      },
+      "type": "gp-section-592819275379507820"
+    },
+    "gp_section_592819275379638892": {
+      "settings": {
+        "checksum": "6d11c056af32b475efede233435fb4b1d22a82b39dbc1dd764154aaa7a38cbb3_1_1_0_0__1",
+        "ggI5wNhycII_text": "<p>Give the family something better than polite smiles and forced fun. Spikepong guarantees laughter, chaos, and a story they'll still be talking about next year.</p>",
+        "ggIemkLSbo1_label": "View Product",
+        "ggIemkLSbo1_outOfStockLabel": "Out of stock",
+        "ggIemkLSbo1_unavailableLabel": "Unavailable",
+        "ggIemkLSbo1_variantSelectionRequiredMessage": "Please select a variant to add product to cart",
+        "ggrSMz43kvm_label": "Add to cart",
+        "ggrSMz43kvm_outOfStockLabel": "Out of stock",
+        "ggrSMz43kvm_unavailableLabel": "Unavailable",
+        "ggrSMz43kvm_variantSelectionRequiredMessage": "Please select a variant to add product to cart"
+      },
+      "type": "gp-section-592819275379638892"
+    },
+    "gp_section_592819275379704428": {
+      "settings": {
+        "checksum": "60610a3d56fa5ac1eef5f882304d3b7c68b11c1da7d2670abe5d237bdd50f378_1_1_0_0__1"
+      },
+      "type": "gp-section-592819275379704428"
+    },
+    "gp_section_592819275379769964": {
+      "settings": {
+        "checksum": "5c6b307c500fe5ef62371a39929cd92d5cfedbb9ee7975b9106f5405cfcb9179_1_1_0_0__1",
+        "gg63ikNIuzi_label": "<p>Shop Gear</p>",
+        "ggUWeuj6OWC_text": "<p>Be the legend who gives style, not socks. Now they can look like a winner before the game even starts.</p>",
+        "ggeXzTnGD98_text": "Hats &amp; Hoodies"
+      },
+      "type": "gp-section-592819275379769964"
+    },
+    "gp_section_592840522867933804": {
+      "settings": {
+        "checksum": "fad4cf6be753173e8135bc0f2fdbed4374e734639eb495fdf5f0361a91b96e2f_1_1_0_0__1",
+        "ggC5lLgV1ez_text": "<p>The holidays aren’t just all cocoa and caroling. They’re a competition. So be the person who turns family gatherings into highlight reels. The one who gifts glory, chaos, and bragging rights in a box. The one who wins the holidays – by gifting Spikeball.</p>",
+        "ggdgvLQ4Y3l_text": "<strong>EARN THE TITLE OF </strong><span style=\"color:#FEE100;\"><strong>GREATEST GIFT GIVER</strong></span>"
+      },
+      "type": "gp-section-592840522867933804"
+    },
+    "gp_section_593254648396120596": {
+      "settings": {
+        "checksum": "052283ef91180d78db4784b49bad5a8a73e68e2592313bdc5778a9faed36b4f1_1_1_0_0__1",
+        "gg0uBakCZYN_text": "<p>Get 15% off when you buy the Bundle</p>",
+        "gg1DC7pUsL5_label": "<p>View Product</p>",
+        "gg2XIYQQ3OK_label": "Add to cart",
+        "gg2XIYQQ3OK_outOfStockLabel": "Out of stock",
+        "gg2XIYQQ3OK_unavailableLabel": "Unavailable",
+        "gg2XIYQQ3OK_variantSelectionRequiredMessage": "Please select a variant to add product to cart",
+        "gg2kZuWVJ5o_text": "<p>Get 15% off when you buy the Bundle</p>",
+        "gg5O47N9ghL_text": "<p>Snag this deal for the competitor in your life. So they can go big or go home (but preferably both)</p>",
+        "gg5xoQOFJwo_text": "<p>Bundle up and get 6 atlas balls so you can keep those rallies going.</p>",
+        "gg6rVFthklJ_label": "Add to cart",
+        "gg6rVFthklJ_outOfStockLabel": "Out of stock",
+        "gg6rVFthklJ_unavailableLabel": "Unavailable",
+        "gg6rVFthklJ_variantSelectionRequiredMessage": "Please select a variant to add product to cart",
+        "gg99Ih-aK8e_label": "<p>View Product</p>",
+        "ggEACp19H2b_label": "Add to cart",
+        "ggEACp19H2b_outOfStockLabel": "Out of stock",
+        "ggEACp19H2b_unavailableLabel": "Unavailable",
+        "ggEACp19H2b_variantSelectionRequiredMessage": "Please select a variant to add product to cart",
+        "ggHKqiN4-EQ_text": "<p>Get 15% off when you buy the Bundle</p>",
+        "ggLpgg5I1rd_label": "<p>View Product</p>",
+        "ggMPlPIp8DQ_text": "Champ Starter Pack",
+        "ggPnlO_PA9o_text": "<p>Everything you need to be the most popular person at the gathering</p>",
+        "ggSic4XZQ6g_label": "Add to cart",
+        "ggSic4XZQ6g_outOfStockLabel": "Out of stock",
+        "ggSic4XZQ6g_unavailableLabel": "Unavailable",
+        "ggSic4XZQ6g_variantSelectionRequiredMessage": "Please select a variant to add product to cart",
+        "ggSt7h5DMXJ_label": "Add to cart",
+        "ggSt7h5DMXJ_outOfStockLabel": "Out of stock",
+        "ggSt7h5DMXJ_unavailableLabel": "Unavailable",
+        "ggSt7h5DMXJ_variantSelectionRequiredMessage": "Please select a variant to add product to cart",
+        "ggUGSWl2OxG_text": "<span style=\"font-size:px;\">OR</span>",
+        "ggXtSQeeziA_text": "SHOP BUNDLES<br><span style=\"color:#FEE100;\">FOR MORE SAVINGS</span>",
+        "ggd2RYlE5XR_label": "View Product",
+        "ggd2RYlE5XR_outOfStockLabel": "Out of stock",
+        "ggd2RYlE5XR_unavailableLabel": "Unavailable",
+        "ggd2RYlE5XR_variantSelectionRequiredMessage": "Please select a variant to add product to cart",
+        "gge28RbvcG__text": "Balls Balls Balls",
+        "gghfV1oVeWS_label": "<p>View Product</p>",
+        "ggica5nXBl9_text": "SpikePaddle Starter Pack",
+        "ggijkE5zFll_label": "Add to cart",
+        "ggijkE5zFll_outOfStockLabel": "Out of stock",
+        "ggijkE5zFll_unavailableLabel": "Unavailable",
+        "ggijkE5zFll_variantSelectionRequiredMessage": "Please select a variant to add product to cart",
+        "ggiw-nj6Sv1_label": "View Product",
+        "ggiw-nj6Sv1_outOfStockLabel": "Out of stock",
+        "ggiw-nj6Sv1_unavailableLabel": "Unavailable",
+        "ggiw-nj6Sv1_variantSelectionRequiredMessage": "Please select a variant to add product to cart",
+        "ggiwS1yTu10_text": "<p><strong>It's the best parts of your favorite sports—all in one.</strong></p>",
+        "ggjJeOUchTy_label": "<p>View Product</p>",
+        "ggqxFMFFfXe_label": "Add to cart",
+        "ggqxFMFFfXe_outOfStockLabel": "Out of stock",
+        "ggqxFMFFfXe_unavailableLabel": "Unavailable",
+        "ggqxFMFFfXe_variantSelectionRequiredMessage": "Please select a variant to add product to cart",
+        "ggrbK8TQTZV_label": "<p>View Product</p>",
+        "ggsc88t6_d4_text": "<p><strong>Get 15% off when you buy the Bundle</strong></p>",
+        "ggtC_xkgmun_text": "Party Pack",
+        "ggtDOLhJ2QF_label": "Add to cart",
+        "ggtDOLhJ2QF_outOfStockLabel": "Out of stock",
+        "ggtDOLhJ2QF_unavailableLabel": "Unavailable",
+        "ggtDOLhJ2QF_variantSelectionRequiredMessage": "Please select a variant to add product to cart",
+        "ggtF2Q0QRpd_label": "Add to cart",
+        "ggtF2Q0QRpd_outOfStockLabel": "Out of stock",
+        "ggtF2Q0QRpd_unavailableLabel": "Unavailable",
+        "ggtF2Q0QRpd_variantSelectionRequiredMessage": "Please select a variant to add product to cart",
+        "ggtkj0GV5F8_label": "Add to cart",
+        "ggtkj0GV5F8_outOfStockLabel": "Out of stock",
+        "ggtkj0GV5F8_unavailableLabel": "Unavailable",
+        "ggtkj0GV5F8_variantSelectionRequiredMessage": "Please select a variant to add product to cart",
+        "ggxIPhWKfrt_label": "<p>View Product</p>",
+        "ggyNQ38t2e9_label": "<p>View Product</p>"
+      },
+      "type": "gp-section-593254648396120596"
+    }
+  },
+  "order": [
+    "gp_section_592819275379507820",
+    "gp_section_592840522867933804",
+    "gp_section_592819275379638892",
+    "gp_section_592819275379704428",
+    "gp_section_593254648396120596",
+    "gp_section_592819275379769964"
+  ]
+}

@@ -1,0 +1,735 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main-page": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "heading_size": "title-xl tracking-heading",
+        "heading_alignment": "text-left",
+        "heading_tag": "h1",
+        "text_size": "text-base",
+        "padding_top": 72,
+        "padding_bottom": 120,
+        "divider": false,
+        "narrow": true,
+        "rounded": false
+      }
+    },
+    "image-with-text-overlay": {
+      "type": "image-with-text-overlay",
+      "blocks": {
+        "breadcrumb": {
+          "type": "breadcrumb",
+          "disabled": true,
+          "settings": {}
+        },
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Cool Deals 🔥",
+            "heading_size": "title-xl tracking-heading",
+            "heading_tag": "h1",
+            "highlighted_text": "none",
+            "highlighted_scribble": "circle"
+          }
+        }
+      },
+      "block_order": [
+        "breadcrumb",
+        "heading"
+      ],
+      "settings": {
+        "transparent_header": false,
+        "image": "shopify://shop_images/media_22553f1c-4ab2-41f0-a4c9-4c0377a6d1d5.jpg",
+        "image_height": "700px",
+        "content_width": "large",
+        "content_position": "md:items-end md:justify-start",
+        "text_alignment": "left",
+        "image_height_mobile": "auto",
+        "content_position_mobile": "items-end justify-start",
+        "text_alignment_mobile": "left",
+        "color_text": "#ffffff",
+        "color_highlight": "#e0a580",
+        "gradient_highlight": "",
+        "color_button_text": "#171717",
+        "color_button_background": "#ffffff",
+        "color_button_gradient": "",
+        "color_overlay": "#000000",
+        "overlay_opacity": 40,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "divider": false,
+        "full_width": true,
+        "rounded": false,
+        "enable_parallax": true,
+        "parallax_direction": "vertical"
+      }
+    },
+    "rich_text_6pfLqR": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "text_alignment": "left",
+        "text_alignment_mobile": "left",
+        "heading": "The sweepstakes is to win the backyard makeover.",
+        "heading_size": "title-lg tracking-heading",
+        "heading_alignment": "text-left md:items-end md:flex-row",
+        "heading_width": "large",
+        "heading_tag": "h2",
+        "subheading": "",
+        "description": "",
+        "button_label": "",
+        "button_link": "",
+        "button_external": false,
+        "button_icon": true,
+        "highlighted_text": "scribble",
+        "highlighted_scribble": "squiggle-underline",
+        "color_text": "#000000",
+        "color_background": "#ffffff",
+        "gradient_background": "",
+        "color_highlight": "",
+        "gradient_highlight": "",
+        "color_button_text": "",
+        "color_button_background": "",
+        "color_button_gradient": "",
+        "padding_top": 100,
+        "padding_bottom": 28,
+        "divider": false,
+        "narrow": false,
+        "rounded": true
+      }
+    },
+    "multiplier_product_section_9LfzJ4": {
+      "type": "bundles-section",
+      "disabled": true,
+      "name": "🟡 Multiplier Products",
+      "settings": {
+        "title": "Circle Commander Kit",
+        "highlight_text": "4x Multiplier = 1,068 points",
+        "button_text": "Buy Bundle",
+        "image": "shopify://shop_images/Plus_2.jpg",
+        "products": [
+          "titan-set",
+          "spikeball-signature-patch-hoodie-gray",
+          "classic-dri-fit-snapback-light-grey"
+        ]
+      }
+    },
+    "bundles_section_iAHxBM": {
+      "type": "bundles-section",
+      "disabled": true,
+      "name": "🟡 Multiplier Products",
+      "settings": {
+        "title": "The Ultimate Play Bundle",
+        "highlight_text": "4X multiplier - $1,092 points",
+        "button_text": "Buy Bundle",
+        "image": "shopify://shop_images/Plus_2.jpg",
+        "products": [
+          "titan-set",
+          "spikepong",
+          "atlas-ball-10-pack"
+        ]
+      }
+    },
+    "bundles_section_kbqAai": {
+      "type": "bundles-section",
+      "disabled": true,
+      "name": "🟡 Multiplier Products",
+      "settings": {
+        "title": "The Play Anywhere Pack ",
+        "highlight_text": "4X multiplier - 332 points",
+        "button_text": "Buy Bundle",
+        "image": "shopify://shop_images/Plus_2.jpg",
+        "products": [
+          "spikepaddle-4-pack",
+          "mothers-day-tote-bag",
+          "spikeball-holographic-sticker"
+        ]
+      }
+    },
+    "bundles_section_ECCwcV": {
+      "type": "bundles-section",
+      "disabled": true,
+      "name": "🟡 Multiplier Products",
+      "settings": {
+        "title": "The Game Saver Kit",
+        "highlight_text": "4X multiplier - 396 points",
+        "button_text": "Buy Bundle",
+        "image": "shopify://shop_images/Plus_2.jpg",
+        "products": [
+          "pro-kit-spares",
+          "pro-ball-kit-10-count",
+          "spikebrite-ball"
+        ]
+      }
+    },
+    "bundles_section_k4MTNY": {
+      "type": "bundles-section",
+      "disabled": true,
+      "name": "🟡 Multiplier Products",
+      "settings": {
+        "title": "Night Play Essentials + Tee",
+        "highlight_text": "",
+        "button_text": "Buy Bundle",
+        "image": "shopify://shop_images/Plus_2.jpg",
+        "products": [
+          "glow-in-the-dark-spikeballs",
+          "spikebrite-ball",
+          "classic-logo-tee-navy"
+        ]
+      }
+    },
+    "bundles_section_mRLzNk": {
+      "type": "bundles-section",
+      "disabled": true,
+      "name": "🟡 Multiplier Products",
+      "settings": {
+        "title": "Spikebuoy Night Play + PK Hat",
+        "highlight_text": "",
+        "button_text": "Buy Bundle",
+        "image": "shopify://shop_images/Plus_2.jpg",
+        "products": [
+          "spikebuoy-set",
+          "glow-in-the-dark-spikeballs",
+          "spikeball-pk-hat"
+        ]
+      }
+    },
+    "bundles_section_Dj7kEb": {
+      "type": "bundles-section",
+      "disabled": true,
+      "name": "🟡 Multiplier Products",
+      "settings": {
+        "title": "Weekender",
+        "highlight_text": "",
+        "button_text": "Buy Bundle",
+        "image": "shopify://shop_images/Plus_2.jpg",
+        "products": [
+          "spikeball-weekender-kit",
+          "replacement-ball-pump",
+          "spikeball-embellished-beanie"
+        ]
+      }
+    },
+    "bundles_section_xbVTrY": {
+      "type": "bundles-section",
+      "disabled": true,
+      "name": "🟡 Multiplier Products",
+      "settings": {
+        "title": "TITAN + Pro Balls (2 Pack) + Beanie ",
+        "highlight_text": "",
+        "button_text": "Buy Bundle",
+        "image": "shopify://shop_images/Plus_2.jpg",
+        "products": [
+          "titan-set",
+          "pro-ball-2-pack",
+          "spikeball-embellished-beanie"
+        ]
+      }
+    },
+    "rich_text_AgWA3A": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "text_alignment": "left",
+        "text_alignment_mobile": "left",
+        "heading": "New Bundles Section",
+        "heading_size": "title-sm",
+        "heading_alignment": "text-left md:items-end md:flex-row",
+        "heading_width": "large",
+        "heading_tag": "h2",
+        "subheading": "New Bundles",
+        "description": "",
+        "button_label": "",
+        "button_link": "",
+        "button_external": false,
+        "button_icon": true,
+        "highlighted_text": "scribble",
+        "highlighted_scribble": "squiggle-underline",
+        "color_text": "#000000",
+        "color_background": "#ffffff",
+        "gradient_background": "",
+        "color_highlight": "",
+        "gradient_highlight": "",
+        "color_button_text": "",
+        "color_button_background": "",
+        "color_button_gradient": "",
+        "padding_top": 100,
+        "padding_bottom": 28,
+        "divider": false,
+        "narrow": false,
+        "rounded": true
+      }
+    },
+    "product-bundle": {
+      "type": "product-bundle",
+      "disabled": true,
+      "custom_css": [
+        "@media screen and (min-width: 1536px) {.product-bundle {flex: 0 0 25%; } .product-bundle__sidebar {width: 100%; }}"
+      ],
+      "settings": {
+        "collection": "",
+        "products": [],
+        "product_limit": 6,
+        "columns": 3,
+        "columns_mobile": "1",
+        "minimum_quantity": 3,
+        "maximum_quantity": 3,
+        "prevent_duplicate_products": true,
+        "allow_quantity_change": false,
+        "quantity_increment": "1",
+        "quantity_minimum": "3",
+        "quantity_maximum": "3",
+        "show_variant_labels": true,
+        "picker_type": "button",
+        "enable_color_swatches": true,
+        "color_swatch_type": "color",
+        "heading": "",
+        "heading_size": "lg:text-5xl text-2xl",
+        "heading_alignment": "text-left",
+        "heading_tag": "h2",
+        "subheading": "",
+        "description": "",
+        "highlighted_text": "none",
+        "highlighted_scribble": "circle",
+        "color_text": "#000000",
+        "color_background": "#ffffff",
+        "gradient_background": "",
+        "color_highlight": "#fee100",
+        "gradient_highlight": "",
+        "color_button_text": "",
+        "color_button_background": "",
+        "color_button_gradient": "",
+        "padding_top": 24,
+        "padding_bottom": 100,
+        "divider": false,
+        "full_width": true,
+        "rounded": false
+      }
+    },
+    "rich_text_xdkAnW": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_LGrkir": {
+          "type": "heading",
+          "settings": {
+            "heading": "Backyard makeover landing page - The sweepstakes is to win the backyard makeover.",
+            "heading_size": "title-lg tracking-heading",
+            "heading_tag": "h2",
+            "highlighted_text": "none",
+            "highlighted_scribble": "circle"
+          }
+        },
+        "text_qabUGr": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Use this text to share information about your brand with your customers. Describe a product, share announcements, or welcome customers to your store.</p>",
+            "text_size": "subtext-md",
+            "text_max_size": 32,
+            "text_font": "body",
+            "secondary_color": false,
+            "highlighted_text": "none",
+            "highlighted_scribble": "circle"
+          }
+        },
+        "button_TjaeJa": {
+          "type": "button",
+          "settings": {
+            "button_label": "Button label",
+            "button_link": "",
+            "button_style": "primary",
+            "button_size": "md",
+            "button_external": false,
+            "button_icon": true
+          }
+        }
+      },
+      "block_order": [
+        "heading_LGrkir",
+        "text_qabUGr",
+        "button_TjaeJa"
+      ],
+      "disabled": true,
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "text_alignment": "left",
+        "text_alignment_mobile": "left",
+        "heading": "",
+        "heading_size": "title-md",
+        "heading_alignment": "text-left md:items-end md:flex-row",
+        "heading_width": "small",
+        "heading_tag": "h2",
+        "subheading": "",
+        "description": "",
+        "button_label": "",
+        "button_link": "",
+        "button_external": false,
+        "button_icon": true,
+        "highlighted_text": "none",
+        "highlighted_scribble": "circle",
+        "color_text": "",
+        "color_background": "",
+        "gradient_background": "",
+        "color_highlight": "",
+        "gradient_highlight": "",
+        "color_button_text": "",
+        "color_button_background": "",
+        "color_button_gradient": "",
+        "padding_top": 72,
+        "padding_bottom": 100,
+        "divider": false,
+        "narrow": true,
+        "rounded": false
+      }
+    },
+    "rich_text_PUiUba": {
+      "type": "rich-text",
+      "settings": {
+        "text_alignment": "left",
+        "text_alignment_mobile": "left",
+        "heading": "Night Play Essentials + Tee",
+        "heading_size": "title-sm",
+        "heading_alignment": "text-left md:items-end md:flex-row",
+        "heading_width": "large",
+        "heading_tag": "h2",
+        "subheading": "Glow 2-Pack + SpikeBrite is your top pair",
+        "description": "",
+        "button_label": "",
+        "button_link": "",
+        "button_external": false,
+        "button_icon": true,
+        "highlighted_text": "scribble",
+        "highlighted_scribble": "squiggle-underline",
+        "color_text": "#000000",
+        "color_background": "#ffffff",
+        "gradient_background": "",
+        "color_highlight": "",
+        "gradient_highlight": "",
+        "color_button_text": "",
+        "color_button_background": "",
+        "color_button_gradient": "",
+        "padding_top": 100,
+        "padding_bottom": 28,
+        "divider": false,
+        "narrow": false,
+        "rounded": true
+      }
+    },
+    "product_bundle_xHhJnt": {
+      "type": "product-bundle",
+      "settings": {
+        "collection": "",
+        "products": [
+          "glow-in-the-dark-spikeballs",
+          "spikebrite-ball",
+          "classic-logo-tee-navy"
+        ],
+        "product_limit": 6,
+        "columns": 3,
+        "columns_mobile": "1",
+        "minimum_quantity": 3,
+        "maximum_quantity": 3,
+        "prevent_duplicate_products": true,
+        "allow_quantity_change": false,
+        "quantity_increment": "1",
+        "quantity_minimum": "3",
+        "quantity_maximum": "3",
+        "show_variant_labels": true,
+        "picker_type": "button",
+        "enable_color_swatches": true,
+        "color_swatch_type": "color",
+        "heading": "",
+        "heading_size": "lg:text-5xl text-2xl",
+        "heading_alignment": "text-left",
+        "heading_tag": "h2",
+        "subheading": "",
+        "description": "",
+        "highlighted_text": "none",
+        "highlighted_scribble": "circle",
+        "color_text": "#000000",
+        "color_background": "#ffffff",
+        "gradient_background": "",
+        "color_highlight": "#fee100",
+        "gradient_highlight": "",
+        "color_button_text": "",
+        "color_button_background": "",
+        "color_button_gradient": "",
+        "padding_top": 24,
+        "padding_bottom": 100,
+        "divider": false,
+        "full_width": true,
+        "rounded": false
+      }
+    },
+    "rich_text_XwnLCF": {
+      "type": "rich-text",
+      "settings": {
+        "text_alignment": "left",
+        "text_alignment_mobile": "left",
+        "heading": "Spikebuoy Night Play + PK Hat",
+        "heading_size": "title-sm",
+        "heading_alignment": "text-left md:items-end md:flex-row",
+        "heading_width": "large",
+        "heading_tag": "h2",
+        "subheading": "The Spikebuoy Set + Glow 2-Pack is another leading pair",
+        "description": "",
+        "button_label": "",
+        "button_link": "",
+        "button_external": false,
+        "button_icon": true,
+        "highlighted_text": "scribble",
+        "highlighted_scribble": "squiggle-underline",
+        "color_text": "#000000",
+        "color_background": "#ffffff",
+        "gradient_background": "",
+        "color_highlight": "",
+        "gradient_highlight": "",
+        "color_button_text": "",
+        "color_button_background": "",
+        "color_button_gradient": "",
+        "padding_top": 100,
+        "padding_bottom": 28,
+        "divider": false,
+        "narrow": false,
+        "rounded": false
+      }
+    },
+    "product_bundle_Pmenyf": {
+      "type": "product-bundle",
+      "settings": {
+        "collection": "",
+        "products": [
+          "spikebuoy-set",
+          "glow-in-the-dark-spikeballs",
+          "spikeball-pk-hat"
+        ],
+        "product_limit": 6,
+        "columns": 3,
+        "columns_mobile": "1",
+        "minimum_quantity": 3,
+        "maximum_quantity": 3,
+        "prevent_duplicate_products": true,
+        "allow_quantity_change": false,
+        "quantity_increment": "1",
+        "quantity_minimum": "3",
+        "quantity_maximum": "3",
+        "show_variant_labels": true,
+        "picker_type": "button",
+        "enable_color_swatches": true,
+        "color_swatch_type": "color",
+        "heading": "",
+        "heading_size": "lg:text-5xl text-2xl",
+        "heading_alignment": "text-left",
+        "heading_tag": "h2",
+        "subheading": "",
+        "description": "",
+        "highlighted_text": "none",
+        "highlighted_scribble": "circle",
+        "color_text": "#000000",
+        "color_background": "#ffffff",
+        "gradient_background": "",
+        "color_highlight": "#fee100",
+        "gradient_highlight": "",
+        "color_button_text": "",
+        "color_button_background": "",
+        "color_button_gradient": "",
+        "padding_top": 24,
+        "padding_bottom": 100,
+        "divider": false,
+        "full_width": false,
+        "rounded": false
+      }
+    },
+    "rich_text_XNWcLD": {
+      "type": "rich-text",
+      "settings": {
+        "text_alignment": "left",
+        "text_alignment_mobile": "left",
+        "heading": "Weekender",
+        "heading_size": "title-sm",
+        "heading_alignment": "text-left md:items-end md:flex-row",
+        "heading_width": "large",
+        "heading_tag": "h2",
+        "subheading": "",
+        "description": "",
+        "button_label": "",
+        "button_link": "",
+        "button_external": false,
+        "button_icon": true,
+        "highlighted_text": "scribble",
+        "highlighted_scribble": "squiggle-underline",
+        "color_text": "#000000",
+        "color_background": "#ffffff",
+        "gradient_background": "",
+        "color_highlight": "",
+        "gradient_highlight": "",
+        "color_button_text": "",
+        "color_button_background": "",
+        "color_button_gradient": "",
+        "padding_top": 100,
+        "padding_bottom": 28,
+        "divider": false,
+        "narrow": false,
+        "rounded": false
+      }
+    },
+    "product_bundle_zbBtTC": {
+      "type": "product-bundle",
+      "settings": {
+        "collection": "",
+        "products": [
+          "spikeball-weekender-kit",
+          "replacement-ball-pump",
+          "spikeball-embellished-beanie"
+        ],
+        "product_limit": 6,
+        "columns": 3,
+        "columns_mobile": "1",
+        "minimum_quantity": 3,
+        "maximum_quantity": 3,
+        "prevent_duplicate_products": true,
+        "allow_quantity_change": false,
+        "quantity_increment": "1",
+        "quantity_minimum": "3",
+        "quantity_maximum": "3",
+        "show_variant_labels": true,
+        "picker_type": "button",
+        "enable_color_swatches": true,
+        "color_swatch_type": "color",
+        "heading": "",
+        "heading_size": "lg:text-5xl text-2xl",
+        "heading_alignment": "text-left",
+        "heading_tag": "h2",
+        "subheading": "",
+        "description": "",
+        "highlighted_text": "none",
+        "highlighted_scribble": "circle",
+        "color_text": "#000000",
+        "color_background": "#ffffff",
+        "gradient_background": "",
+        "color_highlight": "#fee100",
+        "gradient_highlight": "",
+        "color_button_text": "",
+        "color_button_background": "",
+        "color_button_gradient": "",
+        "padding_top": 24,
+        "padding_bottom": 100,
+        "divider": false,
+        "full_width": false,
+        "rounded": false
+      }
+    },
+    "rich_text_iUnhTF": {
+      "type": "rich-text",
+      "settings": {
+        "text_alignment": "left",
+        "text_alignment_mobile": "left",
+        "heading": "TITAN + Pro Balls (2 Pack) + Beanie ",
+        "heading_size": "title-sm",
+        "heading_alignment": "text-left md:items-end md:flex-row",
+        "heading_width": "large",
+        "heading_tag": "h2",
+        "subheading": "",
+        "description": "",
+        "button_label": "",
+        "button_link": "",
+        "button_external": false,
+        "button_icon": true,
+        "highlighted_text": "scribble",
+        "highlighted_scribble": "squiggle-underline",
+        "color_text": "#000000",
+        "color_background": "#ffffff",
+        "gradient_background": "",
+        "color_highlight": "",
+        "gradient_highlight": "",
+        "color_button_text": "",
+        "color_button_background": "",
+        "color_button_gradient": "",
+        "padding_top": 100,
+        "padding_bottom": 28,
+        "divider": false,
+        "narrow": false,
+        "rounded": false
+      }
+    },
+    "product_bundle_nTRcQW": {
+      "type": "product-bundle",
+      "settings": {
+        "collection": "",
+        "products": [
+          "titan-set",
+          "pro-ball-2-pack",
+          "spikeball-embellished-beanie"
+        ],
+        "product_limit": 6,
+        "columns": 3,
+        "columns_mobile": "1",
+        "minimum_quantity": 3,
+        "maximum_quantity": 3,
+        "prevent_duplicate_products": true,
+        "allow_quantity_change": false,
+        "quantity_increment": "1",
+        "quantity_minimum": "3",
+        "quantity_maximum": "3",
+        "show_variant_labels": true,
+        "picker_type": "button",
+        "enable_color_swatches": true,
+        "color_swatch_type": "color",
+        "heading": "",
+        "heading_size": "lg:text-5xl text-2xl",
+        "heading_alignment": "text-left",
+        "heading_tag": "h2",
+        "subheading": "",
+        "description": "",
+        "highlighted_text": "none",
+        "highlighted_scribble": "circle",
+        "color_text": "#000000",
+        "color_background": "#ffffff",
+        "gradient_background": "",
+        "color_highlight": "#fee100",
+        "gradient_highlight": "",
+        "color_button_text": "",
+        "color_button_background": "",
+        "color_button_gradient": "",
+        "padding_top": 24,
+        "padding_bottom": 100,
+        "divider": false,
+        "full_width": false,
+        "rounded": false
+      }
+    }
+  },
+  "order": [
+    "main-page",
+    "image-with-text-overlay",
+    "rich_text_6pfLqR",
+    "multiplier_product_section_9LfzJ4",
+    "bundles_section_iAHxBM",
+    "bundles_section_kbqAai",
+    "bundles_section_ECCwcV",
+    "bundles_section_k4MTNY",
+    "bundles_section_mRLzNk",
+    "bundles_section_Dj7kEb",
+    "bundles_section_xbVTrY",
+    "rich_text_AgWA3A",
+    "product-bundle",
+    "rich_text_xdkAnW",
+    "rich_text_PUiUba",
+    "product_bundle_xHhJnt",
+    "rich_text_XwnLCF",
+    "product_bundle_Pmenyf",
+    "rich_text_XNWcLD",
+    "product_bundle_zbBtTC",
+    "rich_text_iUnhTF",
+    "product_bundle_nTRcQW"
+  ]
+}

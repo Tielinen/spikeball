@@ -1,0 +1,142 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "page.custom-bundle.json",
+  "context": {
+    "market": "us"
+  },
+  "sections": {
+    "main-page": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
+    },
+    "rich_text_AgWA3A": {
+      "disabled": true,
+      "settings": {
+        "heading": "The sweepstakes is to win the backyard makeover.",
+        "heading_size": "title-lg tracking-heading",
+        "subheading": ""
+      },
+      "blocks": {}
+    },
+    "multiplier_product_section_9LfzJ4": {
+      "disabled": false,
+      "settings": {
+        "highlight_text": ""
+      },
+      "blocks": {}
+    },
+    "bundles_section_iAHxBM": {
+      "disabled": false,
+      "settings": {
+        "highlight_text": ""
+      },
+      "blocks": {}
+    },
+    "bundles_section_kbqAai": {
+      "disabled": false,
+      "settings": {
+        "highlight_text": ""
+      },
+      "blocks": {}
+    },
+    "bundles_section_ECCwcV": {
+      "disabled": false,
+      "settings": {
+        "highlight_text": ""
+      },
+      "blocks": {}
+    },
+    "bundles_section_k4MTNY": {
+      "disabled": false,
+      "settings": {},
+      "blocks": {}
+    },
+    "bundles_section_mRLzNk": {
+      "disabled": false,
+      "settings": {},
+      "blocks": {}
+    },
+    "bundles_section_Dj7kEb": {
+      "disabled": false,
+      "settings": {},
+      "blocks": {}
+    },
+    "bundles_section_xbVTrY": {
+      "disabled": false,
+      "settings": {},
+      "blocks": {}
+    },
+    "rich_text_PUiUba": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
+    },
+    "product_bundle_xHhJnt": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
+    },
+    "rich_text_XwnLCF": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
+    },
+    "product_bundle_Pmenyf": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
+    },
+    "rich_text_XNWcLD": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
+    },
+    "product_bundle_zbBtTC": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
+    },
+    "rich_text_iUnhTF": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
+    },
+    "product_bundle_nTRcQW": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
+    }
+  },
+  "order": [
+    "main-page",
+    "image-with-text-overlay",
+    "rich_text_AgWA3A",
+    "multiplier_product_section_9LfzJ4",
+    "bundles_section_iAHxBM",
+    "bundles_section_kbqAai",
+    "bundles_section_ECCwcV",
+    "bundles_section_k4MTNY",
+    "bundles_section_mRLzNk",
+    "bundles_section_Dj7kEb",
+    "bundles_section_xbVTrY",
+    "product-bundle",
+    "rich_text_xdkAnW",
+    "rich_text_PUiUba",
+    "product_bundle_xHhJnt",
+    "rich_text_XwnLCF",
+    "product_bundle_Pmenyf",
+    "rich_text_XNWcLD",
+    "product_bundle_zbBtTC",
+    "rich_text_iUnhTF",
+    "product_bundle_nTRcQW"
+  ]
+}

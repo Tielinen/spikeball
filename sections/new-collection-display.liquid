@@ -1,0 +1,392 @@
+<section class="product-section">
+  <div class="product-container">
+    
+    <!-- Image del producto -->
+    <div class="product-image">
+      {% assign selected_collection = collections[section.settings.collection] %}
+      {% if selected_collection and selected_collection.products.first %}
+        <img src="{{ selected_collection.products.first.featured_image | image_url: '800x' }}" 
+             alt="{{ selected_collection.products.first.title }}" 
+             class="product-img" width="500" height="400">
+      {% else %}
+        <div class="placeholder-image">
+          <span>No products</span>
+        </div>
+      {% endif %}
+    </div>
+
+    <!-- Content -->
+    <div class="product-content">
+      {% if selected_collection and selected_collection.products.first %}
+        {% assign product = selected_collection.products.first %}
+        
+        <!-- Tag de producto -->
+        <div class="product-tag">
+          <span>
+            {% if product.available %}
+              Available
+            {% else %}
+              Sold Out
+            {% endif %}
+          </span>
+        </div>
+
+        <!-- Precio -->
+        <h1 class="product-price">
+          {{ product.price | money }}
+        </h1>
+
+        <!-- Descripción -->
+        <p class="product-description">
+          {{ product.description | strip_html | truncatewords: 30 }}
+        </p>
+
+        <!-- Variantes -->
+        <div class="options-container">
+          {% if product.variants.size > 1 %}
+            <div class="option-group">
+              <label class="option-label">Size</label>
+              <select class="option-select" id="variant-select">
+                {% for variant in product.variants %}
+                  <option value="{{ variant.id }}" 
+                          {% if variant.available == false %}disabled{% endif %}>
+                    {{ variant.title }}{% if variant.available == false %} - Sold Out{% endif %}
+                  </option>
+                {% endfor %}
+              </select>
+            </div>
+          {% endif %}
+
+          {% if product.options.size > 1 %}
+            <div class="option-group">
+              <label class="option-label">Color</label>
+              <select class="option-select">
+                <option>Select option</option>
+              </select>
+            </div>
+          {% endif %}
+        </div>
+
+        <!-- Botón Add to Cart -->
+        <button class="add-to-cart-btn" 
+                data-product-id="{{ product.variants.first.id }}">
+          Add to Cart - {{ product.price | money }}
+        </button>
+
+        <!-- Acordeón de detalles -->
+        <div class="accordion-item">
+          <button class="accordion-header">
+            <span class="accordion-title">Product Details</span>
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                stroke="currentColor" class="accordion-chevron">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6" />
+            </svg>
+          </button>
+
+          <div class="accordion-content">
+            <p class="accordion-text">
+              {{ product.description | strip_html }}
+            </p>
+          </div>
+        </div>
+
+      {% else %}
+        <!-- Mensaje si no hay productos -->
+        <div class="product-tag">
+          <span>No products</span>
+        </div>
+        <h1 class="product-price">$0.00</h1>
+        <p class="product-description">
+          {% if selected_collection %}
+            No products available in "{{ selected_collection.title }}" collection.
+          {% else %}
+            Please select a collection in the theme settings.
+          {% endif %}
+        </p>
+        <button class="add-to-cart-btn" disabled>Out of Stock</button>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+<style>
+.product-section {
+  padding: 80px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.product-container {
+  display: flex;
+  gap: 40px;
+  align-items: stretch;
+  max-width: 72rem;
+  width: 100%;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+.product-image {
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.product-img {
+  object-fit: cover;
+  max-width: 32rem;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+.placeholder-image {
+  width: 100%;
+  height: 400px;
+  background: #f5f5f5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  color: #757575;
+}
+
+.product-content {
+  width: 50%;
+  max-width: 504px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.product-tag {
+  background: #CFF7D3;
+  padding: 4px;
+  align-items: center;
+  border-radius: 4px;
+  width: auto;
+  display: inline-flex;
+  justify-content: center;
+  margin-bottom: 8px;
+  padding: 4px 12px;
+}
+
+.product-tag span {
+  color: #02542D;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.product-price {
+  font-weight: 700;
+  font-size: 3rem;
+  margin-bottom: 16px;
+  margin-top: 0;
+}
+
+.product-description {
+  margin: 16px 0;
+  color: #757575;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.options-container {
+  display: flex;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.option-group {
+  flex: 1;
+}
+
+.option-label {
+  color: #1E1E1E;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.option-select {
+  margin-top: 8px;
+  border: 1px solid #D9D9D9;
+  border-radius: 4px;
+  width: 100%;
+  padding: 8px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.add-to-cart-btn {
+  background: #2C2C2C;
+  width: 100%;
+  color: white;
+  border-radius: 4px;
+  height: 40px;
+  padding: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 16px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background 0.3s;
+}
+
+.add-to-cart-btn:hover {
+  background: #404040;
+}
+
+.add-to-cart-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.accordion-item {
+  border: 1px solid #D9D9D9;
+  padding: 16px;
+  margin-top: 16px;
+  border-radius: 4px;
+}
+
+.accordion-header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: left;
+  padding: 0;
+  margin: 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.accordion-title {
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.accordion-chevron {
+  width: 20px;
+  height: 20px;
+  transition: transform 0.4s ease-in-out;
+}
+
+.accordion-content {
+  overflow: hidden;
+  max-height: 0;
+  transition: all 0.4s ease-in-out;
+  margin-top: 8px;
+}
+
+.accordion-text {
+  color: #1E1E1E;
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Accordion active state */
+.accordion-item.active .accordion-chevron {
+  transform: rotate(180deg);
+}
+
+.accordion-item.active .accordion-content {
+  max-height: 500px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .product-container {
+    flex-direction: column;
+    gap: 30px;
+  }
+  
+  .product-image,
+  .product-content {
+    width: 100%;
+    max-width: none;
+  }
+  
+  .options-container {
+    flex-direction: column;
+  }
+  
+  .product-price {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .product-section {
+    padding: 60px 0;
+  }
+  
+  .product-container {
+    padding: 0 15px;
+    gap: 20px;
+  }
+}
+</style>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  // Acordeón
+  const accordionHeaders = document.querySelectorAll('.accordion-header');
+  
+  accordionHeaders.forEach(header => {
+    header.addEventListener('click', function() {
+      const accordionItem = this.parentElement;
+      accordionItem.classList.toggle('active');
+    });
+  });
+
+  // Selector de variantes
+  const variantSelect = document.getElementById('variant-select');
+  if (variantSelect) {
+    variantSelect.addEventListener('change', function() {
+      const addToCartBtn = document.querySelector('.add-to-cart-btn');
+      const selectedVariantId = this.value;
+      addToCartBtn.setAttribute('data-product-id', selectedVariantId);
+    });
+  }
+
+  // Add to Cart (funcionalidad básica)
+  const addToCartBtn = document.querySelector('.add-to-cart-btn');
+  if (addToCartBtn) {
+    addToCartBtn.addEventListener('click', function() {
+      const variantId = this.getAttribute('data-product-id');
+      // Aquí iría la lógica para agregar al carrito
+      console.log('Adding to cart variant:', variantId);
+      alert('Product added to cart!');
+    });
+  }
+});
+</script>
+
+{% schema %}
+{
+  "name": "Collection  Display",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "collection",
+      "id": "collection",
+      "label": "Select Collection"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Collection Product Display",
+      "category": "Collection"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,217 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "video_with_text_overlay_8ejMNk": {
+      "type": "video-with-text-overlay",
+      "blocks": {
+        "subheading_K4kpEE": {
+          "type": "subheading",
+          "settings": {
+            "subheading": "Become a pro",
+            "subheading_size": "subtitle-lg",
+            "secondary_color": true
+          }
+        },
+        "heading_dYpWT6": {
+          "type": "heading",
+          "settings": {
+            "heading": "<em>Start Your Journey</em>",
+            "heading_size": "title-md",
+            "heading_tag": "h3",
+            "highlighted_text": "scribble",
+            "highlighted_scribble": "circle"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_K4kpEE",
+        "heading_dYpWT6"
+      ],
+      "name": "t:sections.video-with-text-overlay.presets.name",
+      "settings": {
+        "transparent_header": true,
+        "video": "shopify://files/videos/Spikeball-_Play_Anywhere.mp4",
+        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "description": "",
+        "enable_video_autoplay": true,
+        "enable_video_looping": true,
+        "image_height": "450px",
+        "content_width": "large",
+        "content_position": "md:items-center md:justify-center",
+        "text_alignment": "center",
+        "video_url_mobile": "",
+        "image_height_mobile": "300px",
+        "content_position_mobile": "items-center justify-center",
+        "text_alignment_mobile": "center",
+        "color_text": "#ffffff",
+        "color_highlight": "#fee100",
+        "gradient_highlight": "",
+        "color_button_text": "#000000",
+        "color_button_background": "#ffffff",
+        "color_button_gradient": "",
+        "color_overlay": "#000000",
+        "overlay_opacity": 70,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "divider": false,
+        "full_width": true,
+        "rounded": true
+      }
+    },
+    "main": {
+      "type": "main-list-collections",
+      "blocks": {
+        "collection_LcWQYQ": {
+          "type": "collection",
+          "settings": {
+            "collection": "all",
+            "title": "",
+            "description": "",
+            "overlay_content": true,
+            "color_text": "#ffffff",
+            "color_overlay": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_AYQK7W": {
+          "type": "collection",
+          "settings": {
+            "collection": "sets-bundles",
+            "title": "",
+            "description": "",
+            "overlay_content": true,
+            "color_text": "#ffffff",
+            "color_overlay": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_pnkgzb": {
+          "type": "collection",
+          "settings": {
+            "collection": "balls",
+            "title": "",
+            "description": "",
+            "overlay_content": true,
+            "color_text": "#ffffff",
+            "color_overlay": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_FGxpLk": {
+          "type": "collection",
+          "settings": {
+            "collection": "spare-parts",
+            "title": "",
+            "description": "",
+            "overlay_content": true,
+            "color_text": "#ffffff",
+            "color_overlay": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_CinBxw": {
+          "type": "collection",
+          "settings": {
+            "collection": "tops",
+            "title": "",
+            "description": "",
+            "overlay_content": true,
+            "color_text": "#ffffff",
+            "color_overlay": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_ipydLk": {
+          "type": "collection",
+          "settings": {
+            "collection": "hats",
+            "title": "",
+            "description": "",
+            "overlay_content": true,
+            "color_text": "#ffffff",
+            "color_overlay": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_WTYQMU": {
+          "type": "collection",
+          "settings": {
+            "collection": "limited-editions",
+            "title": "",
+            "description": "",
+            "overlay_content": true,
+            "color_text": "#ffffff",
+            "color_overlay": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_iBgULq": {
+          "type": "collection",
+          "settings": {
+            "collection": "club-starter-bundles",
+            "title": "",
+            "description": "",
+            "overlay_content": true,
+            "color_text": "#ffffff",
+            "color_overlay": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_A7UPyC": {
+          "type": "collection",
+          "settings": {
+            "collection": "pe-shop",
+            "title": "",
+            "description": "",
+            "overlay_content": true,
+            "color_text": "#ffffff",
+            "color_overlay": "#000000",
+            "overlay_opacity": 30
+          }
+        }
+      },
+      "block_order": [
+        "collection_LcWQYQ",
+        "collection_AYQK7W",
+        "collection_pnkgzb",
+        "collection_FGxpLk",
+        "collection_CinBxw",
+        "collection_ipydLk",
+        "collection_WTYQMU",
+        "collection_iBgULq",
+        "collection_A7UPyC"
+      ],
+      "settings": {
+        "display_type": "selected",
+        "sort": "products_high",
+        "image_type": "collection",
+        "image_ratio": "wide",
+        "overlay_content": true,
+        "show_products_count": false,
+        "columns": 3,
+        "columns_mobile": "1",
+        "heading": "Collections",
+        "heading_size": "title-xl tracking-heading",
+        "heading_alignment": "text-left",
+        "heading_tag": "h1",
+        "padding_top": 72,
+        "padding_bottom": 120,
+        "divider": false,
+        "full_width": false,
+        "rounded": false
+      }
+    }
+  },
+  "order": [
+    "video_with_text_overlay_8ejMNk",
+    "main"
+  ]
+}

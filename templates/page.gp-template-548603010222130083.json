@@ -1,0 +1,73 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "gp_section_548603132444148754": {
+      "settings": {
+        "checksum": "e37bce88011d5d381c40f2a08ec8a7a712887f18dac5f071d49754d47f7981c5_1_1_0_0__1",
+        "ggY6qPrth-w_text": "ROUNDNET 101",
+        "section_preload": "true"
+      },
+      "type": "gp-section-548603132444148754"
+    },
+    "gp_section_548603794607310055": {
+      "settings": {
+        "checksum": "6454bb9c5c55da8e320cb89e24d4a0261df3fc0a2095aa8ad6b715bc9edb0c74_1_1_0_0__1",
+        "ggjAltUNljl_text": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(0,0,0);font-size:16px;\">You just got your Spikeball Set and you're ready to get playing roundnet. Nice! Here's everything you'll need to know in order to set up your equipment and start spiking. The truth is, it's pretty simple, we're just here to make sure you spend less time wondering how to play roundnetand more time having fun.</span></p>"
+      },
+      "type": "gp-section-548603794607310055"
+    },
+    "gp_section_548604327183254295": {
+      "settings": {
+        "checksum": "ef4dcdddfc19ebca4404c0181ca2c805877b904bf12812887e4b01a7f52c844f_1_1_0_0__1",
+        "gg0SzmOicic_text": "<p><span style=\"color:rgb(0,0,0);\"><strong>If you like to watch 👇</strong></span></p>",
+        "ggFwHgH7Fuc_text": "<p><span style=\"color:rgb(0,0,0);\"><strong>If you like to read 👇</strong></span></p>",
+        "ggQ_Gue0KQN_text": "<p><span style=\"color:rgb(0,0,0);\"><strong>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setting Up Your Roundnet Court</strong></span></p><ol><li><span style=\"color:rgb(0,0,0);\"><strong>Assemble the Frame:Connect the leg pieces and rim pieces to form a circular rim.</strong></span></li><li><span style=\"color:rgb(0,0,0);\"><strong>Attach the Net:Secure the net to the rim at equal intervals, ensuring it's taut.</strong></span></li><li><span style=\"color:rgb(0,0,0);\"><strong>Check the Height:Drop a ball from eye level. If it bounces above your waist, the net is&nbsp;at the correct height.</strong></span></li></ol><p><br>&nbsp;</p>",
+        "ggrp7iPJTwI_text": "<span style=\"color:rgb(0,0,0);\"><strong>Roundnet Rules and Setup</strong></span>"
+      },
+      "type": "gp-section-548604327183254295"
+    },
+    "gp_section_548606330265404183": {
+      "settings": {
+        "checksum": "ba025d26e4909fc3741bc053a7c43b799b65fe441d3862c528602a5d100d94b6_1_1_0_0__1",
+        "ggvCMpDM-a-_text": "<span style=\"color:rgb(0,0,0);\"><strong>How to play</strong></span>"
+      },
+      "type": "gp-section-548606330265404183"
+    },
+    "gp_section_548606474213917714": {
+      "settings": {
+        "checksum": "fbcbc2409531d5a1d4c8947b315484bddd44c48882fa6c55d3da8396e29445f9_1_1_0_0__1",
+        "gg0cquTe1MI_text": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(0,0,0);font-size:16px;\">Perfect for beginners. Players throw the ball off the net and catch it.</span></p>",
+        "gg1ZbwBypsA_text": "<p><strong>1 vs 1</strong></p>",
+        "gg34Xlo6Bui_text": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(0,0,0);font-size:16px;\">Gather your friends and start the game! Remember, the goal is to keep the ball in play and avoid letting it touch the ground on your side.</span></p>",
+        "ggDjDmkFQtJ_text": "<p><strong>Standard Roundnet</strong></p>",
+        "ggDkzndYJWu_text": "<p><span style=\"color:rgb(0,0,0);font-size:20px;\"><strong>Basic Rules of Roundnet</strong></span></p>",
+        "ggNklYPYdvy_label": "<p>Shop Now</p>",
+        "ggO7MQ6On8Q_label": "<p>Tips For Advanced</p>",
+        "ggYANxL99KG_text": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(0,0,0);font-size:16px;\">Practice hitting the ball to a teammate and spiking it back over the net.</span></p>",
+        "ggbAyQTLbm4_text": "<p><strong>Ready to play?</strong></p>",
+        "ggn51CTuHqY_text": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(0,0,0);font-size:16px;\">Similar to volleyball, teams serve the ball over the net. Opponents have up to three alternating hits (bump, set, spike) to return it.</span></p>",
+        "ggpS3Ny1vUZ_text": "<span style=\"color:rgb(0,0,0);\"><strong>Fun Variations to Learn</strong></span>",
+        "ggppL9FBYi7_label": "<p>Official Rules</p>",
+        "ggsZq1893KR_text": "<p><strong>Pass and Spike</strong></p>",
+        "ggsr4o43Rjl_text": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(0,0,0);font-size:16px;\">&nbsp;A version where each player has up to three hits to return the ball.</span></p>",
+        "ggt-H0iLOBn_text": "<p><strong>Catch and Throw</strong></p>"
+      },
+      "type": "gp-section-548606474213917714"
+    }
+  },
+  "order": [
+    "gp_section_548603132444148754",
+    "gp_section_548603794607310055",
+    "gp_section_548604327183254295",
+    "gp_section_548606330265404183",
+    "gp_section_548606474213917714"
+  ]
+}

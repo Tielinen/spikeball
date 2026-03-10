@@ -1,0 +1,31 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "gp_section_566822236711814185": {
+      "settings": {
+        "checksum": "67cff83743352a2b7ccd1cb3a9b31ee302899d10abb8bb9fd7f831e06400f103_1_1_0_0__1",
+        "gg53v0D2QYv_label": "Buy it now",
+        "ggNMVRFt-Ye_viewLessText": "Show less",
+        "ggNMVRFt-Ye_viewMoreText": "Show more",
+        "ggbAE9ilGnE_label": "Add to cart",
+        "ggbAE9ilGnE_outOfStockLabel": "Out of stock",
+        "ggbAE9ilGnE_unavailableLabel": "Unavailable",
+        "ggbAE9ilGnE_variantSelectionRequiredMessage": "Please select a variant to add product to cart",
+        "gguVwqqySSm_text": "Quantity",
+        "section_preload": "true"
+      },
+      "type": "gp-section-566822236711814185"
+    }
+  },
+  "order": [
+    "gp_section_566822236711814185"
+  ]
+}

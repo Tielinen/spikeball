@@ -1,0 +1,96 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "index.json",
+  "context": {
+    "market": "europe"
+  },
+  "sections": {
+    "slideshow": {
+      "settings": {},
+      "blocks": {
+        "image_eMBGrw": {
+          "type": "image",
+          "disabled": false,
+          "settings": {
+            "image": "shopify://shop_images/Screenshot_2025-12-11_at_11.27.45_AM.png",
+            "button_position": "right",
+            "button_position_mobile": "center",
+            "image_position": "center center",
+            "image_mobile": "shopify://shop_images/IMG_8143.png",
+            "header-a788dbddd83ebe49594cd83ab008f1ec": null,
+            "heading": "",
+            "sub_heading": "",
+            "heading_size": "title-lg tracking-heading",
+            "heading_tag": "h2",
+            "button_label": "BUY NOW",
+            "link_classes": "spike-button",
+            "button_font": "sans_serif_n4",
+            "button_link": "shopify://products/titan-set",
+            "button_style": "primary",
+            "button_external": false,
+            "button_icon": false
+          }
+        },
+        "image_UaLbfL": {
+          "type": "image",
+          "disabled": false,
+          "settings": {
+            "image": "shopify://shop_images/SpikePong_Hero_Image_V4_Desktop_No-Button_5584x2512_faaa117e-7308-44cf-b7c1-056b36bc4599.jpg",
+            "button_position": "right",
+            "button_position_mobile": "right",
+            "image_position": "center center",
+            "image_mobile": "shopify://shop_images/SpikePong_Hero_Image_V4_Mobile_No-Button_1300x1800_3d9ef6ab-cf59-49f5-a0b4-01e4aec979cf.jpg",
+            "header-798c7dcd85e631bcb8bf81490c6b20fa": null,
+            "heading": "",
+            "sub_heading": "",
+            "heading_size": "title-lg tracking-heading",
+            "heading_tag": "h1",
+            "button_label": "BRING THE LAUGHS HOME",
+            "link_classes": "",
+            "button_font": "sans_serif_n4",
+            "button_link": "shopify://pages/spikepong",
+            "button_style": "primary",
+            "button_external": false,
+            "button_icon": false
+          }
+        },
+        "image_wBbdww": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/clipboard-image-1748050638_webp.webp",
+            "button_position": "right",
+            "button_position_mobile": "right",
+            "image_position": "center center",
+            "image_mobile": null,
+            "header-650025048ae64b310cfcea6663cdfaaf": null,
+            "heading": "Calling all pros, the standard has been raised. Introducing<strong> TITAN</strong>  ",
+            "sub_heading": "",
+            "heading_size": "title-md",
+            "heading_tag": "h1",
+            "button_label": "Check it Out",
+            "link_classes": "",
+            "button_font": "sans_serif_n4",
+            "button_link": "shopify://pages/titan-spikeball-gear",
+            "button_style": "primary",
+            "button_external": false,
+            "button_icon": false
+          }
+        }
+      },
+      "block_order": [
+        "image_eMBGrw",
+        "image_UaLbfL",
+        "image_wBbdww"
+      ]
+    }
+  }
+}

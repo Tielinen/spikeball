@@ -1,0 +1,173 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-cart",
+      "blocks": {
+        "free_shipping": {
+          "type": "free_shipping",
+          "settings": {
+            "minimum_amount": "75"
+          }
+        },
+        "subtotal": {
+          "type": "subtotal",
+          "settings": {}
+        },
+        "cart_note": {
+          "type": "cart_note",
+          "settings": {
+            "heading": "Add a note to your order"
+          }
+        },
+        "buttons": {
+          "type": "buttons",
+          "settings": {
+            "show_accelerated_buttons": true
+          }
+        }
+      },
+      "block_order": [
+        "free_shipping",
+        "subtotal",
+        "cart_note",
+        "buttons"
+      ],
+      "custom_css": [
+        ".cart .button--primary {background: #ffffff;}",
+        ".cart .button--primary::after {border: 1px solid #000;}",
+        ".cart .button--primary:hover::after {border: 1px solid #fee100;}",
+        ".cart .badge {color: black;}",
+        ".cart .button,.cart .button::after {color: black; border-color: black;}"
+      ],
+      "settings": {
+        "heading_size": "title-xl tracking-heading",
+        "heading_alignment": "md:items-end",
+        "heading_tag": "h1",
+        "show_vendor": false,
+        "show_payment_icons": true,
+        "show_shipping_calculator": true,
+        "padding_top": 72,
+        "padding_bottom": 60,
+        "divider": false,
+        "full_width": false,
+        "rounded": false
+      }
+    },
+    "recently-viewed": {
+      "type": "recently-viewed",
+      "settings": {
+        "product_limit": 6,
+        "columns": 4,
+        "carousel_on_desktop": true,
+        "columns_mobile": "1",
+        "swipe_on_mobile": true,
+        "heading": "You may also like",
+        "heading_size": "title-md",
+        "heading_alignment": "text-left md:items-end md:flex-row",
+        "heading_tag": "h2",
+        "subheading": "",
+        "description": "",
+        "highlighted_text": "none",
+        "highlighted_scribble": "circle",
+        "color_text": "",
+        "color_background": "",
+        "gradient_background": "",
+        "color_highlight": "",
+        "gradient_highlight": "",
+        "color_button_text": "",
+        "color_button_background": "",
+        "color_button_gradient": "",
+        "padding_top": 60,
+        "padding_bottom": 100,
+        "divider": false,
+        "full_width": false,
+        "rounded": false
+      }
+    },
+    "compact_product_bundle_gYbYbj": {
+      "type": "compact-product-bundle",
+      "blocks": {
+        "heading_qiU74C": {
+          "type": "heading",
+          "settings": {
+            "heading": "Saggy Balls Ruin Saturdays",
+            "heading_size": "title-md",
+            "heading_tag": "h2",
+            "highlighted_text": "none",
+            "highlighted_scribble": "circle"
+          }
+        },
+        "text_JGrBkb": {
+          "type": "text",
+          "settings": {
+            "text": "<p>When it all goes limp on the court, no one's having any fun. Make sure you are always ready to dominate. </p>",
+            "text_size": "subtext-md",
+            "text_max_size": 32,
+            "text_font": "body",
+            "secondary_color": false,
+            "highlighted_text": "none",
+            "highlighted_scribble": "circle"
+          }
+        }
+      },
+      "block_order": [
+        "heading_qiU74C",
+        "text_JGrBkb"
+      ],
+      "name": "t:sections.compact-product-bundle.presets.name",
+      "settings": {
+        "collection": "",
+        "products": [
+          "replacement-ball-pump",
+          "glow-in-the-dark-spikeballs",
+          "pro-ball-2-pack"
+        ],
+        "product_limit": 3,
+        "image": "shopify://shop_images/media_27dfb6d5-ceac-40b2-8bf0-93dfeccc9843.jpg",
+        "layout": "image_first",
+        "content_position": "md:items-center",
+        "text_alignment": "center",
+        "image_mobile": "shopify://shop_images/media_27dfb6d5-ceac-40b2-8bf0-93dfeccc9843.jpg",
+        "image_height_mobile": "400px",
+        "content_position_mobile": "items-center",
+        "text_alignment_mobile": "center",
+        "swipe_on_mobile": true,
+        "show_variant_labels": false,
+        "picker_type": "dropdown",
+        "enable_color_swatches": false,
+        "color_swatch_type": "variant",
+        "color_text": "",
+        "color_background": "",
+        "gradient_background": "",
+        "color_highlight": "",
+        "gradient_highlight": "",
+        "color_button_text": "",
+        "color_button_background": "",
+        "color_button_gradient": "",
+        "color_overlay": "#171717",
+        "overlay_opacity": 40,
+        "padding_top": 72,
+        "padding_bottom": 72,
+        "divider": false,
+        "full_width": false,
+        "rounded": true,
+        "enable_parallax": true,
+        "parallax_direction": "vertical"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "recently-viewed",
+    "compact_product_bundle_gYbYbj"
+  ]
+}

@@ -1,0 +1,31 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "footer-group.json",
+  "context": {
+    "market": "us"
+  },
+  "sections": {
+    "footer": {
+      "settings": {
+        "invert_newsletter_others": true,
+        "newsletter_logo": "shopify://shop_images/Spikeball-Logo-linear-yellow.png"
+      },
+      "blocks": {}
+    },
+    "footer-copyright": {
+      "settings": {
+        "show_payment_icons": false,
+        "monochrome_payment_icons": true
+      },
+      "blocks": {}
+    }
+  }
+}

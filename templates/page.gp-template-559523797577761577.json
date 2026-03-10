@@ -1,0 +1,72 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "gp_section_559530292977599534": {
+      "settings": {
+        "checksum": "5f8a7631f22801d677a5cba3a01d6cba60559b7d1b89d9e6033649eb61b35e30_1_1_0_0__1",
+        "ggpyQaJbQx6_text": "Congrats, Grads. YOU. DID. IT."
+      },
+      "type": "gp-section-559530292977599534"
+    },
+    "gp_section_559531035973387049": {
+      "settings": {
+        "checksum": "4b1c12ea0323df16b9c00639701d8c7444bd40684dd65c1de39222413f8efba1_1_1_0_0__1",
+        "ggBWSNF9yZc_text": "Start Their Next Chapter with Spikeball",
+        "ggEhvGuW3jC_text": "<p>Celebrate their hard work with a gift that keeps on giving—fun, laughs, and memories for years to come.&nbsp;<br>The best gift isn’t cash—it’s a game that brings everyone together.</p>",
+        "ggax0WWH36f_label": "<p>The ultimate grad gift is here</p>"
+      },
+      "type": "gp-section-559531035973387049"
+    },
+    "gp_section_564161058952971275": {
+      "settings": {
+        "checksum": "8edd002259266d77440047757e12a202b06a13c4518f0486a1c3f935fd5e2305_1_1_0_0__1",
+        "gg_miPiYU5R_text": "<span style=\"color:#FEE100;\">THE BEST</span> GIFT FOR YOUR GRAD",
+        "ggaBqyC8Hbt_text": "<p>Spikeball is the ultimate graduation present — easy to learn, addictively fun, and built for endless outdoor adventures. Grab a set today and give them a gift they’ll never forget!</p>",
+        "gggnE2qBzlD_text": "<p>Hot Take: Lasting Memories &gt; Cash in an Envelope&nbsp;</p>",
+        "ggnY-rmQIyn_label": "<p>Shop Now</p>",
+        "section_preload": "true"
+      },
+      "type": "gp-section-564161058952971275"
+    },
+    "gp_section_564163255325426699": {
+      "settings": {
+        "checksum": "5fa876ff554c306842c5e7f3b0e39ef9097023fedc458af2975fc3b7a99ddff5_1_1_0_0__1",
+        "gg0tbTJcwUF_label": "<p>Shop Weekender Set</p>",
+        "gg18JFGG77S_text": "Vibe Check:",
+        "gg2N2TPVNZC_text": "<p>This is the official tournament set of the Spikeball Tour Series. The sturdy body design keeps the set stable and net taut during the harshest of plays. The grippy, dimpled Pro Balls help players add topspin on their kills and back spin on their drop shots.</p>",
+        "ggGbY2f9EPP_label": "<p>Shop Pro Set</p>",
+        "ggJ8oEz-C0C_text": "<strong>Weekender Set</strong>",
+        "ggNJeykEPH8_text": "Vibe Check:",
+        "ggVLtNO9tuC_text": "<strong>Pro Set</strong>",
+        "ggfactAUE2z_text": "<span style=\"font-size:23px;\"><strong>$99.00</strong></span>",
+        "ggnFyjMkjt4_text": "<p>Whether you’re road tripping through the mountains or barbecuing on the beach, this sturdy new set is down for the ride and guaranteed to get your people on their feet.</p><p>&nbsp;</p><p>&nbsp;</p>",
+        "ggqLNTascch_text": "<span style=\"font-size:23px;\"><strong>$69.99</strong></span>"
+      },
+      "type": "gp-section-564163255325426699"
+    },
+    "gp_section_564698127970337957": {
+      "settings": {
+        "checksum": "3abbc0bcf932e66f63130c5879585668458960827ac15dc6b0e5d2b32d9be899_1_1_0_0__1",
+        "gg-79MeF92U_text": "<p>— Alaap Nair, Senior</p>",
+        "ggJUq8tsEGc_text": "<p>Brings Everyone Together</p>",
+        "ggb0MJqvg6E_text": "<p>\"It’s a really social activity, and that’s the best part. Just being outside and being out in the sun, especially on a nice day, playing with friends, just brings everyone together.\"</p>"
+      },
+      "type": "gp-section-564698127970337957"
+    }
+  },
+  "order": [
+    "gp_section_564161058952971275",
+    "gp_section_564163255325426699",
+    "gp_section_564698127970337957",
+    "gp_section_559530292977599534",
+    "gp_section_559531035973387049"
+  ]
+}

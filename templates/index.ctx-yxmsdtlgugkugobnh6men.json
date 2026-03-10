@@ -1,0 +1,133 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "layout": "theme.ctx",
+  "sections": {
+    "slideshow": {
+      "type": "slideshow",
+      "settings": {
+        "gradient_background": "",
+        "enable_parallax": false,
+        "show_navigation": true,
+        "overlay_opacity": 5,
+        "color_button_background": "#fee100",
+        "padding_top": 0,
+        "color_button_gradient": "",
+        "content_width": "large",
+        "color_button_text": "#000000",
+        "autoplay": true,
+        "image_height_mobile": "500px",
+        "full_width": true,
+        "image_height": "750px",
+        "parallax_direction": "vertical",
+        "color_background": "#ffffff",
+        "divider": false,
+        "autoplay_speed": 7,
+        "color_text": "#ffffff",
+        "color_overlay": "#000000",
+        "rounded": false,
+        "padding_bottom": 0
+      },
+      "blocks": {
+        "slide-2": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Main-Banner-Spikeball-Enjoy.webp",
+            "button_style": "primary",
+            "heading": "Get out and have fun 🔥",
+            "sub_heading": "",
+            "button_external": false,
+            "button_link": "shopify://collections/sets-bundles",
+            "button_icon": false,
+            "button_label": "Shop Sets",
+            "heading_tag": "h2",
+            "heading_size": "title-md"
+          },
+          "disabled": true
+        },
+        "image_CDwfCB": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/clipboard-image-1748050638.webp",
+            "button_style": "primary",
+            "heading": "<strong>Spikeball</strong> Named Official Sponsor of Summer",
+            "sub_heading": "<!-- <p style=\"font-size: 24px;\">Sorry Pool Floaties!</p> -->",
+            "button_external": false,
+            "button_link": "shopify://pages/spikeball-the-official-sponsor-of-summer",
+            "button_icon": false,
+            "button_label": "See How We’re Not Even Kidding",
+            "image_mobile": "shopify://shop_images/clipboard-image-1748050638.webp",
+            "heading_tag": "h2",
+            "heading_size": "title-md"
+          },
+          "disabled": true
+        },
+        "slide-1": {
+          "type": "image",
+          "settings": {
+            "button_style": "primary",
+            "heading": "Grad gift = unlocked.",
+            "sub_heading": "",
+            "button_external": false,
+            "button_link": "https://spikeball.com/pages/best-grad-gift-ideas-spikeball",
+            "button_icon": false,
+            "button_label": "Shop Grad Gifts",
+            "image_mobile": "shopify://shop_images/spikeball_grads.jpg",
+            "heading_tag": "h1",
+            "heading_size": "title-lg tracking-heading"
+          },
+          "disabled": true
+        },
+        "image_MztFe3": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/media-element_animate-element_Picture.webp",
+            "button_style": "primary",
+            "heading": "Dear Mom and Dad: This Is Why I <strong>Need</strong> Spikeball",
+            "sub_heading": "<p style=\"font-size: 24px;\">It's exercise. It's social. It's outdoors. And yes, it counts as networking.</p>",
+            "button_external": false,
+            "button_link": "shopify://pages/spikeball-sale-kick-off-summer-with-10-off",
+            "button_icon": false,
+            "button_label": "Shop Back To School",
+            "image_mobile": "shopify://shop_images/media-element_animate-element_Picture.webp",
+            "heading_tag": "h1",
+            "heading_size": "title-lg tracking-heading"
+          },
+          "disabled": true
+        },
+        "image_tLi3gF": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/clipboard-image-1751334663.webp",
+            "button_style": "primary",
+            "heading": "<strong>New TITAN Drop</strong> 🔥 Opt in for an exclusive preview ",
+            "sub_heading": "",
+            "button_external": false,
+            "button_link": "shopify://pages/access-spikeball-titan-set-preview",
+            "button_icon": false,
+            "button_label": "You know you’re curious",
+            "heading_tag": "h1",
+            "heading_size": "title-md"
+          }
+        }
+      },
+      "block_order": [
+        "slide-1",
+        "slide-2",
+        "image_MztFe3",
+        "image_tLi3gF",
+        "image_CDwfCB"
+      ]
+    }
+  },
+  "order": [
+    "slideshow"
+  ]
+}

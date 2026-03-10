@@ -1,0 +1,337 @@
+{% comment %} 🟡 Bundles Section - SOLUCIÓN DEFINITIVA CORREGIDA {% endcomment %}
+<section class="multiplier-products-section" 
+  data-section-id="{{ section.id }}"
+  style="padding: 60px 0;">
+
+  <div class="page-width">
+    {% if section.settings.title != blank %}
+      <h2 style="margin-bottom:10px;text-align:left;font-size:45px;font-weight:900;">{{ section.settings.title }}</h2>
+    {% endif %}
+
+    {% if section.settings.highlight_text != blank %}
+      <span style="display:inline-block;background-color:#000;color:#FFD700;padding:6px 14px;border-radius:4px;font-weight:600;margin-bottom:30px;text-align:left;">
+        {{ section.settings.highlight_text }}
+      </span>
+    {% endif %}
+
+    <div class="multiplier-row" style="display:flex;flex-wrap:wrap;gap:24px;margin-top:30px;align-items:center;justify-content:center;">
+      {% for product in section.settings.products %}
+        <div class="multiplier-item" style="flex:0 1 300px;min-width:250px;text-align:center;">
+          {% render 'product-card-2', 
+            product: product, 
+            show_variant_selectors: true,
+            section_id: section.id,
+            product_id: product.id 
+          %}
+        </div>
+        
+        {% unless forloop.last %}
+          <div class="multiplier-item" style="flex:0 0 100px;display:flex;align-items:center;justify-content:center;height:100%;">
+            <img src="https://cdn.shopify.com/s/files/1/0152/1325/files/Plus_2.jpg?v=1761328887"
+              alt="Separador" style="max-width:80px;height:auto;display:block;" width="80" height="80" loading="lazy">
+          </div>
+        {% endunless %}
+      {% endfor %}
+    </div>
+
+    <div style="margin-top:40px;text-align:center;">
+      <button type="button" class="multiplier-bundle-add-to-cart"
+        style="display:inline-block;padding:12px 28px;background-color:#FFD700;color:#000;font-size:18px;font-weight:bold;text-decoration:none;border-radius:20px;border:none;cursor:pointer;width:100%;max-width:300px;">
+        {{ section.settings.button_text }}
+      </button>
+      <div class="multiplier-cart-message" style="display:none;margin-top:10px;padding:10px;border-radius:4px;font-weight:bold;"></div>
+    </div>
+  </div>
+</section>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  
+  function setupVariantSystem(section) {
+    const productCards = section.querySelectorAll('.product-card');
+    
+    productCards.forEach(card => {
+      const productHandle = card.dataset.productHandle;
+      
+      initializeDefaultVariant(card, productHandle);
+      
+      const selects = card.querySelectorAll('.variant-option-select');
+      selects.forEach(select => {
+        if (!select.hasAttribute('data-listener-added')) {
+          select.setAttribute('data-listener-added', 'true');
+          select.addEventListener('change', function() {
+            updateVariantSelection(card, productHandle);
+          });
+        }
+      });
+    });
+  }
+  
+  async function initializeDefaultVariant(card, productHandle) {
+    try {
+      const variantInput = card.querySelector('.selected-variant-id');
+      if (!variantInput) return;
+      
+      if (variantInput.value) return;
+      
+      const response = await fetch(`/products/${productHandle}.js`);
+      const product = await response.json();
+      
+      const defaultVariant = product.variants.find(variant => variant.available) || product.variants[0];
+      if (defaultVariant) {
+        variantInput.value = defaultVariant.id;
+        syncSelectorsWithVariant(card, defaultVariant);
+      }
+      
+    } catch (error) {
+      console.error('Error initializing variant:', error);
+    }
+  }
+  
+  function syncSelectorsWithVariant(card, variant) {
+    const selects = card.querySelectorAll('.variant-option-select');
+    selects.forEach((select, index) => {
+      if (variant.options[index]) {
+        select.value = variant.options[index];
+      }
+    });
+  }
+  
+  async function updateVariantSelection(card, productHandle) {
+    try {
+      const selects = card.querySelectorAll('.variant-option-select');
+      const selectedOptions = Array.from(selects).map(s => s.value);
+            
+      const response = await fetch(`/products/${productHandle}.js`);
+      const product = await response.json();
+      
+      // Búsqueda MÁS EXACTA de variantes
+      const correctVariant = product.variants.find(variant => {
+        // Verificar que todas las opciones coincidan exactamente
+        if (variant.options.length !== selectedOptions.length) return false;
+        
+        for (let i = 0; i < variant.options.length; i++) {
+          if (variant.options[i] !== selectedOptions[i]) {
+            return false;
+          }
+        }
+        return true;
+      });
+      
+      if (correctVariant) {
+        const variantInput = card.querySelector('.selected-variant-id');
+        if (variantInput) {
+          variantInput.value = correctVariant.id;
+          updateProductPrice(card, correctVariant);
+        }
+      } else {
+        
+        // Si no encuentra exacto, buscar por disponibilidad
+        const availableVariant = product.variants.find(v => v.available);
+        if (availableVariant) {
+          const variantInput = card.querySelector('.selected-variant-id');
+          variantInput.value = availableVariant.id;
+          syncSelectorsWithVariant(card, availableVariant);
+        } else {
+          // Último recurso: primera variante
+          const firstVariant = product.variants[0];
+          if (firstVariant) {
+            const variantInput = card.querySelector('.selected-variant-id');
+            variantInput.value = firstVariant.id;
+            syncSelectorsWithVariant(card, firstVariant);
+          }
+        }
+      }
+      
+    } catch (error) {
+      console.error('Error actualizando variante:', error);
+    }
+  }
+  
+  function updateProductPrice(card, variant) {
+    const priceElement = card.querySelector('.price');
+    if (priceElement && variant.price) {
+      const price = (variant.price / 100).toFixed(2);
+      priceElement.textContent = `$${price}`;
+    }
+  }
+  
+  function setupCartButton(section) {
+    const button = section.querySelector('.multiplier-bundle-add-to-cart');
+    
+    if (!button) return;
+    
+    if (!button.hasAttribute('data-listener-added')) {
+      button.setAttribute('data-listener-added', 'true');
+      
+      button.addEventListener('click', async function(event) {
+        event.preventDefault();
+        event.stopPropagation();
+        
+        if (this.disabled) return;
+        
+        const messageDiv = section.querySelector('.multiplier-cart-message');
+        const originalText = this.textContent;
+        
+        this.textContent = 'Adding...';
+        this.disabled = true;
+        if (messageDiv) messageDiv.style.display = 'none';
+        
+        try {
+          await new Promise(resolve => setTimeout(resolve, 100));
+          
+          // VERIFICAR Y ACTUALIZAR TODAS LAS VARIANTES ANTES DE AGREGAR
+          const productCards = section.querySelectorAll('.product-card');
+          let allVariantsValid = true;
+          
+          // Primero asegurarnos de que todas las variantes estén actualizadas
+          for (const card of productCards) {
+            const productHandle = card.dataset.productHandle;
+            await updateVariantSelection(card, productHandle);
+          }
+          
+          await new Promise(resolve => setTimeout(resolve, 200));
+          
+          // Ahora recolectar las variantes
+          const items = [];
+          
+          productCards.forEach(card => {
+            const variantInput = card.querySelector('.selected-variant-id');
+            if (variantInput) {
+              const variantId = parseInt(variantInput.value);
+              if (variantId && !isNaN(variantId)) {
+                items.push({ id: variantId, quantity: 1 });
+              } else {
+                console.error('❌ Variante inválida en:', card.dataset.productHandle, variantInput.value);
+                allVariantsValid = false;
+              }
+            } else {
+              console.error('❌ No se encontró input de variante en:', card.dataset.productHandle);
+              allVariantsValid = false;
+            }
+          });
+          
+          
+          if (!allVariantsValid || items.length === 0) {
+            throw new Error('Algunas variantes no son válidas. Por favor verifica las opciones seleccionadas.');
+          }
+          
+          // Usar el formato correcto de Shopify
+          const formData = {
+            'items': items
+          };
+          
+          const response = await fetch(window.Shopify.routes.root + 'cart/add.js', {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json'
+            },
+            body: JSON.stringify(formData)
+          });
+          
+          const data = await response.json();
+          
+          if (response.ok) {
+            if (messageDiv) {
+              messageDiv.textContent = '✅ Bundle added to cart!';
+              messageDiv.style.cssText = 'display:block;background:#d4edda;border:1px solid #c3e6cb;color:#155724;';
+            }
+            
+            setTimeout(() => {
+              window.location.href = '/cart';
+            }, 1500);
+            
+          } else {
+            throw new Error(data.description || 'Error del servidor');
+          }
+          
+        } catch (error) {
+          console.error('Error del carrito:', error);
+          if (messageDiv) {
+            messageDiv.textContent = '❌ ' + error.message;
+            messageDiv.style.cssText = 'display:block;background:#f8d7da;border:1px solid #f5c6cb;color:#721c24;';
+          }
+          this.textContent = originalText;
+          this.disabled = false;
+        }
+      });
+    }
+  }
+  
+  // Inicializar CADA sección por separado
+  function initializeSection(section) {
+    if (section.hasAttribute('data-initialized')) return;
+    
+    section.setAttribute('data-initialized', 'true');
+    setupVariantSystem(section);
+    setupCartButton(section);
+  }
+  
+  // Inicializar todas las secciones de bundles
+  document.querySelectorAll('.multiplier-products-section').forEach(initializeSection);
+  
+  // Observer para nuevas secciones que puedan cargarse dinámicamente
+  if (typeof MutationObserver !== 'undefined') {
+    const observer = new MutationObserver(function(mutations) {
+      mutations.forEach(function(mutation) {
+        mutation.addedNodes.forEach(function(node) {
+          if (node.nodeType === 1 && node.matches && node.matches('.multiplier-products-section')) {
+            initializeSection(node);
+          }
+        });
+      });
+    });
+    
+    observer.observe(document.body, {
+      childList: true,
+      subtree: true
+    });
+  }
+});
+</script>
+
+{% schema %}
+{
+  "name": "🟡 Bundles Section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "Featured Multiplier Products"
+    },
+    {
+      "type": "text",
+      "id": "highlight_text",
+      "label": "Highlight Text",
+      "default": "4x Multiplier = 1,068 points"
+    },
+    {
+      "type": "text",
+      "id": "button_text",
+      "label": "Button Text",
+      "default": "Buy Bundle"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Image between products"
+    },
+    {
+      "type": "product_list",
+      "id": "products",
+      "label": "Select the products",
+      "limit": 4
+    }
+  ],
+  "presets": [
+    {
+      "name": "🟡 Bundles Section",
+      "settings": {
+        "title": "Featured Multiplier Products",
+        "highlight_text": "4x Multiplier = 1,068 points"
+      }
+    }
+  ]
+}
+{% endschema %}

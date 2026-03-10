@@ -1,0 +1,72 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "index.json",
+  "context": {
+    "market": "france"
+  },
+  "sections": {
+    "slideshow": {
+      "settings": {},
+      "blocks": {
+        "image_4V6JBE": {
+          "type": "image",
+          "disabled": false,
+          "settings": {
+            "image": "shopify://shop_images/Spinrg_HP_Web_French.gif",
+            "button_position": "center-right",
+            "button_position_mobile": "center",
+            "image_position": "center center",
+            "image_mobile": "shopify://shop_images/Spring_HP_Mobile_French.gif",
+            "header-a2ff6147d1f4c8c5d522b75c53bd14d8": null,
+            "heading": "",
+            "sub_heading": "",
+            "heading_size": "title-md",
+            "heading_tag": "h1",
+            "button_label": "Gear Up",
+            "link_classes": "holiday-btn",
+            "button_font": "sans_serif_n4",
+            "button_link": "https://spikeball.com/collections/sets-bundles",
+            "button_style": "primary",
+            "button_external": false,
+            "button_icon": false
+          }
+        },
+        "image_ptFciL": {
+          "type": "image",
+          "disabled": false,
+          "settings": {
+            "image": "shopify://shop_images/clipboard-image-1748050638_webp.webp",
+            "button_position": "right",
+            "button_position_mobile": "right",
+            "image_position": "center center",
+            "image_mobile": null,
+            "header-dc9accb1ab4d2da2fc739521c00c7bbb": null,
+            "heading": "Calling all pros, the standard has been raised. Introducing<strong> TITAN</strong>  ",
+            "sub_heading": "",
+            "heading_size": "title-md",
+            "heading_tag": "h1",
+            "button_label": "Check it Out",
+            "link_classes": "",
+            "button_font": "sans_serif_n4",
+            "button_link": "shopify://pages/titan-spikeball-gear",
+            "button_style": "primary",
+            "button_external": false,
+            "button_icon": false
+          }
+        }
+      },
+      "block_order": [
+        "image_4V6JBE",
+        "image_ptFciL"
+      ]
+    }
+  }
+}

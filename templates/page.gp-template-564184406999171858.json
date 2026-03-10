@@ -1,0 +1,54 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "gp_section_564184447650366259": {
+      "settings": {
+        "checksum": "5ccca84ab0996fb19fcb5ad71ac9027a90090ccea32e3d4bd2eb52a48f58a1fb_1_1_0_0__1",
+        "ggMx7uUl6kj_text": "<p>Spikeball lights up summer camps and youth nights with energy, teamwork, and laughter. It's more than a game—it's a tool for youth pastors and leaders to build bonds, teach sportsmanship, and foster lifelong friendships anchored in wholesome values. &nbsp;</p><p><br>Empower your groups with a game that brings everyone together — from icebreakers to full-on tournaments.</p>",
+        "ggVxaR8IHgA_text": "Create Circles of Fellowship",
+        "ggqgVSE1Sbe_childItem_0": "<p>Search for pick-up games near you &nbsp;</p>",
+        "ggqgVSE1Sbe_childItem_1": "<p>Join local leagues and tournaments &nbsp;</p>",
+        "ggqgVSE1Sbe_childItem_2": "<p>Launch your own community club</p>",
+        "gguDSevV_ao_text": "Create Circles of Fellowship"
+      },
+      "type": "gp-section-564184447650366259"
+    },
+    "gp_section_564184467967575051": {
+      "settings": {
+        "checksum": "47e088a3129f67a64f3ff5dc3cd4ab53eb3da4ab9ea9f9faa82e0528d6fe3680_1_1_0_0__1",
+        "gg0h1tj8OtN_placeholder": "Tell us how we can support your camp or youth group with Spikeball.",
+        "ggBqU8H0uvg_errorMessage": "Can’t send email. Please try again later.",
+        "ggBqU8H0uvg_successMessage": "Thanks for contacting us. We'll get back to you as soon as possible.",
+        "ggLfH48_wW9_placeholder": "First name",
+        "ggYxli_4XIa_placeholder": "Name of the Organization",
+        "ggjkWM_zzfg_placeholder": "Last Name",
+        "ggqB2hNGH_M_text": "Volunteers &amp; Organizers",
+        "ggrLUF8so81_placeholder": "Email",
+        "ggs_ppXDjss_label": "Send"
+      },
+      "type": "gp-section-564184467967575051"
+    },
+    "gp_section_564184841730393099": {
+      "settings": {
+        "checksum": "1da4b0549062421a7422f7cd40cad1ae6bd0a951f344083ae91b755849694c41_1_1_0_0__1",
+        "ggeAftDKg87_text": "FAITH, friends &amp; epic games",
+        "ggk-WodGbY-_text": "Play with purpose. Turn your camp or youth group into an action-packed Spikeball zone.",
+        "section_preload": "true"
+      },
+      "type": "gp-section-564184841730393099"
+    }
+  },
+  "order": [
+    "gp_section_564184841730393099",
+    "gp_section_564184447650366259",
+    "gp_section_564184467967575051"
+  ]
+}

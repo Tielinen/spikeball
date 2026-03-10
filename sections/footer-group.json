@@ -1,0 +1,191 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "footer",
+  "name": "t:sections.footer-group.name",
+  "sections": {
+    "multicolumn-with-icons": {
+      "type": "multicolumn-with-icons",
+      "blocks": {
+        "column-1": {
+          "type": "column",
+          "settings": {
+            "icon": "star",
+            "custom_icon": "",
+            "heading": "Limited 1-Year Warranty on Sets",
+            "text": "<p>Limited warranty for the United States and Canada. </p>",
+            "highlighted_text": "none",
+            "highlighted_scribble": "circle"
+          }
+        },
+        "column-2": {
+          "type": "column",
+          "settings": {
+            "icon": "box",
+            "custom_icon": "",
+            "heading": "Fast Free Shipping",
+            "text": "<p>Free U.S. shipping on orders of $75+. No hidden service fees.</p>",
+            "highlighted_text": "none",
+            "highlighted_scribble": "circle"
+          }
+        },
+        "column-3": {
+          "type": "column",
+          "settings": {
+            "icon": "tag",
+            "custom_icon": "",
+            "heading": "OG Brand. Trusted Since '08",
+            "text": "<p>From garage rallies to global tours—Spikeball built this sport.</p>",
+            "highlighted_text": "none",
+            "highlighted_scribble": "circle"
+          }
+        }
+      },
+      "block_order": [
+        "column-1",
+        "column-2",
+        "column-3"
+      ],
+      "settings": {
+        "style": "with-border",
+        "columns": 4,
+        "text_alignment": "left",
+        "heading": "",
+        "heading_size": "title-md",
+        "heading_alignment": "text-center md:items-center",
+        "heading_tag": "h2",
+        "subheading": "",
+        "description": "",
+        "button_label": "",
+        "button_link": "",
+        "button_external": false,
+        "button_icon": true,
+        "highlighted_text": "none",
+        "highlighted_scribble": "circle",
+        "color_text": "",
+        "color_background": "",
+        "gradient_background": "",
+        "color_highlight": "",
+        "gradient_highlight": "",
+        "color_button_text": "",
+        "color_button_background": "",
+        "color_button_gradient": "",
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "divider": true,
+        "full_width": false,
+        "rounded": false
+      }
+    },
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "link_list-1": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Community",
+            "menu": "new-community",
+            "container_width": 31,
+            "opened": false
+          }
+        },
+        "link_list_fpixGe": {
+          "type": "link_list",
+          "settings": {
+            "heading": "About",
+            "menu": "new-about-us",
+            "container_width": 31,
+            "opened": false
+          }
+        },
+        "link_list-2": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Learn",
+            "menu": "new-how-to-play",
+            "container_width": 31,
+            "opened": false
+          }
+        },
+        "brand_information": {
+          "type": "brand_information",
+          "settings": {
+            "heading": "",
+            "button_label_1": "Customer Support Center",
+            "button_link_1": "https://spikeball-q8ni6plzvsx.gorgias.help/en-US",
+            "button_label_2": "helpme@spikeball.com",
+            "button_link_2": "mailto:helpme@spikeball.com",
+            "button_label_3": "",
+            "button_link_3": "",
+            "button_label_4": "",
+            "button_link_4": "",
+            "container_width": 95,
+            "opened": false
+          }
+        }
+      },
+      "block_order": [
+        "link_list-1",
+        "link_list_fpixGe",
+        "link_list-2",
+        "brand_information"
+      ],
+      "custom_css": [
+        "/* Make newsletter input background a lighter dark gray */.newsletter-form .field input {background-color: #333 !important; /* or try #444 or #555 for lighter */ color: #fff !important; /* ensure text remains readable */ border: 1px solid #666 !important; /* optional: subtle border */}"
+      ],
+      "settings": {
+        "invert_newsletter_others": true,
+        "enable_newsletter": true,
+        "newsletter_heading": "We only send emails worth opening.",
+        "newsletter_heading_size": "md:title-lg",
+        "newsletter_text": "<p><strong>(Unless you hate fun. Then maybe don't sign up.) </strong></p>",
+        "newsletter_logo_height": 50,
+        "show_social": true,
+        "enable_follow_on_shop": false,
+        "color_text": "#ffffff",
+        "color_background": "#000000",
+        "gradient_background": "",
+        "color_button_text": "#000000",
+        "color_button_background": "#fee100",
+        "color_button_gradient": "",
+        "padding_top": 52,
+        "padding_bottom": 52,
+        "divider": false,
+        "full_width": false,
+        "rounded": true,
+        "enable_parallax": true
+      }
+    },
+    "footer-copyright": {
+      "type": "footer-copyright",
+      "settings": {
+        "enable_language_selector": true,
+        "enable_country_selector": false,
+        "show_policy": true,
+        "show_payment_icons": false,
+        "monochrome_payment_icons": false,
+        "show_copyright": true,
+        "copyright_text": "",
+        "color_text": "#ffffff",
+        "color_background": "#000000",
+        "gradient_background": "",
+        "divider": false,
+        "full_width": false,
+        "rounded": true,
+        "enable_parallax": true
+      }
+    }
+  },
+  "order": [
+    "multicolumn-with-icons",
+    "footer",
+    "footer-copyright"
+  ]
+}

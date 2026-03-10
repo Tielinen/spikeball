@@ -1,0 +1,303 @@
+{% comment %}
+  Snippet bundle-2
+  Uso:
+  {% render 'bundle-2', handles: "titan-set,rookie-kit,starter-pack" %}
+{% endcomment %}
+
+{% assign handles_array = handles | split: "," %}
+{% assign product_count = handles_array.size %}
+
+<style>
+  .bundle-container {
+    display: grid;
+    grid-template-columns: 1fr 50px 1fr 50px 1fr;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 40px 0;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .bundle-item {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    justify-self: center;
+  }
+
+  .bundle-product,.bundle-product-sm {
+    flex: 0 0 auto;
+    width: 100%;
+  }
+  
+  /* 1-2 productos: 500px, 3+ productos: 350px */
+  .bundle-product {
+    max-width: 500px !important;
+  }
+
+  .bundle-product-sm {
+    max-width: 350px !important;
+  }
+
+  .bundle-plus {
+    flex: 0 0 auto;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 1;
+    transition: opacity 0.3s ease;
+  }
+  
+  .bundle-plus.hidden-plus {
+    opacity: 0;
+    pointer-events: none;
+  }
+  
+  #bundle-add-btn{
+    margin-bottom:50px;
+  }
+  
+  /* Estilos específicos por cantidad de productos */
+  {% if product_count == 2 %}
+    .bundle-container {
+      gap: 40px;
+      grid-template-columns: repeat(2, 1fr);
+    }
+    .bundle-item {
+      gap: 40px;
+    }
+  {% endif %}
+  
+  {% if product_count == 3 %}
+    .bundle-container {
+      gap: 30px;
+    }
+    .bundle-item {
+      gap: 30px;
+    }
+  {% endif %}
+  
+  {% if product_count >= 4 %}
+    .bundle-container {
+      gap: 20px;
+    }
+    .bundle-item {
+      gap: 20px;
+    }
+  {% endif %}
+  
+  @media screen and (max-width:1600px){
+    .bundle-container{
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  /* Responsive para tablets */
+  @media (max-width: 1024px) {
+    .bundle-container {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  /* Responsive para móviles */
+  @media (max-width: 768px) {
+    .bundle-container {
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+    .bundle-item {
+      flex-direction: column;
+      gap: 20px;
+    }
+    .bundle-plus {
+      transform: rotate(90deg);
+    }
+    /* En móvil: ocultar flecha del último elemento */
+    .bundle-item:last-child .bundle-plus {
+      display: none !important;
+    }
+  }
+
+  /* Para pantallas muy pequeñas */
+  @media (max-width: 480px) {
+    .bundle-item {
+      max-width: 100%;
+    }
+    .bundle-product,
+    .bundle-product-sm {
+      max-width: 100% !important;
+    }
+  }
+</style>
+
+<section class="bundle-section" style="text-align:center;">
+  
+  {% if product_count > 0 %}
+    <div class="bundle-container">
+      {% for handle in handles_array %}
+        {% assign product_handle = handle | strip %}
+        {% assign current_product = all_products[product_handle] %}
+        
+        {% if current_product != blank %}
+          <div class="bundle-item" data-item-index="{{ forloop.index0 }}">
+            {% comment %} Renderizar el producto {% endcomment %}
+            {% if product_count >= 4 %}
+              <div class="bundle-product-sm">
+                {% render 'bundle-product-card-sm',
+                  product: current_product,
+                  title: current_product.title,
+                  description: current_product.description
+                %}
+              </div>
+            {% else %}
+              <div class="bundle-product">
+                {% render 'bundle-product-card',
+                  product: current_product,
+                  title: current_product.title,
+                  description: current_product.description
+                %}
+              </div>
+            {% endif %}
+          </div>
+        <div>
+           {% comment %} AGREGAR + EN TODOS LOS ELEMENTOS (excepto el último absoluto) {% endcomment %}
+            {% unless forloop.last %}
+              <div class="bundle-plus">
+                <img src="https://cdn.shopify.com/s/files/1/0152/1325/files/Plus_Yellow.png?v=1763139058" alt="+" style="width:30px; height:30px;">
+              </div>
+            {% else %}
+              {% comment %} Último elemento: agregar + invisible para mantener espacio {% endcomment %}
+              <div class="bundle-plus hidden-plus">
+                <img src="https://cdn.shopify.com/s/files/1/0152/1325/files/Plus_Yellow.png?v=1763139058" alt="+" style="width:30px; height:30px;">
+              </div>
+            {% endunless %}
+          </div>
+        {% else %}
+          {% comment %} Producto no encontrado {% endcomment %}
+          <div class="product-error" style="border:1px solid red; padding:20px; color:red; grid-column: 1 / -1;">
+            Product not found: {{ product_handle }}
+          </div>
+        {% endif %}
+      {% endfor %}
+    </div>
+
+    <button id="bundle-add-btn"
+      style="margin-top:40px; padding:15px 35px; font-size:18px; font-weight:600;
+             background:black; color:white; border-radius:8px; cursor:pointer;">
+      Add bundle to cart
+    </button>
+
+  {% else %}
+    <p style="color:red;">No products specified</p>
+  {% endif %}
+
+</section>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const addButton = document.getElementById("bundle-add-btn");
+  const bundleContainer = document.querySelector('.bundle-container');
+  
+  function handleGridPlusSigns() {
+    const isMobile = window.innerWidth <= 768;
+    
+    if (isMobile) {
+      // En móvil: ocultar flecha del último elemento
+      const items = document.querySelectorAll('.bundle-item');
+      items.forEach((item, index) => {
+        const plusSign = item.querySelector('.bundle-plus');
+        if (plusSign && index === items.length - 1) {
+          plusSign.style.display = 'none';
+        } else if (plusSign) {
+          plusSign.style.display = 'flex';
+          plusSign.classList.remove('hidden-plus');
+        }
+      });
+      return;
+    }
+    
+    // Desktop: ocultar flechas del último elemento de cada fila
+    const items = Array.from(document.querySelectorAll('.bundle-item'));
+    
+    // Reset: mostrar todas las flechas
+    items.forEach(item => {
+      const plusSign = item.querySelector('.bundle-plus');
+      if (plusSign) {
+        plusSign.style.display = 'flex';
+        plusSign.classList.remove('hidden-plus');
+      }
+    });
+    
+    if (items.length <= 1) return;
+    
+    // Determinar número de columnas según el ancho de pantalla
+    let columns;
+    if (window.innerWidth <= 1024) {
+      columns = 2; // Tablet
+    } else {
+      columns = 3; // Desktop
+    }
+    
+    // Ocultar flechas del último elemento de cada fila
+    items.forEach((item, index) => {
+      const isLastInRow = (index + 1) % columns === 0;
+      const isLastItem = index === items.length - 1;
+      
+      if (isLastInRow && !isLastItem) {
+        const plusSign = item.querySelector('.bundle-plus');
+        if (plusSign) {
+          plusSign.classList.add('hidden-plus');
+        }
+      }
+    });
+  }
+  
+  // Ejecutar al cargar y al redimensionar
+  handleGridPlusSigns();
+  window.addEventListener('resize', handleGridPlusSigns);
+  
+  const resizeObserver = new ResizeObserver(handleGridPlusSigns);
+  if (bundleContainer) {
+    resizeObserver.observe(bundleContainer);
+  }
+  
+  if (addButton) {
+    addButton.addEventListener("click", function () {
+      
+      let formData = {
+        items: [
+          {% for handle in handles_array %}
+            {% assign product_handle = handle | strip %}
+            {% assign current_product = all_products[product_handle] %}
+            {% if current_product != blank %}
+              {
+                id: {{ current_product.variants.first.id }},
+                quantity: 1
+              }{% unless forloop.last %},{% endunless %}
+            {% endif %}
+          {% endfor %}
+        ]
+      };
+
+      fetch(window.Shopify.routes.root + 'cart/add.js', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify(formData)
+      })
+      .then(response => response.json())
+      .then(data => {
+        console.log("Bundle agregado:", data);
+        window.location.href = '/cart';
+      })
+      .catch((error) => {
+        console.error('Error:', error);
+      });
+    });
+  }
+});
+</script>
