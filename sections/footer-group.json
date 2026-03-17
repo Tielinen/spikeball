@@ -119,7 +119,7 @@
           "settings": {
             "heading": "",
             "button_label_1": "Customer Support Center",
-            "button_link_1": "https://spikeball-q8ni6plzvsx.gorgias.help/en-US",
+            "button_link_1": "https://spikeball-help-me.gorgias.help/en-US",
             "button_label_2": "helpme@spikeball.com",
             "button_link_2": "mailto:helpme@spikeball.com",
             "button_label_3": "",
@@ -166,7 +166,7 @@
     "footer-copyright": {
       "type": "footer-copyright",
       "settings": {
-        "enable_language_selector": true,
+        "enable_language_selector": false,
         "enable_country_selector": false,
         "show_policy": true,
         "show_payment_icons": false,
