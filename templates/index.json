@@ -9,22 +9,43 @@
  */
 {
   "sections": {
-    "slideshow": {
+    "slideshow_y9d6td": {
       "type": "slideshow",
       "blocks": {
-        "image_9ReyT8": {
+        "image_TJx6eQ": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Egg-Hunt-Bigger-Box_2_1.jpg",
+            "button_position": "right",
+            "button_position_mobile": "right",
+            "image_position": "center center",
+            "image_mobile": "shopify://shop_images/Mobile-Egg-Hunt-NEW.jpg",
+            "heading": "",
+            "sub_heading": "",
+            "heading_size": "title-lg tracking-heading",
+            "heading_tag": "h1",
+            "button_label": "",
+            "link_classes": "",
+            "button_font": "sans_serif_n4",
+            "button_link": "shopify://products/spikepong",
+            "button_style": "primary",
+            "button_external": false,
+            "button_icon": false
+          }
+        },
+        "image_rXdcHF": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/Spring_Break_Fixed_4_1.png",
             "button_position": "right",
-            "button_position_mobile": "right",
+            "button_position_mobile": "center",
             "image_position": "center center",
             "image_mobile": "shopify://shop_images/Spring_Fixed_Mobile.png",
             "heading": "",
             "sub_heading": "",
             "heading_size": "title-lg tracking-heading",
             "heading_tag": "h1",
-            "button_label": "",
+            "button_label": "Shop Sets",
             "link_classes": "",
             "button_font": "sans_serif_n4",
             "button_link": "https://spikeball.com/collections/sets-bundles",
@@ -33,12 +54,12 @@
             "button_icon": false
           }
         },
-        "image_NKq9rA": {
+        "image_QLtck7": {
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/Spinrg_HP_Web.gif",
             "button_position": "right",
-            "button_position_mobile": "right",
+            "button_position_mobile": "center",
             "image_position": "center center",
             "image_mobile": "shopify://shop_images/Spring_HP_Mobile.gif",
             "heading": "",
@@ -54,21 +75,43 @@
             "button_icon": false
           }
         },
-        "image_tLi3gF": {
+        "image_PK4UD4": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/image.png",
+            "image": "shopify://shop_images/Good_Times_Ahead_HP.png",
             "button_position": "right",
-            "button_position_mobile": "right",
+            "button_position_mobile": "center",
             "image_position": "center center",
-            "heading": "<strong>New TITAN Drop</strong> 🔥 Opt in for an exclusive preview ",
+            "image_mobile": "shopify://shop_images/mobile-good-times.png",
+            "heading": "",
             "sub_heading": "",
-            "heading_size": "title-md",
-            "heading_tag": "h1",
-            "button_label": "You know you’re curious",
-            "link_classes": "",
+            "heading_size": "title-lg tracking-heading",
+            "heading_tag": "h2",
+            "button_label": "BUY NOW",
+            "link_classes": "spike-button",
             "button_font": "sans_serif_n4",
-            "button_link": "shopify://pages/access-spikeball-titan-set-preview",
+            "button_link": "shopify://products/titan-set",
+            "button_style": "primary",
+            "button_external": false,
+            "button_icon": false
+          }
+        },
+        "image_fbMfPa": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Patch-Hoodie-Sale_Edit_1600x900_cc58d7f0-ccd4-4d4b-9123-340386964ede_1.jpg",
+            "button_position": "right",
+            "button_position_mobile": "center",
+            "image_position": "bottom center",
+            "image_mobile": "shopify://shop_images/Mobile-Hoodie-Patch_Edit_350x500_47db8346-8dc4-4011-87b4-455daa723eeb.png",
+            "heading": "",
+            "sub_heading": "",
+            "heading_size": "title-lg tracking-heading",
+            "heading_tag": "h2",
+            "button_label": "BUY NOW",
+            "link_classes": "spike-button",
+            "button_font": "sans_serif_n4",
+            "button_link": "shopify://products/spikeball-signature-patch-hoodie-gray",
             "button_style": "primary",
             "button_external": false,
             "button_icon": false
@@ -76,9 +119,11 @@
         }
       },
       "block_order": [
-        "image_9ReyT8",
-        "image_NKq9rA",
-        "image_tLi3gF"
+        "image_TJx6eQ",
+        "image_rXdcHF",
+        "image_QLtck7",
+        "image_PK4UD4",
+        "image_fbMfPa"
       ],
       "custom_css": [
         ".button--primary:hover::after {border: 2px solid #000;}",
@@ -89,11 +134,11 @@
         "autoplay": true,
         "autoplay_speed": 7,
         "show_navigation": true,
-        "image_height": "900px",
+        "image_height": "1200px",
         "banner_object_fit_desktop": "cover",
-        "banner_object_fit_tablet": "cover",
+        "banner_object_fit_tablet": "contain",
         "banner_object_fit_mobile": "cover",
-        "content_width": "large",
+        "content_width": "small",
         "image_height_mobile": "500px",
         "color_text": "#ffffff",
         "color_background": "#ffffff",
@@ -791,7 +836,7 @@
     }
   },
   "order": [
-    "slideshow",
+    "slideshow_y9d6td",
     "rich_text_gXbVid",
     "featured-collections",
     "collection-list",

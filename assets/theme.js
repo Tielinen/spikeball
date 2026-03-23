@@ -20,24 +20,29 @@ theme.config = {
   mqlSmall: false,
   mediaQuerySmall: 'screen and (max-width: 767px)',
   motionReduced: window.matchMedia('(prefers-reduced-motion: reduce)').matches,
-  isTouch: ('ontouchstart' in window) || (navigator.MaxTouchPoints > 0) || (navigator.msMaxTouchPoints > 0),
-  rtl: document.documentElement.getAttribute('dir') === 'rtl' ? true : false
+  isTouch: 'ontouchstart' in window || navigator.MaxTouchPoints > 0 || navigator.msMaxTouchPoints > 0,
+  rtl: document.documentElement.getAttribute('dir') === 'rtl' ? true : false,
 };
 
 theme.supportsPassive = false;
 
 try {
   const opts = Object.defineProperty({}, 'passive', {
-    get: function() {
+    get: function () {
       theme.supportsPassive = true;
-    }
+    },
   });
   window.addEventListener('testPassive', null, opts);
   window.removeEventListener('testPassive', null, opts);
 } catch (e) {}
 
 document.documentElement.classList.add(theme.config.isTouch ? 'touch' : 'no-touch');
-console.log(theme.settings.themeName + ' theme (' + theme.settings.themeVersion + ') by RoarTheme | Learn more at https://roartheme.co');
+console.log(
+  theme.settings.themeName +
+    ' theme (' +
+    theme.settings.themeVersion +
+    ') by RoarTheme | Learn more at https://roartheme.co',
+);
 
 (function () {
   /*============================================================================
@@ -46,7 +51,7 @@ console.log(theme.settings.themeName + ' theme (' + theme.settings.themeVersion 
   theme.DOMready = function (callback) {
     if (document.readyState != 'loading') callback();
     else document.addEventListener('DOMContentLoaded', callback);
-  }
+  };
 
   theme.headerGroup = {
     rounded: () => {
@@ -71,7 +76,7 @@ console.log(theme.settings.themeName + ' theme (' + theme.settings.themeVersion 
             if (index === 0) {
               section.classList.add('section--first-rounded');
             }
-  
+
             if (index === rounded.length - 1) {
               section.classList.add('section--last-rounded');
             }
@@ -91,7 +96,7 @@ console.log(theme.settings.themeName + ' theme (' + theme.settings.themeVersion 
           previousSection = section;
         }
       });
-    }
+    },
   };
 
   theme.a11y = {
@@ -100,8 +105,8 @@ console.log(theme.settings.themeName + ' theme (' + theme.settings.themeVersion 
     getFocusableElements: (container) => {
       return Array.from(
         container.querySelectorAll(
-          'summary, a[href], button:enabled, [tabindex]:not([tabindex^="-"]), [draggable], area, input:not([type=hidden]):enabled, select:enabled, textarea:enabled, object, iframe'
-        )
+          'summary, a[href], button:enabled, [tabindex]:not([tabindex^="-"]), [draggable], area, input:not([type=hidden]):enabled, select:enabled, textarea:enabled, object, iframe',
+        ),
       );
     },
 
@@ -142,23 +147,28 @@ console.log(theme.settings.themeName + ' theme (' + theme.settings.themeVersion 
 
       elementToFocus.focus();
 
-      if (elementToFocus.tagName === 'INPUT' && ['search', 'text', 'email', 'url'].includes(elementToFocus.type) && elementToFocus.value) {
+      if (
+        elementToFocus.tagName === 'INPUT' &&
+        ['search', 'text', 'email', 'url'].includes(elementToFocus.type) &&
+        elementToFocus.value
+      ) {
         elementToFocus.setSelectionRange(0, elementToFocus.value.length);
       }
     },
-    
+
     removeTrapFocus: (elementToFocus = null) => {
       document.removeEventListener('focusin', theme.a11y.trapFocusHandlers.focusin);
       document.removeEventListener('focusout', theme.a11y.trapFocusHandlers.focusout);
       document.removeEventListener('keydown', theme.a11y.trapFocusHandlers.keydown);
 
       if (elementToFocus && typeof elementToFocus.focus === 'function') elementToFocus.focus();
-    }
+    },
   };
 
   theme.utils = {
     throttle: (callback) => {
-      let requestId = null, lastArgs;
+      let requestId = null,
+        lastArgs;
       const later = (context) => () => {
         requestId = null;
         callback.apply(context, lastArgs);
@@ -199,7 +209,7 @@ console.log(theme.settings.themeName + ' theme (' + theme.settings.themeVersion 
     fetchConfig: (type = 'json', method = 'POST') => {
       return {
         method: method,
-        headers: { 'Content-Type': 'application/json', 'Accept': `application/${type}` }
+        headers: { 'Content-Type': 'application/json', Accept: `application/${type}` },
       };
     },
 
@@ -207,16 +217,16 @@ console.log(theme.settings.themeName + ' theme (' + theme.settings.themeVersion 
       options = options || {};
       const method = options['method'] || 'post';
       const params = options['parameters'] || {};
-    
-      const form = document.createElement("form");
-      form.setAttribute("method", method);
-      form.setAttribute("action", path);
-    
+
+      const form = document.createElement('form');
+      form.setAttribute('method', method);
+      form.setAttribute('action', path);
+
       for (const key in params) {
-        const hiddenField = document.createElement("input");
-        hiddenField.setAttribute("type", "hidden");
-        hiddenField.setAttribute("name", key);
-        hiddenField.setAttribute("value", params[key]);
+        const hiddenField = document.createElement('input');
+        hiddenField.setAttribute('type', 'hidden');
+        hiddenField.setAttribute('name', key);
+        hiddenField.setAttribute('value', params[key]);
         form.appendChild(hiddenField);
       }
       document.body.appendChild(form);
@@ -228,18 +238,18 @@ console.log(theme.settings.themeName + ' theme (' + theme.settings.themeVersion 
       options = options || {};
       const method = options['method'] || 'post';
       const params = options['parameters'] || {};
-    
-      const form = document.createElement("form");
-      form.setAttribute("method", method);
-      form.setAttribute("action", path);
-    
+
+      const form = document.createElement('form');
+      form.setAttribute('method', method);
+      form.setAttribute('action', path);
+
       for (const key in params) {
         for (const index in params[key]) {
           for (const key2 in params[key][index]) {
-            const hiddenField = document.createElement("input");
-            hiddenField.setAttribute("type", "hidden");
-            hiddenField.setAttribute("name", `${key}[${index}][${key2}]`);
-            hiddenField.setAttribute("value", params[key][index][key2]);
+            const hiddenField = document.createElement('input');
+            hiddenField.setAttribute('type', 'hidden');
+            hiddenField.setAttribute('name', `${key}[${index}][${key2}]`);
+            hiddenField.setAttribute('value', params[key][index][key2]);
             form.appendChild(hiddenField);
           }
         }
@@ -261,15 +271,17 @@ console.log(theme.settings.themeName + ' theme (' + theme.settings.themeVersion 
         return Promise.resolve();
       }
       imageOrArray = imageOrArray instanceof Element ? [imageOrArray] : Array.from(imageOrArray);
-      return Promise.all(imageOrArray.map((image) => {
-        return new Promise((resolve) => {
-          if (image.tagName === "IMG" && image.complete || !image.offsetParent) {
-            resolve();
-          } else {
-            image.onload = () => resolve();
-          }
-        });
-      }));
+      return Promise.all(
+        imageOrArray.map((image) => {
+          return new Promise((resolve) => {
+            if ((image.tagName === 'IMG' && image.complete) || !image.offsetParent) {
+              resolve();
+            } else {
+              image.onload = () => resolve();
+            }
+          });
+        }),
+      );
     },
 
     visibleMedia: (media) => {
@@ -281,7 +293,10 @@ console.log(theme.settings.themeName + ' theme (' + theme.settings.themeVersion 
 
     setScrollbarWidth: () => {
       const scrollbarWidth = window.innerWidth - document.body.clientWidth;
-      document.documentElement.style.setProperty('--scrollbar-width', `${scrollbarWidth > 0 ? scrollbarWidth : 0}px`);
+      document.documentElement.style.setProperty(
+        '--scrollbar-width',
+        `${scrollbarWidth > 0 ? scrollbarWidth : 0}px`,
+      );
     },
 
     externalLinksNewTab: () => {
@@ -293,7 +308,7 @@ console.log(theme.settings.themeName + ' theme (' + theme.settings.themeVersion 
           }
         });
       }
-    }
+    },
   };
 
   theme.HTMLUpdateUtility = {
@@ -336,65 +351,68 @@ console.log(theme.settings.themeName + ' theme (' + theme.settings.themeVersion 
         newScriptTag.appendChild(document.createTextNode(oldScriptTag.innerHTML));
         oldScriptTag.parentNode.replaceChild(newScriptTag, oldScriptTag);
       });
-    }
+    },
   };
 
   theme.Currency = {
-    formatMoney: (cents, format = "") => {
-      if (typeof cents === "string") {
-        cents = cents.replace(".", "");
+    formatMoney: (cents, format = '') => {
+      if (typeof cents === 'string') {
+        cents = cents.replace('.', '');
       }
-      const placeholderRegex = /\{\{\s*(\w+)\s*\}\}/, formatString = format || window.themeVariables.settings.moneyFormat;
+      const placeholderRegex = /\{\{\s*(\w+)\s*\}\}/,
+        formatString = format || window.themeVariables.settings.moneyFormat;
       function defaultTo(value2, defaultValue) {
         return value2 == null || value2 !== value2 ? defaultValue : value2;
       }
       function formatWithDelimiters(number, precision, thousands, decimal) {
         precision = defaultTo(precision, 2);
-        thousands = defaultTo(thousands, ",");
-        decimal = defaultTo(decimal, ".");
+        thousands = defaultTo(thousands, ',');
+        decimal = defaultTo(decimal, '.');
         if (isNaN(number) || number == null) {
           return 0;
         }
         number = (number / 100).toFixed(precision);
-        let parts = number.split("."), dollarsAmount = parts[0].replace(/(\d)(?=(\d\d\d)+(?!\d))/g, "$1" + thousands), centsAmount = parts[1] ? decimal + parts[1] : "";
+        let parts = number.split('.'),
+          dollarsAmount = parts[0].replace(/(\d)(?=(\d\d\d)+(?!\d))/g, '$1' + thousands),
+          centsAmount = parts[1] ? decimal + parts[1] : '';
         return dollarsAmount + centsAmount;
       }
-      let value = "";
+      let value = '';
       switch (formatString.match(placeholderRegex)[1]) {
-        case "amount":
+        case 'amount':
           value = formatWithDelimiters(cents, 2);
           break;
-        case "amount_no_decimals":
+        case 'amount_no_decimals':
           value = formatWithDelimiters(cents, 0);
           break;
-        case "amount_with_space_separator":
-          value = formatWithDelimiters(cents, 2, " ", ".");
+        case 'amount_with_space_separator':
+          value = formatWithDelimiters(cents, 2, ' ', '.');
           break;
-        case "amount_with_comma_separator":
-          value = formatWithDelimiters(cents, 2, ".", ",");
+        case 'amount_with_comma_separator':
+          value = formatWithDelimiters(cents, 2, '.', ',');
           break;
-        case "amount_with_apostrophe_separator":
-          value = formatWithDelimiters(cents, 2, "'", ".");
+        case 'amount_with_apostrophe_separator':
+          value = formatWithDelimiters(cents, 2, "'", '.');
           break;
-        case "amount_no_decimals_with_comma_separator":
-          value = formatWithDelimiters(cents, 0, ".", ",");
+        case 'amount_no_decimals_with_comma_separator':
+          value = formatWithDelimiters(cents, 0, '.', ',');
           break;
-        case "amount_no_decimals_with_space_separator":
-          value = formatWithDelimiters(cents, 0, " ");
+        case 'amount_no_decimals_with_space_separator':
+          value = formatWithDelimiters(cents, 0, ' ');
           break;
-        case "amount_no_decimals_with_apostrophe_separator":
+        case 'amount_no_decimals_with_apostrophe_separator':
           value = formatWithDelimiters(cents, 0, "'");
           break;
         default:
           value = formatWithDelimiters(cents, 2);
           break;
       }
-      if (formatString.indexOf("with_comma_separator") !== -1) {
+      if (formatString.indexOf('with_comma_separator') !== -1) {
         return formatString.replace(placeholderRegex, value);
       } else {
         return formatString.replace(placeholderRegex, value);
       }
-    }
+    },
   };
 
   theme.pubsub = {
@@ -420,18 +438,18 @@ console.log(theme.settings.themeName + ' theme (' + theme.settings.themeVersion 
 
       return function unsubscribe() {
         theme.pubsub.subscribers[eventName] = theme.pubsub.subscribers[eventName].filter((cb) => {
-          return cb !== callback
+          return cb !== callback;
         });
-      }
+      };
     },
 
     publish: (eventName, data) => {
       if (theme.pubsub.subscribers[eventName]) {
         theme.pubsub.subscribers[eventName].forEach((callback) => {
           callback(data);
-        })
+        });
       }
-    }
+    },
   };
 
   theme.scrollShadow = {
@@ -444,17 +462,19 @@ console.log(theme.settings.themeName + ' theme (' + theme.settings.themeVersion 
         }
         on(element) {
           if (this.el) {
-            this.el.removeEventListener("scroll", this.cb);
+            this.el.removeEventListener('scroll', this.cb);
             this.rO.disconnect();
             this.mO.disconnect();
           }
-          if (!element)
-            return;
-          if (element.nodeName === "TABLE" && !/scroll|auto/.test(getComputedStyle(element).getPropertyValue("overflow"))) {
+          if (!element) return;
+          if (
+            element.nodeName === 'TABLE' &&
+            !/scroll|auto/.test(getComputedStyle(element).getPropertyValue('overflow'))
+          ) {
             this.rO.observe(element);
             element = element.tBodies[0];
           }
-          element.addEventListener("scroll", this.cb);
+          element.addEventListener('scroll', this.cb);
           [element, ...element.children].forEach((el) => this.rO.observe(el));
           this.mO.observe(element, { childList: true });
           this.el = element;
@@ -463,9 +483,10 @@ console.log(theme.settings.themeName + ' theme (' + theme.settings.themeVersion 
           const scrollTop = this.el.scrollTop;
           const scrollBottom = this.el.scrollHeight - this.el.offsetHeight - this.el.scrollTop;
           const scrollLeft = this.el.scrollLeft;
-          const scrollRight = this.el.scrollWidth - this.el.offsetWidth - this.el.scrollLeft * (theme.config.rtl ? -1 : 1);
+          const scrollRight =
+            this.el.scrollWidth - this.el.offsetWidth - this.el.scrollLeft * (theme.config.rtl ? -1 : 1);
           let cssText = `--t: ${Math.floor(scrollTop) > 0 ? 1 : 0}; --b: ${Math.floor(scrollBottom) > 0 ? 1 : 0}; --l: ${Math.floor(scrollLeft) > 0 ? 1 : 0}; --r: ${Math.floor(scrollRight) > 0 ? 1 : 0};`;
-          if (this.el.nodeName === "TBODY") {
+          if (this.el.nodeName === 'TBODY') {
             const clientRect = this.el.getBoundingClientRect();
             const rootClientRect = this.el.parentElement.getBoundingClientRect();
             cssText += `top: ${clientRect.top - rootClientRect.top}px; bottom: ${rootClientRect.bottom - clientRect.bottom}px; left: ${clientRect.left - rootClientRect.left}px; right: ${rootClientRect.right - clientRect.right}px;`;
@@ -477,9 +498,9 @@ console.log(theme.settings.themeName + ' theme (' + theme.settings.themeVersion 
       }
 
       return Updater;
-    })()
+    })(),
   };
-  
+
   theme.cookiesEnabled = function () {
     let cookieEnabled = navigator.cookieEnabled;
 
@@ -509,8 +530,7 @@ console.log(theme.settings.themeName + ' theme (' + theme.settings.themeVersion 
       storage.setItem(testKey, '1');
       storage.removeItem(testKey);
       return true;
-    }
-    catch (error) {
+    } catch (error) {
       // Do nothing, this may happen in Safari in incognito mode
       return false;
     }
@@ -573,13 +593,15 @@ console.log(theme.settings.themeName + ' theme (' + theme.settings.themeVersion 
 
   theme.MagnetButton = (function () {
     const config = {
-      magnet: 10
+      magnet: 10,
     };
 
     class MagnetButton {
       constructor(container) {
         this.container = container;
-        this.magnet = container.hasAttribute('data-magnet') ? parseInt(container.getAttribute('data-magnet')) : config.magnet;
+        this.magnet = container.hasAttribute('data-magnet')
+          ? parseInt(container.getAttribute('data-magnet'))
+          : config.magnet;
       }
 
       get btnText() {
@@ -602,16 +624,23 @@ console.log(theme.settings.themeName + ' theme (' + theme.settings.themeVersion 
         if (this.magnet === 0) return;
 
         if (this.btnText) {
-          Motion.animate(this.btnText, {
-            x: ((event.clientX - this.bounding.left) / this.container.offsetWidth - 0.5) * this.magnet,
-            y: ((event.clientY - this.bounding.top) / this.container.offsetHeight - 0.5) * this.magnet,
-          }, { duration: 1.5, easing: Motion.spring() });
-        }
-        else {
-          Motion.animate(this.container, {
-            x: ((event.clientX - this.bounding.left) / this.container.offsetWidth - 0.5) * this.magnet,
-            y: ((event.clientY - this.bounding.top) / this.container.offsetHeight - 0.5) * this.magnet,
-          }, { duration: 1.5, easing: Motion.spring() });
+          Motion.animate(
+            this.btnText,
+            {
+              x: ((event.clientX - this.bounding.left) / this.container.offsetWidth - 0.5) * this.magnet,
+              y: ((event.clientY - this.bounding.top) / this.container.offsetHeight - 0.5) * this.magnet,
+            },
+            { duration: 1.5, easing: Motion.spring() },
+          );
+        } else {
+          Motion.animate(
+            this.container,
+            {
+              x: ((event.clientX - this.bounding.left) / this.container.offsetWidth - 0.5) * this.magnet,
+              y: ((event.clientY - this.bounding.top) / this.container.offsetHeight - 0.5) * this.magnet,
+            },
+            { duration: 1.5, easing: Motion.spring() },
+          );
         }
       }
 
@@ -621,8 +650,7 @@ console.log(theme.settings.themeName + ' theme (' + theme.settings.themeVersion 
 
         if (this.btnText) {
           Motion.animate(this.btnText, { x: 0, y: 0 }, { duration: 1.5, easing: Motion.spring() });
-        }
-        else {
+        } else {
           Motion.animate(this.container, { x: 0, y: 0 }, { duration: 1.5, easing: Motion.spring() });
         }
       }
@@ -637,13 +665,15 @@ console.log(theme.settings.themeName + ' theme (' + theme.settings.themeVersion 
 
   theme.RevealButton = (function () {
     const config = {
-      magnet: 25
+      magnet: 25,
     };
 
     class RevealButton {
       constructor(container) {
         this.container = container;
-        this.magnet = container.hasAttribute('data-magnet') ? parseInt(container.getAttribute('data-magnet')) : config.magnet;
+        this.magnet = container.hasAttribute('data-magnet')
+          ? parseInt(container.getAttribute('data-magnet'))
+          : config.magnet;
       }
 
       get btnText() {
@@ -667,34 +697,46 @@ console.log(theme.settings.themeName + ' theme (' + theme.settings.themeVersion 
 
       onMoveHandler(event) {
         if (this.btnReveal) {
-          Motion.animate(this.btnReveal, {
-            opacity: 1,
-            x: ((event.clientX - this.bounding.left) / this.container.offsetWidth - 0.5) * this.magnet,
-            y: ((event.clientY - this.bounding.top) / this.container.offsetHeight - 0.5) * this.magnet,
-          }, { duration: 0.2, easing: 'steps(2, start)' });
-        }
-        else if (this.btnText) {
-          Motion.animate(this.btnText, {
-            x: ((event.clientX - this.bounding.left) / this.container.offsetWidth - 0.5) * this.magnet,
-            y: ((event.clientY - this.bounding.top) / this.container.offsetHeight - 0.5) * this.magnet,
-          }, { duration: 1.5, easing: Motion.spring() });
-        }
-        else {
-          Motion.animate(this.container, {
-            x: ((event.clientX - this.bounding.left) / this.container.offsetWidth - 0.5) * this.magnet,
-            y: ((event.clientY - this.bounding.top) / this.container.offsetHeight - 0.5) * this.magnet,
-          }, { duration: 1.5, easing: Motion.spring() });
+          Motion.animate(
+            this.btnReveal,
+            {
+              opacity: 1,
+              x: ((event.clientX - this.bounding.left) / this.container.offsetWidth - 0.5) * this.magnet,
+              y: ((event.clientY - this.bounding.top) / this.container.offsetHeight - 0.5) * this.magnet,
+            },
+            { duration: 0.2, easing: 'steps(2, start)' },
+          );
+        } else if (this.btnText) {
+          Motion.animate(
+            this.btnText,
+            {
+              x: ((event.clientX - this.bounding.left) / this.container.offsetWidth - 0.5) * this.magnet,
+              y: ((event.clientY - this.bounding.top) / this.container.offsetHeight - 0.5) * this.magnet,
+            },
+            { duration: 1.5, easing: Motion.spring() },
+          );
+        } else {
+          Motion.animate(
+            this.container,
+            {
+              x: ((event.clientX - this.bounding.left) / this.container.offsetWidth - 0.5) * this.magnet,
+              y: ((event.clientY - this.bounding.top) / this.container.offsetHeight - 0.5) * this.magnet,
+            },
+            { duration: 1.5, easing: Motion.spring() },
+          );
         }
       }
 
       onLeaveHandler() {
         if (this.btnReveal) {
-          Motion.animate(this.btnReveal, { x: 0, y: 0, opacity: 0 }, { duration: 0.2, easing: [0.61, 1, 0.88, 1] });
-        }
-        else if (this.btnText) {
+          Motion.animate(
+            this.btnReveal,
+            { x: 0, y: 0, opacity: 0 },
+            { duration: 0.2, easing: [0.61, 1, 0.88, 1] },
+          );
+        } else if (this.btnText) {
           Motion.animate(this.btnText, { x: 0, y: 0 }, { duration: 1.5, easing: Motion.spring() });
-        }
-        else {
+        } else {
           Motion.animate(this.container, { x: 0, y: 0 }, { duration: 1.5, easing: Motion.spring() });
         }
       }
@@ -716,19 +758,23 @@ console.log(theme.settings.themeName + ' theme (' + theme.settings.themeVersion 
       get immediate() {
         return this.container.hasAttribute('data-immediate');
       }
-    
+
       get media() {
         return Array.from(this.container.querySelectorAll('img, iframe, svg, g-map'));
       }
-    
+
       get type() {
-        return this.container.hasAttribute('data-animate') ? this.container.getAttribute('data-animate') : 'fade-up';
+        return this.container.hasAttribute('data-animate')
+          ? this.container.getAttribute('data-animate')
+          : 'fade-up';
       }
-    
+
       get delay() {
-        return this.container.hasAttribute('data-animate-delay') ? parseInt(this.container.getAttribute('data-animate-delay')) / 1000 : 0;
+        return this.container.hasAttribute('data-animate-delay')
+          ? parseInt(this.container.getAttribute('data-animate-delay')) / 1000
+          : 0;
       }
-    
+
       get paused() {
         return this.container.hasAttribute('paused');
       }
@@ -742,7 +788,11 @@ console.log(theme.settings.themeName + ' theme (' + theme.settings.themeVersion 
             break;
 
           case 'fade-up':
-            Motion.animate(this.container, { transform: 'translateY(min(2rem, 90%))', opacity: 0 }, { duration: 0 });
+            Motion.animate(
+              this.container,
+              { transform: 'translateY(min(2rem, 90%))', opacity: 0 },
+              { duration: 0 },
+            );
             break;
 
           case 'fade-up-large':
@@ -757,22 +807,38 @@ console.log(theme.settings.themeName + ' theme (' + theme.settings.themeVersion 
 
       async load() {
         if (this.type === 'none' || this.paused) return;
-    
+
         switch (this.type) {
           case 'fade-in':
-            await Motion.animate(this.container, { opacity: 1 }, { duration: 1.5, delay: this.delay, easing: [0.16, 1, 0.3, 1] }).finished;
+            await Motion.animate(
+              this.container,
+              { opacity: 1 },
+              { duration: 1.5, delay: this.delay, easing: [0.16, 1, 0.3, 1] },
+            ).finished;
             break;
 
           case 'fade-up':
-            await Motion.animate(this.container, { transform: 'translateY(0)', opacity: 1 }, { duration: 1.5, delay: this.delay, easing: [0.16, 1, 0.3, 1] }).finished;
+            await Motion.animate(
+              this.container,
+              { transform: 'translateY(0)', opacity: 1 },
+              { duration: 1.5, delay: this.delay, easing: [0.16, 1, 0.3, 1] },
+            ).finished;
             break;
 
           case 'fade-up-large':
-            await Motion.animate(this.container, { transform: 'translateY(0)', opacity: 1 }, { duration: 1, delay: this.delay, easing: [0.16, 1, 0.3, 1] }).finished;
+            await Motion.animate(
+              this.container,
+              { transform: 'translateY(0)', opacity: 1 },
+              { duration: 1, delay: this.delay, easing: [0.16, 1, 0.3, 1] },
+            ).finished;
             break;
 
           case 'zoom-out':
-            await Motion.animate(this.container, { transform: 'scale(1)' }, { duration: 1.3, delay: this.delay, easing: [0.16, 1, 0.3, 1] }).finished;
+            await Motion.animate(
+              this.container,
+              { transform: 'scale(1)' },
+              { duration: 1.3, delay: this.delay, easing: [0.16, 1, 0.3, 1] },
+            ).finished;
             break;
         }
 
@@ -784,22 +850,54 @@ console.log(theme.settings.themeName + ' theme (' + theme.settings.themeVersion 
 
         switch (this.type) {
           case 'fade-in':
-            await Motion.animate(this.container, { opacity: 0 }, { duration: duration ? duration : 1.5, delay: this.delay, easing: duration ? 'none' : [0.16, 1, 0.3, 1] }).finished;
+            await Motion.animate(
+              this.container,
+              { opacity: 0 },
+              {
+                duration: duration ? duration : 1.5,
+                delay: this.delay,
+                easing: duration ? 'none' : [0.16, 1, 0.3, 1],
+              },
+            ).finished;
             break;
-    
+
           case 'fade-up':
-            await Motion.animate(this.container, { transform: 'translateY(max(-2rem, -90%))', opacity: 0 }, { duration: duration ? duration : 1.5, delay: this.delay, easing: duration ? 'none' : [0.16, 1, 0.3, 1] }).finished;
+            await Motion.animate(
+              this.container,
+              { transform: 'translateY(max(-2rem, -90%))', opacity: 0 },
+              {
+                duration: duration ? duration : 1.5,
+                delay: this.delay,
+                easing: duration ? 'none' : [0.16, 1, 0.3, 1],
+              },
+            ).finished;
             break;
-    
+
           case 'fade-up-large':
-            await Motion.animate(this.container, { transform: 'translateY(-90%)', opacity: 0 }, { duration: duration ? duration : 1, delay: this.delay, easing: duration ? 'none' : [0.16, 1, 0.3, 1] }).finished;
+            await Motion.animate(
+              this.container,
+              { transform: 'translateY(-90%)', opacity: 0 },
+              {
+                duration: duration ? duration : 1,
+                delay: this.delay,
+                easing: duration ? 'none' : [0.16, 1, 0.3, 1],
+              },
+            ).finished;
             break;
-    
+
           case 'zoom-out':
-            await Motion.animate(this.container, { transform: 'scale(0)' }, { duration: duration ? duration : 1.3, delay: this.delay, easing: duration ? 'none' : [0.16, 1, 0.3, 1] }).finished;
+            await Motion.animate(
+              this.container,
+              { transform: 'scale(0)' },
+              {
+                duration: duration ? duration : 1.3,
+                delay: this.delay,
+                easing: duration ? 'none' : [0.16, 1, 0.3, 1],
+              },
+            ).finished;
             break;
         }
-    
+
         this.container.classList.remove('animate');
       }
 
@@ -847,12 +945,10 @@ console.log(theme.settings.themeName + ' theme (' + theme.settings.themeVersion 
         if (!this.slider.slides[this.slider.selectedIndex - 1]) {
           this.prevButton.disabled = true;
           this.nextButton.disabled = false;
-        }
-        else if (!this.slider.slides[this.slider.selectedIndex + 1]) {
+        } else if (!this.slider.slides[this.slider.selectedIndex + 1]) {
           this.prevButton.disabled = false;
           this.nextButton.disabled = true;
-        }
-        else {
+        } else {
           this.prevButton.disabled = false;
           this.nextButton.disabled = false;
         }
@@ -891,7 +987,7 @@ console.log(theme.settings.themeName + ' theme (' + theme.settings.themeVersion 
   })();
 
   // Delay JavaScript until user interaction
-  theme.initWhenVisible = (function() {
+  theme.initWhenVisible = (function () {
     class ScriptLoader {
       constructor(callback, delay = 5000) {
         this.loadScriptTimer = setTimeout(callback, delay);
@@ -900,7 +996,7 @@ console.log(theme.settings.themeName + ' theme (' + theme.settings.themeVersion 
         this.onScriptLoader = this.triggerScriptLoader.bind(this, callback);
         this.userInteractionEvents.forEach((event) => {
           window.addEventListener(event, this.onScriptLoader, {
-            passive: !0
+            passive: !0,
           });
         });
       }
@@ -910,7 +1006,7 @@ console.log(theme.settings.themeName + ' theme (' + theme.settings.themeVersion 
         clearTimeout(this.loadScriptTimer);
         this.userInteractionEvents.forEach((event) => {
           window.removeEventListener(event, this.onScriptLoader, {
-            passive: !0
+            passive: !0,
           });
         });
       }
@@ -953,12 +1049,11 @@ console.log(theme.settings.themeName + ' theme (' + theme.settings.themeVersion 
     if (mql.matches) {
       theme.config.mqlSmall = true;
       document.dispatchEvent(new CustomEvent('matchSmall'));
-    }
-    else {
+    } else {
       theme.config.mqlSmall = false;
       document.dispatchEvent(new CustomEvent('unmatchSmall'));
     }
-  }
+  };
 
   // Page has loaded and theme assets are ready
   window.addEventListener('DOMContentLoaded', () => {
@@ -981,27 +1076,35 @@ new theme.initWhenVisible(() => {
   var e = !1;
   var t;
 
-  document.body.addEventListener('touchstart', function (i) {
-    if (!i.target.closest('.flickity-slider')) {
-      return e = !1;
-      void 0;
-    }
-    e = !0;
-    t = {
-      x: i.touches[0].pageX,
-      y: i.touches[0].pageY
-    }
-  }, theme.supportsPassive ? { passive: true } : false);
-
-  document.body.addEventListener('touchmove', function (i) {
-    if (e && i.cancelable) {
-      var n = {
-        x: i.touches[0].pageX - t.x,
-        y: i.touches[0].pageY - t.y
+  document.body.addEventListener(
+    'touchstart',
+    function (i) {
+      if (!i.target.closest('.flickity-slider')) {
+        return (e = !1);
+        void 0;
+      }
+      e = !0;
+      t = {
+        x: i.touches[0].pageX,
+        y: i.touches[0].pageY,
       };
-      Math.abs(n.x) > Flickity.defaults.dragThreshold && i.preventDefault()
-    }
-  }, theme.supportsPassive ? { passive: false } : false);
+    },
+    theme.supportsPassive ? { passive: true } : false,
+  );
+
+  document.body.addEventListener(
+    'touchmove',
+    function (i) {
+      if (e && i.cancelable) {
+        var n = {
+          x: i.touches[0].pageX - t.x,
+          y: i.touches[0].pageY - t.y,
+        };
+        Math.abs(n.x) > Flickity.defaults.dragThreshold && i.preventDefault();
+      }
+    },
+    theme.supportsPassive ? { passive: false } : false,
+  );
 });
 
 class LoadingBar extends HTMLElement {
@@ -1080,8 +1183,7 @@ class CustomHeader extends HTMLElement {
       setTimeout(() => {
         this.headerSection.classList.remove('no-animate');
       }, 500);
-    }
-    else {
+    } else {
       this.headerSection.classList.remove('header-transparent');
     }
   }
@@ -1090,8 +1192,14 @@ class CustomHeader extends HTMLElement {
     requestAnimationFrame(() => {
       document.documentElement.style.setProperty('--header-height', Math.round(this.clientHeight) + 'px');
 
-      if (this.classList.contains('header--center') && document.documentElement.style.getPropertyValue('--header-nav-height').length === 0) {
-        document.documentElement.style.setProperty('--header-nav-height', Math.round(document.getElementById('MenuToggle')?.clientHeight) + 'px');
+      if (
+        this.classList.contains('header--center') &&
+        document.documentElement.style.getPropertyValue('--header-nav-height').length === 0
+      ) {
+        document.documentElement.style.setProperty(
+          '--header-nav-height',
+          Math.round(document.getElementById('MenuToggle')?.clientHeight) + 'px',
+        );
       }
     });
   }
@@ -1131,12 +1239,17 @@ class StickyHeader extends CustomHeader {
   onScrollHandler() {
     const scrollTop = window.scrollY;
 
-    if (scrollTop > (this.headerBounds.top + this.firstScrollTop + this.headerBounds.height)) {
+    if (scrollTop > this.headerBounds.top + this.firstScrollTop + this.headerBounds.height) {
       this.headerSection.classList.add('header-scrolled');
-      document.documentElement.style.setProperty('--sticky-header-height', Math.round(this.clientHeight) + 'px');
-      document.dispatchEvent(new CustomEvent('header:scrolled', { bubbles: true, detail: { scrolled: true } }));
+      document.documentElement.style.setProperty(
+        '--sticky-header-height',
+        Math.round(this.clientHeight) + 'px',
+      );
+      document.dispatchEvent(
+        new CustomEvent('header:scrolled', { bubbles: true, detail: { scrolled: true } }),
+      );
 
-      if (scrollTop > (this.headerBounds.top + this.firstScrollTop + this.headerBounds.height * 2)) {
+      if (scrollTop > this.headerBounds.top + this.firstScrollTop + this.headerBounds.height * 2) {
         this.headerSection.classList.add('header-nav-scrolled');
         this.headerSection.querySelectorAll('details').forEach((details) => {
           if (details.hasAttribute('open')) {
@@ -1144,22 +1257,21 @@ class StickyHeader extends CustomHeader {
           }
         });
       }
-    }
-    else {
+    } else {
       this.headerSection.classList.remove('header-scrolled');
       this.headerSection.classList.remove('header-nav-scrolled');
-      document.dispatchEvent(new CustomEvent('header:scrolled', { bubbles: true, detail: { scrolled: false } }));
+      document.dispatchEvent(
+        new CustomEvent('header:scrolled', { bubbles: true, detail: { scrolled: false } }),
+      );
     }
 
-    if (scrollTop > (this.headerBounds.bottom + this.firstScrollTop + 100)) {
+    if (scrollTop > this.headerBounds.bottom + this.firstScrollTop + 100) {
       if (scrollTop > this.currentScrollTop) {
         this.headerSection.classList.add('header-hidden');
-      }
-      else {
+      } else {
         this.headerSection.classList.remove('header-hidden');
       }
-    }
-    else {
+    } else {
       this.headerSection.classList.remove('header-hidden');
     }
 
@@ -1201,7 +1313,7 @@ customElements.define('magnet-link', MagnetLink, { extends: 'a' });
 class HoverButton extends HTMLButtonElement {
   constructor() {
     super();
-    
+
     this.hoverButton = new theme.HoverButton(this);
     this.hoverButton.load();
 
@@ -1218,21 +1330,25 @@ class HoverButton extends HTMLButtonElement {
   }
 
   get contentElement() {
-    return this._contentElement = this._contentElement || this.querySelector('.btn-text');
+    return (this._contentElement = this._contentElement || this.querySelector('.btn-text'));
   }
 
   get animationElement() {
-    return this._animationElement = this._animationElement || document.createRange().createContextualFragment(`
+    return (this._animationElement =
+      this._animationElement ||
+      document.createRange().createContextualFragment(`
       <span class="btn-loader">
         <span></span>
         <span></span>
         <span></span>
       </span>
-    `).firstElementChild;
+    `).firstElementChild);
   }
 
   get controlledElement() {
-    return this.hasAttribute('aria-controls') ? document.getElementById(this.getAttribute('aria-controls')) : null;
+    return this.hasAttribute('aria-controls')
+      ? document.getElementById(this.getAttribute('aria-controls'))
+      : null;
   }
 
   init() {
@@ -1243,14 +1359,17 @@ class HoverButton extends HTMLButtonElement {
     if (newValue === 'true') {
       Motion.timeline([
         [this.contentElement, { opacity: 0 }, { duration: 0.15 }],
-        [this.animationElement, { opacity: 1 }, { duration: 0.15 }]
+        [this.animationElement, { opacity: 1 }, { duration: 0.15 }],
       ]);
-      Motion.animate(this.animationElement.children, { transform: ['scale(1.6)', 'scale(0.6)'] }, { duration: 0.35, delay: Motion.stagger(0.35 / 2), direction: 'alternate', repeat: Infinity });
-    }
-    else {
+      Motion.animate(
+        this.animationElement.children,
+        { transform: ['scale(1.6)', 'scale(0.6)'] },
+        { duration: 0.35, delay: Motion.stagger(0.35 / 2), direction: 'alternate', repeat: Infinity },
+      );
+    } else {
       Motion.timeline([
         [this.animationElement, { opacity: 0 }, { duration: 0.15 }],
-        [this.contentElement, { opacity: 1 }, { duration: 0.15 }]
+        [this.contentElement, { opacity: 1 }, { duration: 0.15 }],
       ]);
     }
   }
@@ -1339,14 +1458,13 @@ class AnnouncementBar extends HTMLElement {
 
     if (!theme.config.isTouch || Shopify.designMode) {
       Motion.inView(this, this.init.bind(this), { margin: '200px 0px 200px 0px' });
-    }
-    else {
+    } else {
       new theme.initWhenVisible(this.init.bind(this));
     }
   }
 
   get items() {
-    return this._items = this._items || Array.from(this.children);
+    return (this._items = this._items || Array.from(this.children));
   }
 
   get autoplay() {
@@ -1371,20 +1489,22 @@ class AnnouncementBar extends HTMLElement {
         rightToLeft: theme.config.rtl,
         autoPlay: this.autoplay ? this.speed : false,
         on: {
-          ready: function() {
+          ready: function () {
             setTimeout(() => this.element.setAttribute('loaded', ''));
-          }
-        }
+          },
+        },
       });
-  
+
       this.slider.on('change', this.onChange.bind(this));
       this.addEventListener('slider:previous', () => this.slider.previous());
       this.addEventListener('slider:next', () => this.slider.next());
       this.addEventListener('slider:play', () => this.slider.playPlayer());
       this.addEventListener('slider:pause', () => this.slider.pausePlayer());
-      
+
       if (Shopify.designMode) {
-        this.addEventListener('shopify:block:select', (event) => this.slider.select(this.items.indexOf(event.target)));
+        this.addEventListener('shopify:block:select', (event) =>
+          this.slider.select(this.items.indexOf(event.target)),
+        );
       }
     }
   }
@@ -1394,7 +1514,9 @@ class AnnouncementBar extends HTMLElement {
   }
 
   onChange() {
-    this.dispatchEvent(new CustomEvent('slider:change', { bubbles: true, detail: { currentPage: this.slider.selectedIndex } }));
+    this.dispatchEvent(
+      new CustomEvent('slider:change', { bubbles: true, detail: { currentPage: this.slider.selectedIndex } }),
+    );
   }
 }
 customElements.define('announcement-bar', AnnouncementBar);
@@ -1407,7 +1529,8 @@ class AccordionsDetails extends HTMLElement {
   }
 
   get items() {
-    return this._items = this._items || Array.from(this.querySelectorAll('details[is="accordion-details"]'));
+    return (this._items =
+      this._items || Array.from(this.querySelectorAll('details[is="accordion-details"]')));
   }
 
   onToggle(event) {
@@ -1426,7 +1549,7 @@ class AccordionsDetails extends HTMLElement {
       setTimeout(() => {
         window.scrollTo({
           top: target.getBoundingClientRect().top + window.scrollY - headerHeight,
-          behavior: theme.config.motionReduced ? 'auto' : 'smooth'
+          behavior: theme.config.motionReduced ? 'auto' : 'smooth',
         });
       }, 250);
     }
@@ -1483,8 +1606,7 @@ class AccordionDetails extends HTMLDetailsElement {
 
       if (this.isConnected) {
         this.transition(value);
-      }
-      else {
+      } else {
         value ? this.setAttribute('open', '') : this.removeAttribute('open');
       }
     }
@@ -1510,14 +1632,25 @@ class AccordionDetails extends HTMLDetailsElement {
       this.setAttribute('open', '');
 
       await Motion.timeline([
-        [this, { height: [`${this.summaryElement.clientHeight}px`, `${this.scrollHeight}px`] }, { duration: 0.25, easing: 'ease' }],
-        [this.contentElement, { opacity: [0, 1], transform: ['translateY(10px)', 'translateY(0)'] }, { duration: 0.15, at: '-0.1' }]
+        [
+          this,
+          { height: [`${this.summaryElement.clientHeight}px`, `${this.scrollHeight}px`] },
+          { duration: 0.25, easing: 'ease' },
+        ],
+        [
+          this.contentElement,
+          { opacity: [0, 1], transform: ['translateY(10px)', 'translateY(0)'] },
+          { duration: 0.15, at: '-0.1' },
+        ],
       ]).finished;
-    }
-    else {
+    } else {
       await Motion.timeline([
         [this.contentElement, { opacity: 0 }, { duration: 0.15 }],
-        [this, { height: [`${this.clientHeight}px`, `${this.summaryElement.clientHeight}px`] }, { duration: 0.25, at: '<', easing: 'ease' }]
+        [
+          this,
+          { height: [`${this.clientHeight}px`, `${this.summaryElement.clientHeight}px`] },
+          { duration: 0.25, at: '<', easing: 'ease' },
+        ],
       ]).finished;
 
       this.removeAttribute('open');
@@ -1528,7 +1661,9 @@ class AccordionDetails extends HTMLDetailsElement {
   }
 
   dispatchEventHandler() {
-    (this.controlledElement ?? this).dispatchEvent(new CustomEvent('toggle', { bubbles: true, detail: { current: this, open: this.open } }));
+    (this.controlledElement ?? this).dispatchEvent(
+      new CustomEvent('toggle', { bubbles: true, detail: { current: this, open: this.open } }),
+    );
   }
 }
 customElements.define('accordion-details', AccordionDetails, { extends: 'details' });
@@ -1553,8 +1688,7 @@ class FooterDetails extends AccordionDetails {
   load() {
     if (!theme.config.mqlSmall || this.openDefault) {
       this.open = true;
-    }
-    else {
+    } else {
       if (this.open && !this.openDefault) {
         this.open = false;
       }
@@ -1589,9 +1723,21 @@ class GestureElement extends HTMLElement {
   }
 
   init() {
-    this.addEventListener('touchstart', this.onTouchStart.bind(this), theme.supportsPassive ? { passive: true } : false);
-    this.addEventListener('touchmove', this.onTouchMove.bind(this), theme.supportsPassive ? { passive: true } : false);
-    this.addEventListener('touchend', this.onTouchEnd.bind(this), theme.supportsPassive ? { passive: true } : false);
+    this.addEventListener(
+      'touchstart',
+      this.onTouchStart.bind(this),
+      theme.supportsPassive ? { passive: true } : false,
+    );
+    this.addEventListener(
+      'touchmove',
+      this.onTouchMove.bind(this),
+      theme.supportsPassive ? { passive: true } : false,
+    );
+    this.addEventListener(
+      'touchend',
+      this.onTouchEnd.bind(this),
+      theme.supportsPassive ? { passive: true } : false,
+    );
   }
 
   on(type, fn) {
@@ -1656,11 +1802,16 @@ class GestureElement extends HTMLElement {
     const absY = Math.abs(y);
 
     if (absY > this.thresholdY) {
-      this.swipedVertical = this.config.diagonalSwipes ? y <= this.config.diagonalLimit : absY > this.thresholdY;
+      this.swipedVertical = this.config.diagonalSwipes
+        ? y <= this.config.diagonalLimit
+        : absY > this.thresholdY;
       if (this.swipedVertical) {
         if (y < 0) {
           // Upward swipe.
-          if ((this.velocityY ?? 0) < -this.config.velocityThreshold || y < -this.disregardVelocityThresholdY) {
+          if (
+            (this.velocityY ?? 0) < -this.config.velocityThreshold ||
+            y < -this.disregardVelocityThresholdY
+          ) {
             this.fire('swipeup', event);
           }
         } else {
@@ -1712,12 +1863,12 @@ class ModalElement extends HTMLElement {
     this.events = {
       afterHide: 'modal:afterHide',
       afterShow: 'modal:afterShow',
-      closeAll: 'modal:closeAll'
+      closeAll: 'modal:closeAll',
     };
 
     this.classes = {
       open: 'has-modal-open',
-      opening: 'has-modal-opening'
+      opening: 'has-modal-opening',
     };
   }
 
@@ -1746,11 +1897,11 @@ class ModalElement extends HTMLElement {
   }
 
   get overlay() {
-    return this._overlay = this._overlay || this.querySelector('.fixed-modal');
+    return (this._overlay = this._overlay || this.querySelector('.fixed-modal'));
   }
 
   get gesture() {
-    return this._gesture = this._gesture || this.querySelector('gesture-element');
+    return (this._gesture = this._gesture || this.querySelector('gesture-element'));
   }
 
   get designMode() {
@@ -1763,10 +1914,18 @@ class ModalElement extends HTMLElement {
 
   connectedCallback() {
     this.abortController = new AbortController();
-    
-    this.controls.forEach((button) => button.addEventListener('click', this.onButtonClick.bind(this), { signal: this.abortController.signal }));
-    document.addEventListener('keyup', (event) => event.code === 'Escape' && this.hide(), { signal: this.abortController.signal });
-    document.addEventListener(this.events.closeAll, () => this.hide(), { signal: this.abortController.signal });
+
+    this.controls.forEach((button) =>
+      button.addEventListener('click', this.onButtonClick.bind(this), {
+        signal: this.abortController.signal,
+      }),
+    );
+    document.addEventListener('keyup', (event) => event.code === 'Escape' && this.hide(), {
+      signal: this.abortController.signal,
+    });
+    document.addEventListener(this.events.closeAll, () => this.hide(), {
+      signal: this.abortController.signal,
+    });
 
     if (this.gesture) {
       this.gestureConfig = {
@@ -1774,7 +1933,7 @@ class ModalElement extends HTMLElement {
         moveY: 0,
         maxGestureDistance: 0,
         endPoint: 0,
-        layerHeight: null
+        layerHeight: null,
       };
 
       this.gestureWrap = this.gesture.parentElement;
@@ -1788,8 +1947,12 @@ class ModalElement extends HTMLElement {
 
     if (Shopify.designMode && this.designMode) {
       const section = this.closest('.shopify-section');
-      section.addEventListener('shopify:section:select', (event) => this.show(null, !event.detail.load), { signal: this.abortController.signal });
-      section.addEventListener('shopify:section:deselect', this.hide.bind(this), { signal: this.abortController.signal });
+      section.addEventListener('shopify:section:select', (event) => this.show(null, !event.detail.load), {
+        signal: this.abortController.signal,
+      });
+      section.addEventListener('shopify:section:deselect', this.hide.bind(this), {
+        signal: this.abortController.signal,
+      });
     }
   }
 
@@ -1800,9 +1963,11 @@ class ModalElement extends HTMLElement {
   attributeChangedCallback(name, oldValue, newValue) {
     switch (name) {
       case 'open':
-        this.controls.forEach((button) => button.setAttribute('aria-expanded', newValue === null ? 'false' : 'true'));
+        this.controls.forEach((button) =>
+          button.setAttribute('aria-expanded', newValue === null ? 'false' : 'true'),
+        );
 
-        if (oldValue === null && (newValue === "" || newValue === 'immediate')) {
+        if (oldValue === null && (newValue === '' || newValue === 'immediate')) {
           this.hidden = false;
           this.removeAttribute('inert');
 
@@ -1816,14 +1981,13 @@ class ModalElement extends HTMLElement {
             this.afterShow();
             this.dispatchEvent(new CustomEvent(this.events.afterShow, { bubbles: true }));
           });
-        }
-        else if (oldValue !== null && newValue === null) {
+        } else if (oldValue !== null && newValue === null) {
           this.setAttribute('inert', '');
 
           const hideTransitionPromise = this.hideTransition() || Promise.resolve();
           hideTransitionPromise.then(() => {
             this.afterHide();
-            
+
             if (!this.hasAttribute('inert')) return;
 
             if (this.parentElement === document.body && this.originalParentBeforeAppend) {
@@ -1874,8 +2038,8 @@ class ModalElement extends HTMLElement {
     return theme.utils.waitForEvent(this, this.events.afterShow);
   }
 
-  beforeHide() { }
-  beforeShow() { }
+  beforeHide() {}
+  beforeShow() {}
 
   afterHide() {
     setTimeout(() => {
@@ -1955,12 +2119,11 @@ class ModalElement extends HTMLElement {
         if (this.gestureConfig.moveY >= 0) {
           this.gestureWrap.style.transform = `translateY(${Math.min(
             this.gestureConfig.moveY,
-            this.gestureConfig.maxGestureDistance
+            this.gestureConfig.maxGestureDistance,
           )}px)`;
 
           this.overlay.style.opacity = invlerp(this.gestureConfig.layerHeight, 0, this.gestureConfig.moveY);
-        }
-        else {
+        } else {
           this.gestureWrap.style.transform = 'translateY(0)';
           this.gestureWrap.style.transition = '';
           this.overlay.style.opacity = '1';
@@ -1987,8 +2150,7 @@ class ModalElement extends HTMLElement {
 
       if (this.gestureConfig.moveY < this.gestureConfig.endPoint) {
         this.gestureWrap.style.transform = 'translateY(0)';
-      }
-      else {
+      } else {
         this.gestureWrap.style.transform = `translateY(${this.gestureConfig.layerHeight}px)`;
 
         this.gestureWrap.addEventListener(
@@ -1996,14 +2158,16 @@ class ModalElement extends HTMLElement {
           () => {
             this.hide();
           },
-          { once: true }
+          { once: true },
         );
       }
     }
   }
 
   removeTransition(node, transition) {
-    const match = node.style.transition.match(new RegExp('(?:^|,)\\s*' + transition + '(?:$|\\s|,)[^,]*', 'i'));
+    const match = node.style.transition.match(
+      new RegExp('(?:^|,)\\s*' + transition + '(?:$|\\s|,)[^,]*', 'i'),
+    );
     if (match) {
       const transitionArray = node.style.transition.split('');
       transitionArray.splice(match.index, match[0].length);
@@ -2038,7 +2202,7 @@ class DrawerElement extends ModalElement {
 
     this.events = {
       afterHide: 'drawer:afterHide',
-      afterShow: 'drawer:afterShow'
+      afterShow: 'drawer:afterShow',
     };
   }
 
@@ -2058,13 +2222,17 @@ class MenuDrawer extends DrawerElement {
   }
 
   get menuItems() {
-    return this._menuItems = this._menuItems || this.querySelectorAll('.drawer__menu:not(.active)>li');
+    return (this._menuItems = this._menuItems || this.querySelectorAll('.drawer__menu:not(.active)>li'));
   }
 
   beforeShow() {
     super.beforeShow();
     setTimeout(() => {
-      Motion.animate(this.menuItems, { transform: ['translateX(-20px)', 'translateX(0)'], opacity: [0, 1] }, { duration: 0.6, easing: [.075, .82, .165, 1], delay: Motion.stagger(0.1) }).finished.then(() => {
+      Motion.animate(
+        this.menuItems,
+        { transform: ['translateX(-20px)', 'translateX(0)'], opacity: [0, 1] },
+        { duration: 0.6, easing: [0.075, 0.82, 0.165, 1], delay: Motion.stagger(0.1) },
+      ).finished.then(() => {
         this.menuItems.forEach((item) => item.removeAttribute('style'));
       });
     }, 300);
@@ -2088,7 +2256,7 @@ class ShareDrawer extends DrawerElement {
   }
 
   get menuItems() {
-    return this._menuItems = this._menuItems || this.querySelectorAll('.share-buttons>li');
+    return (this._menuItems = this._menuItems || this.querySelectorAll('.share-buttons>li'));
   }
 
   get urlToShare() {
@@ -2099,8 +2267,7 @@ class ShareDrawer extends DrawerElement {
   connectedCallback() {
     if (navigator.share) {
       this.controls.forEach((button) => button.addEventListener('click', this.shareTo.bind(this)));
-    }
-    else {
+    } else {
       super.connectedCallback();
     }
   }
@@ -2109,12 +2276,10 @@ class ShareDrawer extends DrawerElement {
     event.preventDefault();
     try {
       await navigator.share({ url: this.urlToShare, title: document.title });
-    }
-    catch(error) {
+    } catch (error) {
       if (error.name === 'AbortError') {
         console.log('Share canceled by user');
-      }
-      else {
+      } else {
         console.error(error);
       }
     }
@@ -2123,7 +2288,11 @@ class ShareDrawer extends DrawerElement {
   beforeShow() {
     super.beforeShow();
     setTimeout(() => {
-      Motion.animate(this.menuItems, { transform: ['translateY(2.5rem)', 'translateY(0)'], opacity: [0, 1] }, { duration: 0.6, easing: [.075, .82, .165, 1], delay: Motion.stagger(0.1) }).finished.then(() => {
+      Motion.animate(
+        this.menuItems,
+        { transform: ['translateY(2.5rem)', 'translateY(0)'], opacity: [0, 1] },
+        { duration: 0.6, easing: [0.075, 0.82, 0.165, 1], delay: Motion.stagger(0.1) },
+      ).finished.then(() => {
         this.menuItems.forEach((item) => item.removeAttribute('style'));
       });
     }, 300);
@@ -2137,8 +2306,7 @@ class BackInStockDrawer extends DrawerElement {
 
     if (!theme.config.isTouch || Shopify.designMode) {
       this.init();
-    }
-    else {
+    } else {
       new theme.initWhenVisible(this.init.bind(this));
     }
   }
@@ -2212,11 +2380,10 @@ class MenuDetails extends HTMLDetailsElement {
 
       if (elapsedTime < 400) {
         requestAnimationFrame(handleAnimation);
-      }
-      else {
+      } else {
         this.removeAttribute('open');
       }
-    }
+    };
 
     requestAnimationFrame(handleAnimation);
   }
@@ -2237,31 +2404,36 @@ class QuantityLabel extends HTMLLabelElement {
   }
 
   get contentElement() {
-    return this._contentElement = this._contentElement || this.querySelector('.quantity-cart');
+    return (this._contentElement = this._contentElement || this.querySelector('.quantity-cart'));
   }
 
   get animationElement() {
-    return this._animationElement = this._animationElement || document.createRange().createContextualFragment(`
+    return (this._animationElement =
+      this._animationElement ||
+      document.createRange().createContextualFragment(`
       <span class="btn-loader">
         <span></span>
         <span></span>
         <span></span>
       </span>
-    `).firstElementChild;
+    `).firstElementChild);
   }
 
   async attributeChangedCallback(name, oldValue, newValue) {
     if (newValue === 'true') {
       Motion.timeline([
         [this.contentElement, { opacity: 0 }, { duration: 0.15 }],
-        [this.animationElement, { opacity: 1 }, { duration: 0.15 }]
+        [this.animationElement, { opacity: 1 }, { duration: 0.15 }],
       ]);
-      Motion.animate(this.animationElement.children, { transform: ['scale(1.6)', 'scale(0.6)'] }, { duration: 0.35, delay: Motion.stagger(0.35 / 2), direction: 'alternate', repeat: Infinity });
-    }
-    else {
+      Motion.animate(
+        this.animationElement.children,
+        { transform: ['scale(1.6)', 'scale(0.6)'] },
+        { duration: 0.35, delay: Motion.stagger(0.35 / 2), direction: 'alternate', repeat: Infinity },
+      );
+    } else {
       Motion.timeline([
         [this.animationElement, { opacity: 0 }, { duration: 0.15 }],
-        [this.contentElement, { opacity: 1 }, { duration: 0.15 }]
+        [this.contentElement, { opacity: 1 }, { duration: 0.15 }],
       ]);
     }
   }
@@ -2272,7 +2444,7 @@ class QuantityInput extends HTMLElement {
   quantityUpdateUnsubscriber = undefined;
   quantityBoundriesUnsubscriber = undefined;
   quantityRulesUnsubscriber = undefined;
-  
+
   constructor() {
     super();
   }
@@ -2301,12 +2473,23 @@ class QuantityInput extends HTMLElement {
     this.input.addEventListener('change', this.onInputChange.bind(this));
     this.input.addEventListener('focus', () => setTimeout(() => this.input.select()));
 
-    this.buttons.forEach((button) => button.addEventListener('click', this.onButtonClick.bind(this)), { signal: this.abortController.signal });
+    this.buttons.forEach((button) => button.addEventListener('click', this.onButtonClick.bind(this)), {
+      signal: this.abortController.signal,
+    });
 
     this.validateQtyRules();
-    this.quantityUpdateUnsubscriber = theme.pubsub.subscribe(theme.pubsub.PUB_SUB_EVENTS.quantityUpdate, this.validateQtyRules.bind(this));
-    this.quantityBoundriesUnsubscriber = theme.pubsub.subscribe(theme.pubsub.PUB_SUB_EVENTS.quantityBoundries, this.setQuantityBoundries.bind(this));
-    this.quantityRulesUnsubscriber = theme.pubsub.subscribe(theme.pubsub.PUB_SUB_EVENTS.quantityRules, this.updateQuantityRules.bind(this));
+    this.quantityUpdateUnsubscriber = theme.pubsub.subscribe(
+      theme.pubsub.PUB_SUB_EVENTS.quantityUpdate,
+      this.validateQtyRules.bind(this),
+    );
+    this.quantityBoundriesUnsubscriber = theme.pubsub.subscribe(
+      theme.pubsub.PUB_SUB_EVENTS.quantityBoundries,
+      this.setQuantityBoundries.bind(this),
+    );
+    this.quantityRulesUnsubscriber = theme.pubsub.subscribe(
+      theme.pubsub.PUB_SUB_EVENTS.quantityRules,
+      this.updateQuantityRules.bind(this),
+    );
   }
 
   disconnectedCallback() {
@@ -2328,10 +2511,12 @@ class QuantityInput extends HTMLElement {
     const previousValue = this.input.value;
 
     if (event.currentTarget.name === 'plus') {
-      if (parseInt(this.input.getAttribute('data-min')) > parseInt(this.input.step) && this.input.value == 0) {
+      if (
+        parseInt(this.input.getAttribute('data-min')) > parseInt(this.input.step) &&
+        this.input.value == 0
+      ) {
         this.input.value = this.input.getAttribute('data-min');
-      }
-      else {
+      } else {
         this.input.stepUp();
       }
     } else {
@@ -2381,13 +2566,11 @@ class QuantityInput extends HTMLElement {
           const valueUpdated = updated.getAttribute(attribute);
           if (valueUpdated !== null) {
             current.setAttribute(attribute, valueUpdated);
-          }
-          else {
+          } else {
             current.removeAttribute(attribute);
           }
         }
-      }
-      else {
+      } else {
         current.innerHTML = updated.innerHTML;
       }
     }
@@ -2395,12 +2578,14 @@ class QuantityInput extends HTMLElement {
 
   setQuantityBoundries({ data: { sectionId, productId } }) {
     if (sectionId !== this.sectionId || productId !== this.productId) return;
-    
+
     const data = {
-      cartQuantity: this.input.hasAttribute('data-cart-quantity') ? parseInt(this.input.getAttribute('data-cart-quantity')) : 0,
+      cartQuantity: this.input.hasAttribute('data-cart-quantity')
+        ? parseInt(this.input.getAttribute('data-cart-quantity'))
+        : 0,
       min: this.input.hasAttribute('data-min') ? parseInt(this.input.getAttribute('data-min')) : 1,
       max: this.input.hasAttribute('data-max') ? parseInt(this.input.getAttribute('data-max')) : null,
-      step: this.input.hasAttribute('step') ? parseInt(this.input.getAttribute('step')) : 1
+      step: this.input.hasAttribute('step') ? parseInt(this.input.getAttribute('step')) : 1,
     };
 
     let min = data.min;
@@ -2412,8 +2597,7 @@ class QuantityInput extends HTMLElement {
 
     if (max) {
       this.input.max = max;
-    }
-    else {
+    } else {
       this.input.removeAttribute('max');
     }
     this.input.value = min;
@@ -2435,7 +2619,10 @@ class CartCount extends HTMLElement {
   cartUpdateUnsubscriber = undefined;
 
   connectedCallback() {
-    this.cartUpdateUnsubscriber = theme.pubsub.subscribe(theme.pubsub.PUB_SUB_EVENTS.cartUpdate, this.onCartUpdate.bind(this));
+    this.cartUpdateUnsubscriber = theme.pubsub.subscribe(
+      theme.pubsub.PUB_SUB_EVENTS.cartUpdate,
+      this.onCartUpdate.bind(this),
+    );
   }
 
   disconnectedCallback() {
@@ -2471,8 +2658,8 @@ class RecentlyViewed extends HTMLElement {
 
   init() {
     fetch(this.getAttribute('data-url') + this.getQueryString())
-      .then(response => response.text())
-      .then(responseText => {
+      .then((response) => response.text())
+      .then((responseText) => {
         const sectionInnerHTML = new DOMParser()
           .parseFromString(responseText, 'text/html')
           .querySelector('.shopify-section');
@@ -2481,13 +2668,12 @@ class RecentlyViewed extends HTMLElement {
         if (recommendations && recommendations.innerHTML.trim().length) {
           this.innerHTML = recommendations.innerHTML;
           this.dispatchEvent(new CustomEvent('recentlyViewed:loaded'));
-        }
-        else {
+        } else {
           this.closest('.recently-section')?.remove();
           this.dispatchEvent(new CustomEvent('is-empty'));
         }
       })
-      .catch(e => {
+      .catch((e) => {
         console.error(e);
       });
   }
@@ -2502,7 +2688,9 @@ class RecentlyViewed extends HTMLElement {
     if (this.hasAttribute('data-product-id')) {
       items.delete(parseInt(this.getAttribute('data-product-id')));
     }
-    return Array.from(items.values(), (item) => `id:${item}`).slice(0, this.hasAttribute('data-limit') ? parseInt(this.getAttribute('data-limit')) : 4).join(' OR ');
+    return Array.from(items.values(), (item) => `id:${item}`)
+      .slice(0, this.hasAttribute('data-limit') ? parseInt(this.getAttribute('data-limit')) : 4)
+      .join(' OR ');
   }
 }
 customElements.define('recently-viewed', RecentlyViewed);
@@ -2516,8 +2704,8 @@ class ProductRecommendations extends HTMLElement {
 
   init() {
     fetch(this.getAttribute('data-url'))
-      .then(response => response.text())
-      .then(responseText => {
+      .then((response) => response.text())
+      .then((responseText) => {
         const sectionInnerHTML = new DOMParser()
           .parseFromString(responseText, 'text/html')
           .querySelector('.shopify-section');
@@ -2528,14 +2716,13 @@ class ProductRecommendations extends HTMLElement {
         if (recommendations && recommendations.innerHTML.trim().length) {
           this.innerHTML = recommendations.innerHTML;
           this.dispatchEvent(new CustomEvent('recommendations:loaded'));
-        }
-        else {
+        } else {
           this.setAttribute('hidden', '');
           this.closest('.recommendations-section')?.remove();
           this.dispatchEvent(new CustomEvent('is-empty'));
         }
       })
-      .catch(e => {
+      .catch((e) => {
         console.error(e);
       });
   }
@@ -2562,22 +2749,25 @@ class ProductComplementary extends HTMLElement {
   connectedCallback() {
     if (this.innerHTML.trim().length) {
       if (this.classList.contains('flickity')) {
-        this.carousel = new theme.Carousel(this, {
-          prevNextButtons: false,
-          adaptiveHeight: true,
-          pageDots: false,
-          contain: true,
-          cellAlign: 'center',
-          rightToLeft: theme.config.rtl,
-        }, {
-          previous: this.prevButton,
-          next: this.nextButton
-        });
+        this.carousel = new theme.Carousel(
+          this,
+          {
+            prevNextButtons: false,
+            adaptiveHeight: true,
+            pageDots: false,
+            contain: true,
+            cellAlign: 'center',
+            rightToLeft: theme.config.rtl,
+          },
+          {
+            previous: this.prevButton,
+            next: this.nextButton,
+          },
+        );
 
         this.carousel.load();
       }
-    }
-    else {
+    } else {
       this.container.hidden = true;
     }
   }
@@ -2613,24 +2803,40 @@ class MediaElement extends HTMLElement {
   }
 
   setupParallax() {
-    const [scale, translate] = [1 + this.parallax, this.parallax * 100 / (1 + this.parallax)];
+    const [scale, translate] = [1 + this.parallax, (this.parallax * 100) / (1 + this.parallax)];
 
     if (this.direction === 'vertical') {
       Motion.scroll(
-        Motion.animate(this.media, { transform: [`scale(${scale}) translateY(0)`, `scale(${scale}) translateY(${translate}%)`], transformOrigin: ['bottom', 'bottom'] }, { easing: 'linear' }),
-        { target: this, offset: ['start end', 'end start'] }
+        Motion.animate(
+          this.media,
+          {
+            transform: [`scale(${scale}) translateY(0)`, `scale(${scale}) translateY(${translate}%)`],
+            transformOrigin: ['bottom', 'bottom'],
+          },
+          { easing: 'linear' },
+        ),
+        { target: this, offset: ['start end', 'end start'] },
       );
-    }
-    else if (this.direction === 'horizontal') {
+    } else if (this.direction === 'horizontal') {
       Motion.scroll(
-        Motion.animate(this.media, { transform: [`scale(${scale}) translateX(0)`, `scale(${scale}) translateX(${translate}%)`], transformOrigin: ['right', 'right'] }, { easing: 'linear' }),
-        { target: this, offset: ['start end', 'end start'] }
+        Motion.animate(
+          this.media,
+          {
+            transform: [`scale(${scale}) translateX(0)`, `scale(${scale}) translateX(${translate}%)`],
+            transformOrigin: ['right', 'right'],
+          },
+          { easing: 'linear' },
+        ),
+        { target: this, offset: ['start end', 'end start'] },
       );
-    }
-    else {
+    } else {
       Motion.scroll(
-        Motion.animate(this.media, { transform: [`scale(1)`, `scale(${scale})`], transformOrigin: ['center', 'center'] }, { easing: 'linear' }),
-        { target: this, offset: ['start end', 'end start'] }
+        Motion.animate(
+          this.media,
+          { transform: [`scale(1)`, `scale(${scale})`], transformOrigin: ['center', 'center'] },
+          { easing: 'linear' },
+        ),
+        { target: this, offset: ['start end', 'end start'] },
       );
     }
   }
@@ -2645,14 +2851,18 @@ class SplitWords extends HTMLElement {
   connectedCallback() {
     if (theme.config.motionReduced) return;
     if (!document.body.hasAttribute('data-title-animation')) return;
-    
+
     const splitting = Splitting({ target: this, by: 'words' });
 
     splitting[0].words.forEach((item, index) => {
       const wrapper = document.createElement('animate-element');
       wrapper.className = 'block';
       wrapper.setAttribute('data-animate', this.getAttribute('data-animate'));
-      wrapper.setAttribute('data-animate-delay', (this.hasAttribute('data-animate-delay') ? parseInt(this.getAttribute('data-animate-delay')) : 0) + (index * 30));
+      wrapper.setAttribute(
+        'data-animate-delay',
+        (this.hasAttribute('data-animate-delay') ? parseInt(this.getAttribute('data-animate-delay')) : 0) +
+          index * 30,
+      );
 
       for (const itemContent of item.childNodes) {
         wrapper.appendChild(itemContent);
@@ -2685,8 +2895,7 @@ class MarqueeElement extends HTMLElement {
 
     if (!theme.config.isTouch || Shopify.designMode) {
       Motion.inView(this, this.init.bind(this), { margin: '200px 0px 200px 0px' });
-    }
-    else {
+    } else {
       new theme.initWhenVisible(this.init.bind(this));
     }
   }
@@ -2700,7 +2909,9 @@ class MarqueeElement extends HTMLElement {
   }
 
   get maximum() {
-    return this.hasAttribute('data-maximum') ? parseInt(this.getAttribute('data-maximum')) : Math.ceil(this.parentWidth / this.childElementWidth) + 2;
+    return this.hasAttribute('data-maximum')
+      ? parseInt(this.getAttribute('data-maximum'))
+      : Math.ceil(this.parentWidth / this.childElementWidth) + 2;
   }
 
   get direction() {
@@ -2708,7 +2919,9 @@ class MarqueeElement extends HTMLElement {
   }
 
   get parallax() {
-    return !theme.config.isTouch && this.hasAttribute('data-parallax') ? parseFloat(this.getAttribute('data-parallax')) : false;
+    return !theme.config.isTouch && this.hasAttribute('data-parallax')
+      ? parseFloat(this.getAttribute('data-parallax'))
+      : false;
   }
 
   get parentWidth() {
@@ -2733,11 +2946,14 @@ class MarqueeElement extends HTMLElement {
         this.clone.querySelectorAll('.media').forEach((media) => media.classList.remove('loading'));
       }
 
-      this.style.setProperty('--duration', `${(33 - this.speed) * Math.min(2.5, Math.ceil(this.childElementWidth / this.parentWidth))}s`);
+      this.style.setProperty(
+        '--duration',
+        `${(33 - this.speed) * Math.min(2.5, Math.ceil(this.childElementWidth / this.parentWidth))}s`,
+      );
     }
 
     if (this.parallax) {
-      let translate = this.parallax * 100 / (1 + this.parallax);
+      let translate = (this.parallax * 100) / (1 + this.parallax);
       if (this.direction === 'right') {
         translate = translate * -1;
       }
@@ -2746,22 +2962,27 @@ class MarqueeElement extends HTMLElement {
       }
 
       Motion.scroll(
-        Motion.animate(this, { transform: [`translateX(${translate}%)`, `translateX(0)`] }, { easing: 'linear' }),
-        { target: this, offset: ['start end', 'end start'] }
+        Motion.animate(
+          this,
+          { transform: [`translateX(${translate}%)`, `translateX(0)`] },
+          { easing: 'linear' },
+        ),
+        { target: this, offset: ['start end', 'end start'] },
       );
-    }
-    else {
+    } else {
       // pause when out of view
-      const observer = new IntersectionObserver((entries, _observer) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            this.classList.remove('paused');
-          }
-          else {
-            this.classList.add('paused');
-          }
-        });
-      }, { rootMargin: '0px 0px 50px 0px' });
+      const observer = new IntersectionObserver(
+        (entries, _observer) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              this.classList.remove('paused');
+            } else {
+              this.classList.add('paused');
+            }
+          });
+        },
+        { rootMargin: '0px 0px 50px 0px' },
+      );
       observer.observe(this);
     }
   }
@@ -2823,21 +3044,28 @@ class ScrolledImages extends HTMLElement {
 
   setupParallax() {
     Array.from(this.querySelectorAll('.scrolled-images__row')).forEach((element, index) => {
-      let translate = -1 * this.parallax * 100 / (1 + this.parallax);
+      let translate = (-1 * this.parallax * 100) / (1 + this.parallax);
       if (theme.config.rtl) {
         translate = translate * -1;
       }
 
       if (index % 2 === 0) {
         Motion.scroll(
-          Motion.animate(element, { transform: [`translateX(${translate}%)`, 'translateX(0)'] }, { easing: 'linear' }),
-          { target: this, offset: Motion.ScrollOffset.Any }
+          Motion.animate(
+            element,
+            { transform: [`translateX(${translate}%)`, 'translateX(0)'] },
+            { easing: 'linear' },
+          ),
+          { target: this, offset: Motion.ScrollOffset.Any },
         );
-      }
-      else {
+      } else {
         Motion.scroll(
-          Motion.animate(element, { transform: ['translateX(0)', `translateX(${translate}%)`] }, { easing: 'linear' }),
-          { target: this, offset: Motion.ScrollOffset.Any }
+          Motion.animate(
+            element,
+            { transform: ['translateX(0)', `translateX(${translate}%)`] },
+            { easing: 'linear' },
+          ),
+          { target: this, offset: Motion.ScrollOffset.Any },
         );
       }
     });
@@ -2854,12 +3082,12 @@ class DropdownElement extends HTMLElement {
     super();
 
     this.classes = {
-      bodyClass: 'has-dropdown'
+      bodyClass: 'has-dropdown',
     };
 
     this.events = {
       afterHide: 'dropdown:afterHide',
-      afterShow: 'dropdown:afterShow'
+      afterShow: 'dropdown:afterShow',
     };
 
     this.detectHoverListener = this.detectHover.bind(this);
@@ -2875,7 +3103,7 @@ class DropdownElement extends HTMLElement {
   }
 
   static get observedAttributes() {
-    return ["id", 'open'];
+    return ['id', 'open'];
   }
 
   get open() {
@@ -2893,7 +3121,9 @@ class DropdownElement extends HTMLElement {
   attributeChangedCallback(name, oldValue, newValue) {
     switch (name) {
       case 'open':
-        this.controls.forEach((button) => button.setAttribute('aria-expanded', newValue === null ? 'false' : 'true'));
+        this.controls.forEach((button) =>
+          button.setAttribute('aria-expanded', newValue === null ? 'false' : 'true'),
+        );
         break;
     }
   }
@@ -2901,7 +3131,7 @@ class DropdownElement extends HTMLElement {
   show() {
     document.body.classList.add(this.classes.bodyClass);
     this.setAttribute('open', '');
-    
+
     document.addEventListener('click', this.detectClickOutsideListener);
     document.addEventListener('keydown', this.detectEscKeyboardListener);
     document.addEventListener('focusout', this.detectFocusOutListener);
@@ -2930,13 +3160,29 @@ class DropdownElement extends HTMLElement {
   }
 
   afterShow() {
-    Motion.animate(this, { opacity: [0, 1], visibility: 'visible' }, { duration: theme.config.motionReduced ? 0 : 0.6, easing: [.7, 0, .2, 1] });
-    Motion.animate(this.container, { transform: ['translateY(-105%)', 'translateY(0)'] }, { duration: theme.config.motionReduced ? 0 : 0.6, easing: [.7, 0, .2, 1] });
+    Motion.animate(
+      this,
+      { opacity: [0, 1], visibility: 'visible' },
+      { duration: theme.config.motionReduced ? 0 : 0.6, easing: [0.7, 0, 0.2, 1] },
+    );
+    Motion.animate(
+      this.container,
+      { transform: ['translateY(-105%)', 'translateY(0)'] },
+      { duration: theme.config.motionReduced ? 0 : 0.6, easing: [0.7, 0, 0.2, 1] },
+    );
   }
 
   afterHide() {
-    Motion.animate(this, { opacity: 0, visibility: 'hidden' }, { duration: theme.config.motionReduced ? 0 : 0.3, easing: [.7, 0, .2, 1] });
-    Motion.animate(this.container, { transform: 'translateY(-105%)' }, { duration: theme.config.motionReduced ? 0 : 0.6, easing: [.7, 0, .2, 1] });
+    Motion.animate(
+      this,
+      { opacity: 0, visibility: 'hidden' },
+      { duration: theme.config.motionReduced ? 0 : 0.3, easing: [0.7, 0, 0.2, 1] },
+    );
+    Motion.animate(
+      this.container,
+      { transform: 'translateY(-105%)' },
+      { duration: theme.config.motionReduced ? 0 : 0.6, easing: [0.7, 0, 0.2, 1] },
+    );
   }
 
   detectClickOutside(event) {
@@ -2962,8 +3208,7 @@ class DropdownElement extends HTMLElement {
 
     if (event.type === 'mouseenter') {
       this.show();
-    }
-    else {
+    } else {
       this.hide();
     }
   }
@@ -2976,11 +3221,19 @@ class DropdownLocalization extends DropdownElement {
   }
 
   afterShow() {
-    Motion.animate(this, { opacity: [0, 1], visibility: 'visible' }, { duration: theme.config.motionReduced ? 0 : 0.6, easing: [.7, 0, .2, 1] });
+    Motion.animate(
+      this,
+      { opacity: [0, 1], visibility: 'visible' },
+      { duration: theme.config.motionReduced ? 0 : 0.6, easing: [0.7, 0, 0.2, 1] },
+    );
   }
 
   afterHide() {
-    Motion.animate(this, { opacity: 0, visibility: 'hidden' }, { duration: theme.config.motionReduced ? 0 : 0.3, easing: [.7, 0, .2, 1] });
+    Motion.animate(
+      this,
+      { opacity: 0, visibility: 'hidden' },
+      { duration: theme.config.motionReduced ? 0 : 0.3, easing: [0.7, 0, 0.2, 1] },
+    );
   }
 }
 customElements.define('dropdown-localization', DropdownLocalization);
@@ -2991,12 +3244,12 @@ class DetailsDropdown extends HTMLDetailsElement {
     super();
 
     this.classes = {
-      bodyClass: 'has-dropdown-menu'
+      bodyClass: 'has-dropdown-menu',
     };
 
     this.events = {
       afterHide: 'menu:afterHide',
-      afterShow: 'menu:afterShow'
+      afterShow: 'menu:afterShow',
     };
 
     this._open = this.hasAttribute('open');
@@ -3018,8 +3271,7 @@ class DetailsDropdown extends HTMLDetailsElement {
 
       if (this.isConnected) {
         this.transition(value);
-      }
-      else {
+      } else {
         value ? this.setAttribute('open', '') : this.removeAttribute('open');
       }
     }
@@ -3046,16 +3298,22 @@ class DetailsDropdown extends HTMLDetailsElement {
   }
 
   get controlledElement() {
-    return this.hasAttribute('aria-controls') ? document.getElementById(this.getAttribute('aria-controls')) : null;
+    return this.hasAttribute('aria-controls')
+      ? document.getElementById(this.getAttribute('aria-controls'))
+      : null;
   }
 
   onSummaryClicked(event) {
     event.preventDefault();
 
-    if (!theme.config.isTouch && this.trigger === 'hover' && this.summaryElement.hasAttribute('data-link') && this.summaryElement.getAttribute('data-link').length > 0) {
+    if (
+      !theme.config.isTouch &&
+      this.trigger === 'hover' &&
+      this.summaryElement.hasAttribute('data-link') &&
+      this.summaryElement.getAttribute('data-link').length > 0
+    ) {
       window.location.href = this.summaryElement.getAttribute('data-link');
-    }
-    else {
+    } else {
       this.open = !this.open;
     }
   }
@@ -3064,7 +3322,7 @@ class DetailsDropdown extends HTMLDetailsElement {
     if (value) {
       lockDropdownCount.set(DetailsDropdown, lockDropdownCount.get(DetailsDropdown) + 1);
       document.body.classList.add(this.classes.bodyClass);
-      
+
       this.setAttribute('open', '');
       this.summaryElement.setAttribute('open', '');
       if (theme.config.motionReduced) {
@@ -3079,11 +3337,10 @@ class DetailsDropdown extends HTMLDetailsElement {
       this.shouldReverse();
 
       return theme.utils.waitForEvent(this, this.events.afterShow);
-    }
-    else {
+    } else {
       lockDropdownCount.set(DetailsDropdown, lockDropdownCount.get(DetailsDropdown) - 1);
       document.body.classList.toggle(this.classes.bodyClass, lockDropdownCount.get(DetailsDropdown) > 0);
-      
+
       this.summaryElement.removeAttribute('open');
       this.contentElement.removeAttribute('open');
       document.removeEventListener('click', this.detectClickOutsideListener);
@@ -3097,15 +3354,35 @@ class DetailsDropdown extends HTMLDetailsElement {
   }
 
   async transitionIn() {
-    Motion.animate(this.contentElement, { opacity: [0, 1], visibility: 'visible' }, { duration: theme.config.motionReduced ? 0 : 0.6, easing: [.7, 0, .2, 1], delay: theme.config.motionReduced ? 0 : 0.2 });
+    Motion.animate(
+      this.contentElement,
+      { opacity: [0, 1], visibility: 'visible' },
+      {
+        duration: theme.config.motionReduced ? 0 : 0.6,
+        easing: [0.7, 0, 0.2, 1],
+        delay: theme.config.motionReduced ? 0 : 0.2,
+      },
+    );
     const translateY = this.level === 'top' ? '-105%' : '2rem';
-    return Motion.animate(this.contentElement.firstElementChild, { transform: [`translateY(${translateY})`, 'translateY(0)'] }, { duration: theme.config.motionReduced ? 0 : 0.6, easing: [.7, 0, .2, 1] }).finished;
+    return Motion.animate(
+      this.contentElement.firstElementChild,
+      { transform: [`translateY(${translateY})`, 'translateY(0)'] },
+      { duration: theme.config.motionReduced ? 0 : 0.6, easing: [0.7, 0, 0.2, 1] },
+    ).finished;
   }
 
   async transitionOut() {
-    Motion.animate(this.contentElement, { opacity: 0, visibility: 'hidden' }, { duration: theme.config.motionReduced ? 0 : 0.3, easing: [.7, 0, .2, 1] });
+    Motion.animate(
+      this.contentElement,
+      { opacity: 0, visibility: 'hidden' },
+      { duration: theme.config.motionReduced ? 0 : 0.3, easing: [0.7, 0, 0.2, 1] },
+    );
     const translateY = this.level === 'top' ? '-105%' : '2rem';
-    return Motion.animate(this.contentElement.firstElementChild, { transform: `translateY(${translateY})` }, { duration: theme.config.motionReduced ? 0 : 0.6, easing: [.7, 0, .2, 1] }).finished;
+    return Motion.animate(
+      this.contentElement.firstElementChild,
+      { transform: `translateY(${translateY})` },
+      { duration: theme.config.motionReduced ? 0 : 0.6, easing: [0.7, 0, 0.2, 1] },
+    ).finished;
   }
 
   detectClickOutside(event) {
@@ -3134,8 +3411,7 @@ class DetailsDropdown extends HTMLDetailsElement {
 
     if (event.type === 'mouseenter') {
       this.open = true;
-    }
-    else {
+    } else {
       this.open = false;
     }
   }
@@ -3155,24 +3431,35 @@ class DetailsMega extends DetailsDropdown {
     super();
 
     if (Shopify.designMode) {
-      this.addEventListener('shopify:block:select', () => this.open = true);
-      this.addEventListener('shopify:block:deselect', () => this.open = false);
+      this.addEventListener('shopify:block:select', () => (this.open = true));
+      this.addEventListener('shopify:block:deselect', () => (this.open = false));
     }
   }
 
   async transitionIn() {
     this.contentElement.querySelector('tabs-element')?.unload();
-    setTimeout(() => {
-      this.contentElement.querySelector('tabs-element')?.load();
-    }, theme.config.motionReduced ? 0 : 450);
+    setTimeout(
+      () => {
+        this.contentElement.querySelector('tabs-element')?.load();
+      },
+      theme.config.motionReduced ? 0 : 450,
+    );
 
     document.body.classList.add('with-mega');
-    return Motion.animate(this.contentElement.firstElementChild, { visibility: 'visible', transform: ['translateY(-105%)', 'translateY(0)'] }, { duration: theme.config.motionReduced ? 0 : 0.6, easing: [.7, 0, .2, 1] }).finished;
+    return Motion.animate(
+      this.contentElement.firstElementChild,
+      { visibility: 'visible', transform: ['translateY(-105%)', 'translateY(0)'] },
+      { duration: theme.config.motionReduced ? 0 : 0.6, easing: [0.7, 0, 0.2, 1] },
+    ).finished;
   }
 
   async transitionOut() {
     document.body.classList.remove('with-mega');
-    return Motion.animate(this.contentElement.firstElementChild, { visibility: 'hidden', transform: 'translateY(-105%)' }, { duration: theme.config.motionReduced ? 0 : 0.6, easing: [.7, 0, .2, 1] }).finished;
+    return Motion.animate(
+      this.contentElement.firstElementChild,
+      { visibility: 'hidden', transform: 'translateY(-105%)' },
+      { duration: theme.config.motionReduced ? 0 : 0.6, easing: [0.7, 0, 0.2, 1] },
+    ).finished;
   }
 }
 customElements.define('details-mega', DetailsMega, { extends: 'details' });
@@ -3185,7 +3472,7 @@ class LocalizationListbox extends HTMLFormElement {
   }
 
   get items() {
-    return this._items = this._items || Array.from(this.querySelectorAll('a'));
+    return (this._items = this._items || Array.from(this.querySelectorAll('a')));
   }
 
   get input() {
@@ -3212,8 +3499,7 @@ class LocalizationForm extends HTMLFormElement {
 
     if (!theme.config.isTouch || Shopify.designMode) {
       Motion.inView(this, this.init.bind(this));
-    }
-    else {
+    } else {
       new theme.initWhenVisible(this.init.bind(this));
     }
   }
@@ -3247,12 +3533,14 @@ class APIButton extends HTMLButtonElement {
     if (this.initialized) return;
     this.initialized = true;
 
-    if (document.getElementById(this.sectionRenderingId) === null || document.getElementById(this.sectionRenderingId).hasAttribute('loaded')) return;
+    if (
+      document.getElementById(this.sectionRenderingId) === null ||
+      document.getElementById(this.sectionRenderingId).hasAttribute('loaded')
+    )
+      return;
 
     const url = `${theme.routes.root_url}?section_id=${this.sectionId}`;
-    cachedSectionsRenderingAPI.has(url)
-      ? this.renderSectionFromCache(url)
-      : this.renderSectionFromFetch(url);
+    cachedSectionsRenderingAPI.has(url) ? this.renderSectionFromCache(url) : this.renderSectionFromFetch(url);
 
     this.sectionsRenderingAPIListener = this.afterSectionsRenderingAPI.bind(this);
     document.addEventListener('sectionsRenderingAPI:cached', this.sectionsRenderingAPIListener);
@@ -3268,26 +3556,30 @@ class APIButton extends HTMLButtonElement {
   renderSectionFromFetch(url) {
     cachedSectionsRenderingAPI.set(url, '');
     fetch(url)
-      .then(response => response.text())
-      .then(responseText => {
+      .then((response) => response.text())
+      .then((responseText) => {
         this.updateSectionRendering(responseText);
         cachedSectionsRenderingAPI.set(url, responseText);
 
-        document.dispatchEvent(new CustomEvent('sectionsRenderingAPI:cached', {
-          detail: {
-            url,
-            sectionId: this.sectionId
-          }
-        }));
+        document.dispatchEvent(
+          new CustomEvent('sectionsRenderingAPI:cached', {
+            detail: {
+              url,
+              sectionId: this.sectionId,
+            },
+          }),
+        );
       })
-      .catch(e => {
+      .catch((e) => {
         console.error(e);
       });
   }
 
   updateSectionRendering(responseText) {
     const parsedHTML = new DOMParser().parseFromString(responseText, 'text/html');
-    document.getElementById(this.sectionRenderingId).replaceWith(parsedHTML.getElementById(this.sectionRenderingId));
+    document
+      .getElementById(this.sectionRenderingId)
+      .replaceWith(parsedHTML.getElementById(this.sectionRenderingId));
 
     // remove listener
     document.removeEventListener('sectionsRenderingAPI:cached', this.sectionsRenderingAPIListener);
@@ -3339,7 +3631,7 @@ class StickyElement extends HTMLElement {
 
   get headerHeight() {
     const header = document.querySelector('.header-section header[is="sticky-header"]');
-    return header ? Math.round(header.clientHeight) + 20 : (this.offsetHeight < window.innerHeight ? 20 : 0);
+    return header ? Math.round(header.clientHeight) + 20 : this.offsetHeight < window.innerHeight ? 20 : 0;
   }
 
   get inset() {
@@ -3364,25 +3656,21 @@ class StickyElement extends HTMLElement {
         if (stickyElementTop < this.headerHeight) {
           this.style.insetBlockStart = `${stickyElementTop + this.currPos - window.scrollY}px`;
           this.style.setProperty('--inset', `${stickyElementTop + this.currPos - window.scrollY}px`);
-        }
-        else if (stickyElementTop >= this.headerHeight && stickyElementTop !== this.headerHeight) {
+        } else if (stickyElementTop >= this.headerHeight && stickyElementTop !== this.headerHeight) {
           this.style.insetBlockStart = `${this.headerHeight}px`;
           this.style.setProperty('--inset', `${this.headerHeight}px`);
         }
-      }
-      else {
+      } else {
         // Scroll down
         if (stickyElementTop > this.endScroll) {
           this.style.insetBlockStart = `${stickyElementTop + this.currPos - window.scrollY}px`;
           this.style.setProperty('--inset', `${stickyElementTop + this.currPos - window.scrollY}px`);
-        }
-        else if (stickyElementTop < this.endScroll && stickyElementTop !== this.endScroll) {
+        } else if (stickyElementTop < this.endScroll && stickyElementTop !== this.endScroll) {
           this.style.insetBlockStart = `${this.endScroll}px`;
           this.style.setProperty('--inset', `${this.endScroll}px`);
         }
       }
-    }
-    else {
+    } else {
       this.style.insetBlockStart = `${this.headerHeight}px`;
       this.style.setProperty('--inset', `${this.headerHeight}px`);
     }
@@ -3415,8 +3703,13 @@ class ParallaxElement extends HTMLDivElement {
 
   motion() {
     this.animation = Motion.scroll(
-      Motion.animate(this, { transform: [`translateY(${this.getAttribute('data-start')})`, `translateY(${this.getAttribute('data-stop')})`] }),
-      { target: this, offset: Motion.ScrollOffset.Any }
+      Motion.animate(this, {
+        transform: [
+          `translateY(${this.getAttribute('data-start')})`,
+          `translateY(${this.getAttribute('data-stop')})`,
+        ],
+      }),
+      { target: this, offset: Motion.ScrollOffset.Any },
     );
   }
 
@@ -3449,12 +3742,15 @@ class ParallaxOverlay extends HTMLElement {
 
   load() {
     let options = {};
-    options[this.getAttribute('data-target')] = [this.getAttribute('data-start'), this.getAttribute('data-stop')];
+    options[this.getAttribute('data-target')] = [
+      this.getAttribute('data-start'),
+      this.getAttribute('data-stop'),
+    ];
 
-    this.animation = Motion.scroll(
-      Motion.animate(this, options),
-      { target: this.parentElement, offset: Motion.ScrollOffset.Enter }
-    );
+    this.animation = Motion.scroll(Motion.animate(this, options), {
+      target: this.parentElement,
+      offset: Motion.ScrollOffset.Enter,
+    });
   }
 }
 customElements.define('parallax-overlay', ParallaxOverlay);
@@ -3475,14 +3771,14 @@ class FooterParallax extends ParallaxElement {
   motion() {
     this.animation = Motion.scroll(
       Motion.animate(this, { transform: ['translateY(-50%)', 'translateY(0)'] }),
-      { target: this, offset: Motion.ScrollOffset.Enter }
+      { target: this, offset: Motion.ScrollOffset.Enter },
     );
   }
 
   refresh() {
     if (theme.config.motionReduced) return;
     if (this.mobileDisabled && (theme.config.isTouch || theme.config.mqlSmall)) return;
-    
+
     setTimeout(() => {
       Motion.animate(this, { transform: 'translateY(0)' }, { duration: 0 });
     });
@@ -3545,7 +3841,7 @@ class CarouselElement extends HTMLElement {
   }
 
   get items() {
-    return this._items = this._items || Array.from(this.children);
+    return (this._items = this._items || Array.from(this.children));
   }
 
   get watchCSS() {
@@ -3571,7 +3867,9 @@ class CarouselElement extends HTMLElement {
       this.carousel.on('change', this.onChange.bind(this));
 
       if (Shopify.designMode) {
-        this.addEventListener('shopify:block:select', (event) => this.carousel.select(this.items.indexOf(event.target)));
+        this.addEventListener('shopify:block:select', (event) =>
+          this.carousel.select(this.items.indexOf(event.target)),
+        );
       }
     }
   }
@@ -3585,7 +3883,7 @@ class CarouselElement extends HTMLElement {
       const { selectedIndex, slides } = this.carousel;
 
       immediate = Math.abs(index - selectedIndex) > 3;
-      
+
       if (index === 0 && selectedIndex === slides.length - 1) {
         immediate = false;
       }
@@ -3622,9 +3920,13 @@ class SecondaryMedia extends HTMLElement {
   constructor() {
     super();
 
-    Motion.inView(this, () => {
-      setTimeout(() => this.init());
-    }, { margin: '200px 0px 200px 0px' });
+    Motion.inView(
+      this,
+      () => {
+        setTimeout(() => this.init());
+      },
+      { margin: '200px 0px 200px 0px' },
+    );
   }
 
   get template() {
@@ -3662,17 +3964,17 @@ class SecondaryMedia extends HTMLElement {
     if (this.mediaCount === 2) {
       return this.carousel.select(1);
     }
-    
+
     const { width } = this.carousel.size;
     const mouseX = event.clientX - this.getBoundingClientRect().left;
-    
+
     if (this.mediaCount === 3) {
       if (mouseX < width / 2) {
         return this.carousel.select(1);
       }
       return this.carousel.select(2);
     }
-    
+
     if (this.mediaCount === 4) {
       if (mouseX < width / 3) {
         return this.carousel.select(1);
@@ -3697,7 +3999,7 @@ class MotionList extends HTMLElement {
     if (theme.config.motionReduced || this.hasAttribute('motion-reduced')) return;
 
     if (this.hasAttribute('initialized')) return;
-    
+
     this.unload();
     Motion.inView(this, this.load.bind(this));
   }
@@ -3715,11 +4017,25 @@ class MotionList extends HTMLElement {
   }
 
   load() {
-    Motion.animate(this.items, { y: [50, 0], opacity: [0, 1], visibility: ['hidden', 'visible'] }, { duration: theme.config.motionReduced ? 0 : 0.5, delay: theme.config.motionReduced ? 0 : Motion.stagger(0.1) });
+    Motion.animate(
+      this.items,
+      { y: [50, 0], opacity: [0, 1], visibility: ['hidden', 'visible'] },
+      {
+        duration: theme.config.motionReduced ? 0 : 0.5,
+        delay: theme.config.motionReduced ? 0 : Motion.stagger(0.1),
+      },
+    );
   }
 
   reload() {
-    Motion.animate(this.itemsToShow, { y: [50, 0], opacity: [0, 1], visibility: ['hidden', 'visible'] }, { duration: theme.config.motionReduced ? 0 : 0.5, delay: theme.config.motionReduced ? 0 : Motion.stagger(0.1) });
+    Motion.animate(
+      this.itemsToShow,
+      { y: [50, 0], opacity: [0, 1], visibility: ['hidden', 'visible'] },
+      {
+        duration: theme.config.motionReduced ? 0 : 0.5,
+        delay: theme.config.motionReduced ? 0 : Motion.stagger(0.1),
+      },
+    );
   }
 }
 customElements.define('motion-list', MotionList);
@@ -3759,7 +4075,9 @@ class MenuToggle extends MagnetButton {
   }
 
   get controlledElement() {
-    return this.hasAttribute('aria-controls') ? document.getElementById(this.getAttribute('aria-controls')) : null;
+    return this.hasAttribute('aria-controls')
+      ? document.getElementById(this.getAttribute('aria-controls'))
+      : null;
   }
 
   get expanded() {
@@ -3812,7 +4130,9 @@ class CustomSelect extends HTMLSelectElement {
   }
 
   onChange() {
-    this.value !== '' || this.selectedIndex === -1 ? this.setAttribute('selected', '') : this.removeAttribute('selected');
+    this.value !== '' || this.selectedIndex === -1
+      ? this.setAttribute('selected', '')
+      : this.removeAttribute('selected');
   }
 }
 customElements.define('custom-select', CustomSelect, { extends: 'select' });
@@ -3830,7 +4150,6 @@ class GMap extends HTMLElement {
     // Global function called by Google on auth errors.
     // Show an auto error message on all map instances.
     window.gm_authFailure = () => {
-
       // Show errors only to merchant in the editor.
       if (Shopify.designMode) {
         window.mapError(theme.strings.authError);
@@ -3851,7 +4170,7 @@ class GMap extends HTMLElement {
       });
     };
 
-    window.gmNoop = () => { };
+    window.gmNoop = () => {};
   }
 
   prepMapApi() {
@@ -3882,7 +4201,6 @@ class GMap extends HTMLElement {
     const geocoder = new google.maps.Geocoder();
     geocoder.geocode({ address: this.getAttribute('data-map-address') }, (results, status) => {
       if (status !== google.maps.GeocoderStatus.OK) {
-
         // Show errors only to merchant in the editor.
         if (Shopify.designMode) {
           let errorMessage;
@@ -3903,8 +4221,7 @@ class GMap extends HTMLElement {
           }
           window.mapError(errorMessage, this);
         }
-      }
-      else {
+      } else {
         const mapOptions = {
           zoom: parseInt(this.getAttribute('data-zoom')),
           center: results[0].geometry.location,
@@ -3912,29 +4229,32 @@ class GMap extends HTMLElement {
           clickableIcons: false,
           scrollwheel: false,
           disableDoubleClickZoom: true,
-          disableDefaultUI: true
+          disableDefaultUI: true,
         };
 
-        const map = new google.maps.Map(this, mapOptions), center = map.getCenter();
+        const map = new google.maps.Map(this, mapOptions),
+          center = map.getCenter();
 
         map.setCenter(center);
 
         const icon = {
-          path: "M22.6746 0C10.2174 0 0 8.79169 0 21.5118C0 31.2116 4.33864 38.333 9.26606 42.998C11.7232 45.3243 14.3387 47.0534 16.6674 48.2077C18.9384 49.3333 21.1148 50 22.6746 50C24.2345 50 26.4108 49.3333 28.6818 48.2077C31.0105 47.0534 33.626 45.3243 36.0832 42.998C41.0106 38.333 45.3492 31.2116 45.3492 21.5118C45.3492 8.79169 35.1318 0 22.6746 0ZM29.6514 22.6746C29.6514 26.5278 26.5278 29.6514 22.6746 29.6514C18.8214 29.6514 15.6978 26.5278 15.6978 22.6746C15.6978 18.8214 18.8214 15.6978 22.6746 15.6978C26.5278 15.6978 29.6514 18.8214 29.6514 22.6746Z",
+          path: 'M22.6746 0C10.2174 0 0 8.79169 0 21.5118C0 31.2116 4.33864 38.333 9.26606 42.998C11.7232 45.3243 14.3387 47.0534 16.6674 48.2077C18.9384 49.3333 21.1148 50 22.6746 50C24.2345 50 26.4108 49.3333 28.6818 48.2077C31.0105 47.0534 33.626 45.3243 36.0832 42.998C41.0106 38.333 45.3492 31.2116 45.3492 21.5118C45.3492 8.79169 35.1318 0 22.6746 0ZM29.6514 22.6746C29.6514 26.5278 26.5278 29.6514 22.6746 29.6514C18.8214 29.6514 15.6978 26.5278 15.6978 22.6746C15.6978 18.8214 18.8214 15.6978 22.6746 15.6978C26.5278 15.6978 29.6514 18.8214 29.6514 22.6746Z',
           fillColor: this.getAttribute('data-marker-color'),
           fillOpacity: 1,
           anchor: new google.maps.Point(15, 55),
           strokeWeight: 0,
-          scale: 0.7
+          scale: 0.7,
         };
 
         new google.maps.Marker({
           map: map,
           position: map.getCenter(),
-          icon: icon
+          icon: icon,
         });
 
-        const styledMapType = new google.maps.StyledMapType(JSON.parse(this.parentNode.querySelector('[data-gmap-style]').innerHTML));
+        const styledMapType = new google.maps.StyledMapType(
+          JSON.parse(this.parentNode.querySelector('[data-gmap-style]').innerHTML),
+        );
 
         map.mapTypes.set('styled_map', styledMapType);
         map.setMapTypeId('styled_map');
@@ -3949,10 +4269,15 @@ class GMapLocations extends HTMLUListElement {
     super();
 
     this.selectedIndex = this.selectedIndex;
-    this.buttons.forEach((button, index) => button.addEventListener('click', () => this.selectedIndex = index));
+    this.buttons.forEach((button, index) =>
+      button.addEventListener('click', () => (this.selectedIndex = index)),
+    );
 
     if (Shopify.designMode) {
-      this.addEventListener('shopify:block:select', (event) => this.selectedIndex = this.buttons.indexOf(event.target));
+      this.addEventListener(
+        'shopify:block:select',
+        (event) => (this.selectedIndex = this.buttons.indexOf(event.target)),
+      );
     }
   }
 
@@ -3969,17 +4294,25 @@ class GMapLocations extends HTMLUListElement {
   }
 
   get buttons() {
-    return this._buttons = this._buttons || Array.from(this.hasAttribute('selector') ? this.querySelectorAll(this.getAttribute('selector')) : this.children);
+    return (this._buttons =
+      this._buttons ||
+      Array.from(
+        this.hasAttribute('selector') ? this.querySelectorAll(this.getAttribute('selector')) : this.children,
+      ));
   }
 
   get controlledElement() {
-    return this.hasAttribute('aria-controls') ? document.getElementById(this.getAttribute('aria-controls')) : null;
+    return this.hasAttribute('aria-controls')
+      ? document.getElementById(this.getAttribute('aria-controls'))
+      : null;
   }
 
   attributeChangedCallback(name, oldValue, newValue) {
     this.buttons.forEach((button, index) => {
       button.classList.toggle('active', index === parseInt(newValue));
-      button.querySelector('[data-map-button]')?.classList.toggle('button--secondary', index !== parseInt(newValue));
+      button
+        .querySelector('[data-map-button]')
+        ?.classList.toggle('button--secondary', index !== parseInt(newValue));
     });
 
     if (name === 'selected-index' && oldValue !== null && oldValue !== newValue) {
@@ -4001,7 +4334,9 @@ class PreviousButton extends HoverButton {
   }
 
   get controlledElement() {
-    return this.hasAttribute('aria-controls') ? document.getElementById(this.getAttribute('aria-controls')) : null;
+    return this.hasAttribute('aria-controls')
+      ? document.getElementById(this.getAttribute('aria-controls'))
+      : null;
   }
 
   load() {
@@ -4022,13 +4357,15 @@ class PreviousButton extends HoverButton {
   }
 
   onClick() {
-    (this.controlledElement ?? this).dispatchEvent(new CustomEvent('slider:previous', { bubbles: true, cancelable: true }));
+    (this.controlledElement ?? this).dispatchEvent(
+      new CustomEvent('slider:previous', { bubbles: true, cancelable: true }),
+    );
   }
 
   updateStatus(event) {
     switch (event.detail.status) {
       case 'hidden':
-          this.hidden = true;
+        this.hidden = true;
         break;
 
       case 'disabled':
@@ -4051,7 +4388,9 @@ class NextButton extends HoverButton {
   }
 
   get controlledElement() {
-    return this.hasAttribute('aria-controls') ? document.getElementById(this.getAttribute('aria-controls')) : null;
+    return this.hasAttribute('aria-controls')
+      ? document.getElementById(this.getAttribute('aria-controls'))
+      : null;
   }
 
   load() {
@@ -4072,13 +4411,15 @@ class NextButton extends HoverButton {
   }
 
   onClick() {
-    (this.controlledElement ?? this).dispatchEvent(new CustomEvent('slider:next', { bubbles: true, cancelable: true }));
+    (this.controlledElement ?? this).dispatchEvent(
+      new CustomEvent('slider:next', { bubbles: true, cancelable: true }),
+    );
   }
 
   updateStatus(event) {
     switch (event.detail.status) {
       case 'hidden':
-          this.hidden = true;
+        this.hidden = true;
         break;
 
       case 'disabled':
@@ -4105,16 +4446,22 @@ class SliderElement extends HTMLElement {
   }
 
   get items() {
-    return this._items = this._items || Array.from(this.hasAttribute('selector') ? this.querySelectorAll(this.getAttribute('selector')) : this.children);
+    return (this._items =
+      this._items ||
+      Array.from(
+        this.hasAttribute('selector') ? this.querySelectorAll(this.getAttribute('selector')) : this.children,
+      ));
   }
 
   get itemsToShow() {
-    return Array.from(this.items).filter(element => element.clientWidth > 0);
+    return Array.from(this.items).filter((element) => element.clientWidth > 0);
   }
 
   get itemOffset() {
     if (theme.config.rtl) {
-      return this.itemsToShow.length > 1 ? this.itemsToShow[0].offsetLeft - this.itemsToShow[1].offsetLeft : 0;
+      return this.itemsToShow.length > 1
+        ? this.itemsToShow[0].offsetLeft - this.itemsToShow[1].offsetLeft
+        : 0;
     }
 
     return this.itemsToShow.length > 1 ? this.itemsToShow[1].offsetLeft - this.itemsToShow[0].offsetLeft : 0;
@@ -4136,9 +4483,11 @@ class SliderElement extends HTMLElement {
   }
 
   reset() {
-    this._items = Array.from(this.hasAttribute('selector') ? this.querySelectorAll(this.getAttribute('selector')) : this.children);
+    this._items = Array.from(
+      this.hasAttribute('selector') ? this.querySelectorAll(this.getAttribute('selector')) : this.children,
+    );
   }
-  
+
   init() {
     this.hasPendingOnScroll = false;
     this.currentPage = 1;
@@ -4150,7 +4499,9 @@ class SliderElement extends HTMLElement {
     this.addEventListener('slider:next', this.next);
 
     if (Shopify.designMode) {
-      this.addEventListener('shopify:block:select', (event) => event.target.scrollIntoView({behavior: 'smooth'}));
+      this.addEventListener('shopify:block:select', (event) =>
+        event.target.scrollIntoView({ behavior: 'smooth' }),
+      );
     }
   }
 
@@ -4165,7 +4516,8 @@ class SliderElement extends HTMLElement {
   }
 
   select(selectedIndex, immediate = false) {
-    this.scrollPosition = this.scrollLeft - (this.currentPage - selectedIndex) * this.itemOffset * (theme.config.rtl ? -1 : 1);
+    this.scrollPosition =
+      this.scrollLeft - (this.currentPage - selectedIndex) * this.itemOffset * (theme.config.rtl ? -1 : 1);
     this.scrollToPosition(this.scrollPosition, immediate);
   }
 
@@ -4212,31 +4564,37 @@ class SliderElement extends HTMLElement {
     let nextDisabled = this.currentPage === this.itemsToShow.length;
 
     if (this.perPage > 1) {
-      previousDisabled = previousDisabled || this.itemsToShow.length > 0 && this.isVisible(this.itemsToShow[0]) && this.scrollLeft === 0;
-      nextDisabled = nextDisabled || this.itemsToShow.length > 0 && this.isVisible(this.itemsToShow[this.itemsToShow.length - 1]);
+      previousDisabled =
+        previousDisabled ||
+        (this.itemsToShow.length > 0 && this.isVisible(this.itemsToShow[0]) && this.scrollLeft === 0);
+      nextDisabled =
+        nextDisabled ||
+        (this.itemsToShow.length > 0 && this.isVisible(this.itemsToShow[this.itemsToShow.length - 1]));
     }
 
     this.dispatchEvent(
       new CustomEvent('slider:previousStatus', {
         bubbles: true,
         detail: {
-          status: previousDisabled ? (nextDisabled ? 'hidden' : 'disabled') : 'visible'
+          status: previousDisabled ? (nextDisabled ? 'hidden' : 'disabled') : 'visible',
         },
-      })
+      }),
     );
     this.dispatchEvent(
       new CustomEvent('slider:nextStatus', {
         bubbles: true,
         detail: {
-          status: nextDisabled ? (previousDisabled ? 'hidden' : 'disabled') : 'visible'
+          status: nextDisabled ? (previousDisabled ? 'hidden' : 'disabled') : 'visible',
         },
-      })
+      }),
     );
   }
 
   isVisible(element, offset = 0) {
     const lastVisibleSlide = this.clientWidth + this.scrollLeft - offset;
-    return element.offsetLeft + element.clientWidth <= lastVisibleSlide && element.offsetLeft >= this.scrollLeft;
+    return (
+      element.offsetLeft + element.clientWidth <= lastVisibleSlide && element.offsetLeft >= this.scrollLeft
+    );
 
     /*
     const lastVisibleSlide = this.clientWidth + this.scrollLeft - offset;
@@ -4250,7 +4608,7 @@ class SliderElement extends HTMLElement {
 
     this.scrollTo({
       left: position,
-      behavior: immediate ? 'instant' : theme.config.motionReduced ? 'auto' : 'smooth'
+      behavior: immediate ? 'instant' : theme.config.motionReduced ? 'auto' : 'smooth',
     });
   }
 
@@ -4261,7 +4619,7 @@ class SliderElement extends HTMLElement {
           currentPage: this.currentPage,
           currentElement: this.itemsToShow[this.currentPage - 1],
         },
-      })
+      }),
     );
   }
 }
@@ -4275,15 +4633,17 @@ class SliderDots extends HTMLElement {
   }
 
   get controlledElement() {
-    return this.hasAttribute('aria-controls') ? document.getElementById(this.getAttribute('aria-controls')) : null;
+    return this.hasAttribute('aria-controls')
+      ? document.getElementById(this.getAttribute('aria-controls'))
+      : null;
   }
 
   get items() {
-    return this._items = this._items || Array.from(this.children);
+    return (this._items = this._items || Array.from(this.children));
   }
 
   get itemsToShow() {
-    return Array.from(this.items).filter(element => element.clientWidth > 0);
+    return Array.from(this.items).filter((element) => element.clientWidth > 0);
   }
 
   init() {
@@ -4307,17 +4667,28 @@ class SliderDots extends HTMLElement {
     this.transitionTo(parseInt(event.detail.currentPage) - 1);
 
     this.itemsToShow.forEach((item) => {
-      item.setAttribute('aria-current', parseInt(item.getAttribute('data-index')) === parseInt(event.detail.currentPage) ? 'true' : 'false');
+      item.setAttribute(
+        'aria-current',
+        parseInt(item.getAttribute('data-index')) === parseInt(event.detail.currentPage) ? 'true' : 'false',
+      );
     });
   }
 
   transitionTo(selectedIndex, immediate = false) {
     if (this.itemsToShow[selectedIndex]) {
-      const scrollElement = this.hasAttribute('align-selected') ? this.closest(this.getAttribute('align-selected')) : this;
+      const scrollElement = this.hasAttribute('align-selected')
+        ? this.closest(this.getAttribute('align-selected'))
+        : this;
       scrollElement.scrollTo({
-        left: this.itemsToShow[selectedIndex].offsetLeft - scrollElement.clientWidth / 2 + this.itemsToShow[selectedIndex].clientWidth / 2,
-        top: this.itemsToShow[selectedIndex].offsetTop - scrollElement.clientHeight / 2 - this.itemsToShow[selectedIndex].clientHeight / 2,
-        behavior: immediate ? 'instant' : theme.config.motionReduced ? 'auto' : 'smooth'
+        left:
+          this.itemsToShow[selectedIndex].offsetLeft -
+          scrollElement.clientWidth / 2 +
+          this.itemsToShow[selectedIndex].clientWidth / 2,
+        top:
+          this.itemsToShow[selectedIndex].offsetTop -
+          scrollElement.clientHeight / 2 -
+          this.itemsToShow[selectedIndex].clientHeight / 2,
+        behavior: immediate ? 'instant' : theme.config.motionReduced ? 'auto' : 'smooth',
       });
     }
   }
@@ -4327,7 +4698,10 @@ class SliderDots extends HTMLElement {
     const target = event.currentTarget;
 
     this.itemsToShow.forEach((item) => {
-      item.setAttribute('aria-current', item.getAttribute('data-index') === target.getAttribute('data-index') ? 'true' : 'false');
+      item.setAttribute(
+        'aria-current',
+        item.getAttribute('data-index') === target.getAttribute('data-index') ? 'true' : 'false',
+      );
     });
 
     this.controlledElement.select(parseInt(target.getAttribute('data-index')));
@@ -4345,7 +4719,10 @@ class ProgressBar extends HTMLElement {
   }
 
   init() {
-    this.style.setProperty('--progress', `${parseInt(this.getAttribute('data-value')) * 0.75 * 100 / parseInt(this.getAttribute('data-max'))}%`);
+    this.style.setProperty(
+      '--progress',
+      `${(parseInt(this.getAttribute('data-value')) * 0.75 * 100) / parseInt(this.getAttribute('data-max'))}%`,
+    );
   }
 }
 customElements.define('progress-bar', ProgressBar);
@@ -4371,7 +4748,9 @@ class DeferredMedia extends HTMLElement {
   }
 
   get controlledElement() {
-    return this.hasAttribute('aria-controls') ? document.getElementById(this.getAttribute('aria-controls')) : null;
+    return this.hasAttribute('aria-controls')
+      ? document.getElementById(this.getAttribute('aria-controls'))
+      : null;
   }
 
   get autoplay() {
@@ -4383,14 +4762,16 @@ class DeferredMedia extends HTMLElement {
   }
 
   get player() {
-    return this.playerProxy = this.playerProxy || new Proxy(this.playerTarget(), {
-      get: (target, prop) => {
-        return async () => {
-          target = await target;
-          this.playerHandler(target, prop);
-        };
-      }
-    });
+    return (this.playerProxy =
+      this.playerProxy ||
+      new Proxy(this.playerTarget(), {
+        get: (target, prop) => {
+          return async () => {
+            target = await target;
+            this.playerHandler(target, prop);
+          };
+        },
+      }));
   }
 
   static get observedAttributes() {
@@ -4404,8 +4785,7 @@ class DeferredMedia extends HTMLElement {
     if (this.playing) {
       this.paused = true;
       this.pause();
-    }
-    else {
+    } else {
       this.paused = false;
       this.play();
     }
@@ -4437,7 +4817,7 @@ class DeferredMedia extends HTMLElement {
       if (oldValue === null && newValue === '') {
         return this.dispatchEvent(new CustomEvent('video:play', { bubbles: true }));
       }
-      
+
       if (newValue === null) {
         return this.dispatchEvent(new CustomEvent('video:pause', { bubbles: true }));
       }
@@ -4460,7 +4840,8 @@ class VideoMedia extends DeferredMedia {
         if (templateElement) {
           templateElement.replaceWith(templateElement.content.firstElementChild.cloneNode(true));
         }
-        const muteVideo = this.hasAttribute('autoplay') || window.matchMedia('screen and (max-width: 1023px)').matches;
+        const muteVideo =
+          this.hasAttribute('autoplay') || window.matchMedia('screen and (max-width: 1023px)').matches;
         const script = document.createElement('script');
         script.type = 'text/javascript';
         if (this.getAttribute('host') === 'youtube') {
@@ -4483,12 +4864,11 @@ class VideoMedia extends DeferredMedia {
               onStateChange: (event) => {
                 if (event.data === YT.PlayerState.PLAYING) {
                   this.setAttribute('playing', '');
-                }
-                else if (event.data === YT.PlayerState.ENDED || event.data === YT.PlayerState.PAUSED) {
+                } else if (event.data === YT.PlayerState.ENDED || event.data === YT.PlayerState.PAUSED) {
                   this.removeAttribute('playing');
                 }
-              }
-            }
+              },
+            },
           });
         }
         if (this.getAttribute('host') === 'vimeo') {
@@ -4511,8 +4891,7 @@ class VideoMedia extends DeferredMedia {
           resolve(player);
         }
       });
-    }
-    else {
+    } else {
       const templateElement = this.querySelector('template');
       if (templateElement) {
         this.appendChild(templateElement.content.firstElementChild.cloneNode(true));
@@ -4537,8 +4916,7 @@ class VideoMedia extends DeferredMedia {
   playerHandler(target, prop) {
     if (this.getAttribute('host') === 'youtube') {
       prop === 'play' ? target.playVideo() : target.pauseVideo();
-    }
-    else {
+    } else {
       if (prop === 'play' && !this.hasAttribute('host')) {
         target.play().catch((error) => {
           if (error.name === 'NotAllowedError') {
@@ -4550,8 +4928,7 @@ class VideoMedia extends DeferredMedia {
             }
           }
         });
-      }
-      else {
+      } else {
         target[prop]();
       }
     }
@@ -4655,20 +5032,22 @@ class VariantSelects extends HTMLElement {
     this.addEventListener('change', (event) => {
       const target = this.getInputForEventTarget(event.target);
       this.updateSelectionMetadata(event.target);
-      
+
       theme.pubsub.publish(theme.pubsub.PUB_SUB_EVENTS.optionValueSelectionChange, {
         data: {
           event,
           target,
-          selectedOptionValues: this.selectedOptionValues
-        }
+          selectedOptionValues: this.selectedOptionValues,
+        },
       });
     });
   }
 
   updateSelectionMetadata(target) {
     if (target.tagName === 'SELECT' && target.selectedOptions.length) {
-      Array.from(target.options).find((option) => option.hasAttribute('selected')).removeAttribute('selected');
+      Array.from(target.options)
+        .find((option) => option.hasAttribute('selected'))
+        .removeAttribute('selected');
       target.selectedOptions[0].setAttribute('selected', '');
     }
   }
@@ -4678,7 +5057,9 @@ class VariantSelects extends HTMLElement {
   }
 
   get selectedOptionValues() {
-    return Array.from(this.querySelectorAll('select option[selected], fieldset input:checked')).map((selector) => selector.getAttribute('data-option-value-id'));
+    return Array.from(this.querySelectorAll('select option[selected], fieldset input:checked')).map(
+      (selector) => selector.getAttribute('data-option-value-id'),
+    );
   }
 }
 customElements.define('variant-selects', VariantSelects);
@@ -4690,13 +5071,15 @@ class ProductInfo extends HTMLElement {
   pendingRequestUrl = null;
   preProcessHtmlCallbacks = [];
   postProcessHtmlCallbacks = [];
-  
+
   constructor() {
     super();
   }
 
   get sectionId() {
-    return this.hasAttribute('data-original-section-id') ? this.getAttribute('data-original-section-id') : this.getAttribute('data-section-id');
+    return this.hasAttribute('data-original-section-id')
+      ? this.getAttribute('data-original-section-id')
+      : this.getAttribute('data-section-id');
   }
 
   get productId() {
@@ -4728,7 +5111,7 @@ class ProductInfo extends HTMLElement {
 
     this.onVariantChangeUnsubscriber = theme.pubsub.subscribe(
       theme.pubsub.PUB_SUB_EVENTS.optionValueSelectionChange,
-      this.handleOptionValueChange.bind(this)
+      this.handleOptionValueChange.bind(this),
     );
 
     this.initQuantityHandlers();
@@ -4757,7 +5140,10 @@ class ProductInfo extends HTMLElement {
 
     this.resetProductFormState();
 
-    const productUrl = target.getAttribute('data-product-url') || this.pendingRequestUrl || this.getAttribute('data-product-url');
+    const productUrl =
+      target.getAttribute('data-product-url') ||
+      this.pendingRequestUrl ||
+      this.getAttribute('data-product-url');
     this.pendingRequestUrl = productUrl;
     const shouldSwapProduct = this.getAttribute('data-product-url') !== productUrl;
 
@@ -4769,7 +5155,7 @@ class ProductInfo extends HTMLElement {
     this.renderProductInfo({
       requestUrl: this.buildRequestUrlWithParams(productUrl, selectedOptionValues),
       targetId: target.tagName === 'OPTION' ? target.parentElement.id : target.id,
-      callback: this.handleUpdateProductInfo()
+      callback: this.handleUpdateProductInfo(),
     });
   }
 
@@ -4802,7 +5188,7 @@ class ProductInfo extends HTMLElement {
           const scrollElement = activeElement.closest(activeElement.getAttribute('align-selected'));
           scrollElement.scrollTo({
             left: activeElement.offsetLeft,
-            behavior: 'instant'
+            behavior: 'instant',
           });
         }
         setTimeout(() => {
@@ -4832,12 +5218,12 @@ class ProductInfo extends HTMLElement {
   handleUpdateProductInfo() {
     return (parsedHTML) => {
       const variant = this.getSelectedVariant(parsedHTML);
-      
+
       this.pickupAvailability?.update(variant);
       this.updateOptionValues(parsedHTML);
       this.updateURL(variant?.id);
       this.updateVariantInputs(variant?.id);
-      
+
       if (!variant) {
         this.setUnavailable();
         return;
@@ -4876,15 +5262,17 @@ class ProductInfo extends HTMLElement {
           sectionId: this.sectionId,
           productId: this.productId,
           parsedHTML: parsedHTML,
-          variant: variant
-        }
+          variant: variant,
+        },
       });
 
-      (this.productForm ?? document).dispatchEvent(new CustomEvent('variant:change', {
-        detail: {
-          variant: variant
-        }
-      }));
+      (this.productForm ?? document).dispatchEvent(
+        new CustomEvent('variant:change', {
+          detail: {
+            variant: variant,
+          },
+        }),
+      );
     };
   }
 
@@ -4896,7 +5284,11 @@ class ProductInfo extends HTMLElement {
   updateOptionValues(parsedHTML) {
     const variantSelects = parsedHTML.getElementById(`VariantPicker-${this.sectionId}-${this.productId}`);
     if (variantSelects) {
-      theme.HTMLUpdateUtility.viewTransition(this.variantSelectors, variantSelects, this.preProcessHtmlCallbacks);
+      theme.HTMLUpdateUtility.viewTransition(
+        this.variantSelectors,
+        variantSelects,
+        this.preProcessHtmlCallbacks,
+      );
     }
   }
 
@@ -4910,8 +5302,10 @@ class ProductInfo extends HTMLElement {
 
   updateVariantInputs(variantId) {
     if (!variantId) return;
-    
-    const productForms = document.querySelectorAll(`#ProductForm-${this.sectionId}-${this.productId}, #ProductFormInstallment-${this.sectionId}-${this.productId}`);
+
+    const productForms = document.querySelectorAll(
+      `#ProductForm-${this.sectionId}-${this.productId}, #ProductFormInstallment-${this.sectionId}-${this.productId}`,
+    );
     productForms.forEach((productForm) => {
       const input = productForm.querySelector('input[name="id"]');
       input.value = variantId ?? '';
@@ -4923,7 +5317,21 @@ class ProductInfo extends HTMLElement {
     this.productForm?.toggleSubmitButton(true, theme.variantStrings.unavailable, true);
     this.productStickyForm?.toggleSubmitButton(true, theme.variantStrings.unavailable, true);
 
-    const selectors = ['ProductGallery', 'Price', 'BuyButtonPrice', 'StickyPrice', 'Inventory', 'Sku', 'PricePerItem', 'BackInStock', 'ProductBundle', 'VolumeNote', 'Volume', 'QuantityRules', 'QuantityRulesCart']
+    const selectors = [
+      'ProductGallery',
+      'Price',
+      'BuyButtonPrice',
+      'StickyPrice',
+      'Inventory',
+      'Sku',
+      'PricePerItem',
+      'BackInStock',
+      'ProductBundle',
+      'VolumeNote',
+      'Volume',
+      'QuantityRules',
+      'QuantityRulesCart',
+    ]
       .map((id) => `#${id}-${this.sectionId}-${this.productId}`)
       .join(', ');
     document.querySelectorAll(selectors).forEach((selector) => selector.setAttribute('hidden', ''));
@@ -4934,7 +5342,10 @@ class ProductInfo extends HTMLElement {
 
     this.setQuantityBoundries();
     if (!this.hasAttribute('data-original-section-id')) {
-      this.cartUpdateUnsubscriber = theme.pubsub.subscribe(theme.pubsub.PUB_SUB_EVENTS.cartUpdate, this.fetchQuantityRules.bind(this));
+      this.cartUpdateUnsubscriber = theme.pubsub.subscribe(
+        theme.pubsub.PUB_SUB_EVENTS.cartUpdate,
+        this.fetchQuantityRules.bind(this),
+      );
     }
   }
 
@@ -4942,8 +5353,8 @@ class ProductInfo extends HTMLElement {
     theme.pubsub.publish(theme.pubsub.PUB_SUB_EVENTS.quantityBoundries, {
       data: {
         sectionId: this.sectionId,
-        productId: this.productId
-      }
+        productId: this.productId,
+      },
     });
   }
 
@@ -4968,13 +5379,13 @@ class ProductInfo extends HTMLElement {
 
   updateQuantityRules(sectionId, productId, parsedHTML) {
     if (!this.quantityInput) return;
-    
+
     theme.pubsub.publish(theme.pubsub.PUB_SUB_EVENTS.quantityRules, {
       data: {
         sectionId,
         productId,
-        parsedHTML
-      }
+        parsedHTML,
+      },
     });
 
     this.setQuantityBoundries();
@@ -4995,11 +5406,12 @@ class ProductForm extends HTMLFormElement {
   }
 
   get submitButton() {
-    return this._submitButton = this._submitButton || this.querySelector('[type="submit"]');
+    return (this._submitButton = this._submitButton || this.querySelector('[type="submit"]'));
   }
 
   get submitButtons() {
-    return this._submitButtons = this._submitButtons || document.querySelectorAll(`[type="submit"][form="${this.getAttribute('id')}"]`);
+    return (this._submitButtons =
+      this._submitButtons || document.querySelectorAll(`[type="submit"][form="${this.getAttribute('id')}"]`));
   }
 
   get hideErrors() {
@@ -5011,34 +5423,36 @@ class ProductForm extends HTMLFormElement {
   }
 
   get bundles() {
-    return Array.from(document.querySelectorAll(`[form="${this.getAttribute('id')}"] input[name="bundles"]:checked`));
+    return Array.from(
+      document.querySelectorAll(`[form="${this.getAttribute('id')}"] input[name="bundles"]:checked`),
+    );
   }
 
   prepareFormData(formData) {
     const bundlesLength = this.bundles.length;
     const itemsArray = new Array(bundlesLength + 1);
-    
+
     for (let i = 0; i < bundlesLength; i++) {
       const reverseIndex = bundlesLength - 1 - i;
       itemsArray[i] = {
         id: this.bundles[reverseIndex].value,
-        quantity: 1
+        quantity: 1,
       };
     }
-    
+
     const allFormData = { items: itemsArray.slice(0, bundlesLength) };
-    
+
     const json = {};
     const formEntries = Array.from(formData.entries());
-    
+
     for (const [name, value] of formEntries) {
       if (name === 'id' || name === 'quantity') {
         json[name] = value;
       } else {
         allFormData[name] = value;
       }
-    }  
-    
+    }
+
     allFormData.items.push(json);
     return allFormData;
   }
@@ -5049,14 +5463,14 @@ class ProductForm extends HTMLFormElement {
       if (hasBundles) {
         theme.utils.postLink2(theme.routes.cart_add_url, {
           parameters: {
-            ...this.prepareFormData(new FormData(this))
-          }    
+            ...this.prepareFormData(new FormData(this)),
+          },
         });
         event.preventDefault();
       }
       return;
     }
-    
+
     event.preventDefault();
     if (this.submitButton.hasAttribute('aria-disabled')) return;
     this.activeElement = event.submitter || event.currentTarget;
@@ -5064,8 +5478,10 @@ class ProductForm extends HTMLFormElement {
     this.handleErrorMessage();
 
     let sectionsToBundle = [];
-    document.documentElement.dispatchEvent(new CustomEvent('cart:bundled-sections', { bubbles: true, detail: { sections: sectionsToBundle } }));
-    
+    document.documentElement.dispatchEvent(
+      new CustomEvent('cart:bundled-sections', { bubbles: true, detail: { sections: sectionsToBundle } }),
+    );
+
     const config = theme.utils.fetchConfig('javascript');
     config.headers['X-Requested-With'] = 'XMLHttpRequest';
     delete config.headers['Content-Type'];
@@ -5093,15 +5509,17 @@ class ProductForm extends HTMLFormElement {
             source: 'product-form',
             productVariantId: formData.get('id'),
             errors: parsedState.errors || parsedState.description,
-            message: parsedState.message
+            message: parsedState.message,
           });
           this.handleErrorMessage(parsedState.description);
-          document.dispatchEvent(new CustomEvent('ajaxProduct:error', {
-            detail: {
-              errorMessage: parsedState.description
-            }
-          }));
-          
+          document.dispatchEvent(
+            new CustomEvent('ajaxProduct:error', {
+              detail: {
+                errorMessage: parsedState.description,
+              },
+            }),
+          );
+
           const submitButtonText = this.submitButton.querySelector('.btn-text>span');
           if (!submitButtonText || !submitButtonText.hasAttribute('data-sold-out')) return;
           submitButtonText.innerText = submitButtonText.getAttribute('data-sold-out');
@@ -5110,15 +5528,23 @@ class ProductForm extends HTMLFormElement {
           return;
         }
 
-        const cartJson = await (await fetch(theme.routes.cart_url, { ...theme.utils.fetchConfig('json', 'GET')})).json();
+        const cartJson = await (
+          await fetch(theme.routes.cart_url, { ...theme.utils.fetchConfig('json', 'GET') })
+        ).json();
         cartJson['sections'] = parsedState['sections'];
 
-        theme.pubsub.publish(theme.pubsub.PUB_SUB_EVENTS.cartUpdate, { source: 'product-form', productVariantId: formData.get('id'), cart: cartJson });
-        document.dispatchEvent(new CustomEvent('ajaxProduct:added', {
-          detail: {
-            product: parsedState
-          }
-        }));
+        theme.pubsub.publish(theme.pubsub.PUB_SUB_EVENTS.cartUpdate, {
+          source: 'product-form',
+          productVariantId: formData.get('id'),
+          cart: cartJson,
+        });
+        document.dispatchEvent(
+          new CustomEvent('ajaxProduct:added', {
+            detail: {
+              product: parsedState,
+            },
+          }),
+        );
 
         this.cartDrawer?.show(this.activeElement);
       })
@@ -5127,18 +5553,18 @@ class ProductForm extends HTMLFormElement {
       })
       .finally(() => {
         this.submitButton.removeAttribute('aria-busy');
-        this.submitButtons.forEach(submitButton => submitButton.removeAttribute('aria-busy'));
+        this.submitButtons.forEach((submitButton) => submitButton.removeAttribute('aria-busy'));
 
         if (!this.error) {
           this.submitButton.removeAttribute('aria-disabled');
-          this.submitButtons.forEach(submitButton => submitButton.removeAttribute('aria-disabled'));
+          this.submitButtons.forEach((submitButton) => submitButton.removeAttribute('aria-disabled'));
         }
       });
   }
 
   handleErrorMessage(errorMessage = false) {
     if (this.hideErrors) return;
-    
+
     this.errorMessage = this.errorMessage || this.querySelector('.product-form__error-message');
     if (!this.errorMessage) return;
 
@@ -5160,14 +5586,16 @@ class ProductForm extends HTMLFormElement {
       if (unavailable) this.submitButton.setAttribute('unavailable', '');
       if (text) {
         (submitButtonTextChild || submitButtonText).textContent = text;
-      }
-      else {
+      } else {
         this.submitButton.setAttribute('loading', '');
       }
-    }
-    else {
+    } else {
       this.submitButton.removeAttribute('disabled');
-      (submitButtonTextChild || submitButtonText).textContent = this.submitButton.hasAttribute('data-pre-order') ? theme.variantStrings.preOrder : theme.variantStrings.addToCart;
+      (submitButtonTextChild || submitButtonText).textContent = this.submitButton.hasAttribute(
+        'data-pre-order',
+      )
+        ? theme.variantStrings.preOrder
+        : theme.variantStrings.addToCart;
     }
   }
 }
@@ -5177,7 +5605,8 @@ class ProductStickyForm extends HTMLElement {
   constructor() {
     super();
 
-    this.scopeFrom = document.querySelector('.quick-order-list') || document.getElementById(this.getAttribute('form'));
+    this.scopeFrom =
+      document.querySelector('.quick-order-list') || document.getElementById(this.getAttribute('form'));
     this.scopeTo = document.querySelector('.footer-group');
 
     if (!this.scopeFrom || !this.scopeTo) {
@@ -5196,15 +5625,16 @@ class ProductStickyForm extends HTMLElement {
   }
 
   get submitButton() {
-    return this._submitButton = this._submitButton || this.querySelector('[type="submit"]');
+    return (this._submitButton = this._submitButton || this.querySelector('[type="submit"]'));
   }
 
   get productOptions() {
-    return this._productOptions = this._productOptions || this.querySelector('[data-sticky-product-options]');
+    return (this._productOptions =
+      this._productOptions || this.querySelector('[data-sticky-product-options]'));
   }
 
   get productMedia() {
-    return this._productMedia = this._productMedia || this.querySelector('[data-sticky-product-media]');
+    return (this._productMedia = this._productMedia || this.querySelector('[data-sticky-product-media]'));
   }
 
   handleIntersection(entries) {
@@ -5218,10 +5648,17 @@ class ProductStickyForm extends HTMLElement {
     });
 
     if (this.scopeFromPassed && !this.scopeToReached) {
-      Motion.animate(this.firstElementChild, { opacity: 1, visibility: 'visible', transform: ['translateY(15px)', 'translateY(0)'] }, { duration: 1, easing: [0.16, 1, 0.3, 1] });
-    }
-    else {
-      Motion.animate(this.firstElementChild, { opacity: 0, visibility: 'hidden', transform: ['translateY(0)', 'translateY(15px)'] }, { duration: 1, easing: [0.16, 1, 0.3, 1] });
+      Motion.animate(
+        this.firstElementChild,
+        { opacity: 1, visibility: 'visible', transform: ['translateY(15px)', 'translateY(0)'] },
+        { duration: 1, easing: [0.16, 1, 0.3, 1] },
+      );
+    } else {
+      Motion.animate(
+        this.firstElementChild,
+        { opacity: 0, visibility: 'hidden', transform: ['translateY(0)', 'translateY(15px)'] },
+        { duration: 1, easing: [0.16, 1, 0.3, 1] },
+      );
     }
   }
 
@@ -5242,7 +5679,10 @@ class ProductStickyForm extends HTMLElement {
     if (!currentVariant || !currentVariant.featured_media) return;
 
     const image = this.productMedia.querySelector('img');
-    const newImage = new Image(currentVariant.featured_media.preview_image.width, currentVariant.featured_media.preview_image.height);
+    const newImage = new Image(
+      currentVariant.featured_media.preview_image.width,
+      currentVariant.featured_media.preview_image.height,
+    );
 
     newImage.alt = currentVariant.featured_media.alt;
     newImage.src = currentVariant.featured_media.preview_image.src;
@@ -5260,7 +5700,7 @@ class ProductStickyForm extends HTMLElement {
 
   handleErrorMessage(errorMessage = false) {
     if (this.productForm?.hideErrors) return;
-    
+
     this.errorMessage = this.errorMessage || this.querySelector('.product-form__error-message');
     if (!this.errorMessage) return;
 
@@ -5279,18 +5719,27 @@ class ProductStickyForm extends HTMLElement {
       if (text) {
         (submitButtonTextChild || submitButtonText).textContent = text;
       }
-    }
-    else {
+    } else {
       this.submitButton.removeAttribute('disabled');
-      (submitButtonTextChild || submitButtonText).textContent = this.submitButton.hasAttribute('data-pre-order') ? theme.variantStrings.preOrder : theme.variantStrings.addToCart;
+      (submitButtonTextChild || submitButtonText).textContent = this.submitButton.hasAttribute(
+        'data-pre-order',
+      )
+        ? theme.variantStrings.preOrder
+        : theme.variantStrings.addToCart;
     }
   }
 
   generateSrcset(image) {
-    const widths = this.productMedia.getAttribute('data-widths').split(',').map((width) => parseInt(width));
-    return widths.filter((width) => width <= image.width).map((width) => {
-      return `${image.src}&width=${width} ${width}w`;
-    }).join(', ');
+    const widths = this.productMedia
+      .getAttribute('data-widths')
+      .split(',')
+      .map((width) => parseInt(width));
+    return widths
+      .filter((width) => width <= image.width)
+      .map((width) => {
+        return `${image.src}&width=${width} ${width}w`;
+      })
+      .join(', ');
   }
 }
 customElements.define('product-sticky-form', ProductStickyForm);
@@ -5311,7 +5760,10 @@ class ProductBundleDetails extends AccordionDetails {
   }
 
   connectedCallback() {
-    this.cartUpdateUnsubscriber = theme.pubsub.subscribe(theme.pubsub.PUB_SUB_EVENTS.cartUpdate, this.onCartUpdate.bind(this));
+    this.cartUpdateUnsubscriber = theme.pubsub.subscribe(
+      theme.pubsub.PUB_SUB_EVENTS.cartUpdate,
+      this.onCartUpdate.bind(this),
+    );
     this.onBundleChangeListener = this.onBundleChange.bind(this);
     this.addEventListener('change', this.onBundleChangeListener);
   }
@@ -5335,15 +5787,17 @@ class ProductBundleDetails extends AccordionDetails {
   }
 
   onBundleChange() {
-    (this.productForm ?? document).dispatchEvent(new CustomEvent('bundle:change', {
-      detail: {
-        items: this.bundles.map(input => ({
-          id: input.value,
-          quantity: 1,
-          price: input.getAttribute('data-price')
-        }))
-      }
-    }));
+    (this.productForm ?? document).dispatchEvent(
+      new CustomEvent('bundle:change', {
+        detail: {
+          items: this.bundles.map((input) => ({
+            id: input.value,
+            quantity: 1,
+            price: input.getAttribute('data-price'),
+          })),
+        },
+      }),
+    );
   }
 }
 customElements.define('product-bundle-details', ProductBundleDetails, { extends: 'details' });
@@ -5374,7 +5828,12 @@ class ProductBuyPrice extends HTMLElement {
       subtotal += parseInt(price) * parseInt(quantity);
     });
 
-    this.innerHTML = theme.Currency.formatMoney(subtotal, theme.settings.currencyCodeEnabled ? theme.settings.moneyWithCurrencyFormat : theme.settings.moneyFormat);
+    this.innerHTML = theme.Currency.formatMoney(
+      subtotal,
+      theme.settings.currencyCodeEnabled
+        ? theme.settings.moneyWithCurrencyFormat
+        : theme.settings.moneyFormat,
+    );
   }
 }
 customElements.define('product-buy-price', ProductBuyPrice);
@@ -5409,9 +5868,12 @@ class MediaGallery extends HTMLElement {
     if (this._photoswipe) return this._photoswipe;
 
     const lightbox = new PhotoSwipeLightbox({
-      arrowPrevSVG: '<svg class="pswp__icn icon" stroke="currentColor" fill="none" viewBox="0 0 30 30"><path d="M17.5 7.5L10 15L17.5 22.5"/></svg>',
-      arrowNextSVG: '<svg class="pswp__icn icon" stroke="currentColor" fill="none" viewBox="0 0 30 30"><path d="M17.5 7.5L10 15L17.5 22.5"/></svg>',
-      closeSVG: '<svg class="pswp__icn icon" stroke="currentColor" fill="none" viewBox="0 0 30 30"><path d="m7.5 22.5 15-15m-15 0 15 15"/></svg>',
+      arrowPrevSVG:
+        '<svg class="pswp__icn icon" stroke="currentColor" fill="none" viewBox="0 0 30 30"><path d="M17.5 7.5L10 15L17.5 22.5"/></svg>',
+      arrowNextSVG:
+        '<svg class="pswp__icn icon" stroke="currentColor" fill="none" viewBox="0 0 30 30"><path d="M17.5 7.5L10 15L17.5 22.5"/></svg>',
+      closeSVG:
+        '<svg class="pswp__icn icon" stroke="currentColor" fill="none" viewBox="0 0 30 30"><path d="m7.5 22.5 15-15m-15 0 15 15"/></svg>',
       bgOpacity: 1,
       pswpModule: () => import(theme.settings.pswpModule),
 
@@ -5448,11 +5910,13 @@ class MediaGallery extends HTMLElement {
 
     lightbox.on('close', () => {
       const slideSelected = this.sliderGallery.selected(lightbox.pswp.currIndex);
-      lightbox.pswp._lastActiveElement = slideSelected ? slideSelected.querySelector('button') : document.activeElement;
+      lightbox.pswp._lastActiveElement = slideSelected
+        ? slideSelected.querySelector('button')
+        : document.activeElement;
     });
 
     lightbox.init();
-    return this._photoswipe = lightbox;
+    return (this._photoswipe = lightbox);
   }
 
   onSlideChange(event) {
@@ -5461,16 +5925,22 @@ class MediaGallery extends HTMLElement {
 
     if (this.viewInSpaceButton) {
       if (activeMedia.getAttribute('data-media-type') === 'model') {
-        this.viewInSpaceButton.setAttribute('data-shopify-model3d-id', activeMedia.getAttribute('data-media-id'));
+        this.viewInSpaceButton.setAttribute(
+          'data-shopify-model3d-id',
+          activeMedia.getAttribute('data-media-id'),
+        );
       } else {
-        this.viewInSpaceButton.setAttribute('data-shopify-model3d-id', this.viewInSpaceButton.getAttribute('data-shopify-model3d-default-id'));
+        this.viewInSpaceButton.setAttribute(
+          'data-shopify-model3d-id',
+          this.viewInSpaceButton.getAttribute('data-shopify-model3d-default-id'),
+        );
       }
     }
   }
 
   playActiveMedia(activeMedia) {
     if (typeof activeMedia === 'undefined') return;
-    
+
     const deferredMedia = activeMedia.querySelector('.deferred-media');
 
     this.sliderGallery.querySelectorAll('.deferred-media').forEach((media) => {
@@ -5500,11 +5970,15 @@ class MediaGallery extends HTMLElement {
           width: parseInt(image.getAttribute('width')),
           height: parseInt(image.getAttribute('height')),
           alt: image.alt,
-          thumbCropped: true
+          thumbCropped: true,
         };
       }
-      
-      if (media.getAttribute('data-media-type') === 'video' || media.getAttribute('data-media-type') === 'external_video' || media.getAttribute('data-media-type') === 'model') {
+
+      if (
+        media.getAttribute('data-media-type') === 'video' ||
+        media.getAttribute('data-media-type') === 'external_video' ||
+        media.getAttribute('data-media-type') === 'model'
+      ) {
         const video = media.querySelector('.deferred-media');
         return {
           thumbnailElement: image,
@@ -5516,11 +5990,11 @@ class MediaGallery extends HTMLElement {
           width: 800,
           height: 800 / video.getAttribute('data-aspect-ratio'),
           alt: image.alt,
-          thumbCropped: true
+          thumbCropped: true,
         };
       }
     });
-    
+
     if (this.mediaPreview && this.mediaPreview.offsetParent) {
       if (this.mediaPreview.getAttribute('data-media-type') === 'image') {
         const image = this.mediaPreview.querySelector('img');
@@ -5532,7 +6006,7 @@ class MediaGallery extends HTMLElement {
           width: parseInt(image.getAttribute('width')),
           height: parseInt(image.getAttribute('height')),
           alt: image.alt,
-          thumbCropped: true
+          thumbCropped: true,
         });
 
         if (index === -1) {
@@ -5573,12 +6047,14 @@ class MediaLightboxButton extends HTMLButtonElement {
     const sliderGallery = this.closest('slider-element');
     const openIndex = sliderGallery ? sliderGallery.itemsToShow.indexOf(media) : -1;
 
-    this.dispatchEvent(new CustomEvent('lightbox:open', {
-      bubbles: true,
-      detail: {
-        index: openIndex
-      }
-    }));
+    this.dispatchEvent(
+      new CustomEvent('lightbox:open', {
+        bubbles: true,
+        detail: {
+          index: openIndex,
+        },
+      }),
+    );
   }
 }
 customElements.define('media-lightbox-button', MediaLightboxButton, { extends: 'button' });
@@ -5595,13 +6071,12 @@ class MediaHoverButton extends MediaLightboxButton {
   onButtonClick(event) {
     if (theme.config.isTouch) {
       super.onButtonClick();
-    }
-    else {
+    } else {
       const media = this.closest('[data-media-type="image"]');
       if (media) {
         const image = media.querySelector('img');
         this.gallery = this.closest('slider-element');
-  
+
         this.magnify(image);
         this.moveWithHover(image, event);
       }
@@ -5613,16 +6088,16 @@ class MediaHoverButton extends MediaLightboxButton {
     overlayImage.setAttribute('src', `${image.src}`);
     const overlay = document.createElement('media-hover-overlay');
     this.prepareOverlay(overlay, overlayImage);
-  
+
     this.toggleLoadingSpinner(image);
-  
+
     overlayImage.onload = () => {
       this.toggleLoadingSpinner(image);
       image.parentElement.insertBefore(overlay, image);
     };
 
     if (this.gallery) this.gallery.classList.add('magnify');
-  
+
     return overlay;
   }
 
@@ -5632,7 +6107,7 @@ class MediaHoverButton extends MediaLightboxButton {
     container.style.backgroundImage = `url('${image.src}')`;
     container.style.cursor = 'zoom-out';
   }
-  
+
   toggleLoadingSpinner(image) {
     const loadingSpinner = image.parentElement;
     loadingSpinner.classList.toggle('loading');
@@ -5721,7 +6196,9 @@ class LogoList extends HTMLElement {
   }
 
   get maximum() {
-    return this.hasAttribute('data-maximum') ? parseInt(this.getAttribute('data-maximum')) : Math.ceil(this.parentWidth / this.childElementWidth) + 2;
+    return this.hasAttribute('data-maximum')
+      ? parseInt(this.getAttribute('data-maximum'))
+      : Math.ceil(this.parentWidth / this.childElementWidth) + 2;
   }
 
   get direction() {
@@ -5746,7 +6223,7 @@ class LogoList extends HTMLElement {
   init() {
     if (this.childElementCount === 1) {
       this.childElement.classList.add('animate');
-      
+
       for (let index = 0; index < this.maximum; index++) {
         this.clone = this.childElement.cloneNode(true);
         this.clone.setAttribute('aria-hidden', true);
@@ -5756,8 +6233,7 @@ class LogoList extends HTMLElement {
 
       if (theme.config.isTouch) {
         this.style.setProperty('--duration', `${33 - this.speed}s`);
-      }
-      else {
+      } else {
         this.marquee = new Flickity(this, {
           prevNextButtons: false,
           pageDots: false,
@@ -5765,13 +6241,13 @@ class LogoList extends HTMLElement {
           freeScroll: true,
           rightToLeft: this.direction === 'right',
         });
-  
+
         // Set initial position to be 0
         this.marquee.x = 0;
-  
+
         // Start the marquee animation
         this.play();
-  
+
         this.addEventListener('mouseenter', this.pause);
         this.addEventListener('mouseleave', this.play);
       }
@@ -5813,15 +6289,15 @@ class TextScrolling extends HTMLElement {
     this.items.forEach((item) => {
       const header = item.querySelector('.heading');
 
-      Motion.scroll(
-        Motion.animate(header, { opacity: [0, 0, 1, 1, 1, 0, 0] }),
-        { target: header, offsets: ['33vh', '66vh'] }
-      );
+      Motion.scroll(Motion.animate(header, { opacity: [0, 0, 1, 1, 1, 0, 0] }), {
+        target: header,
+        offsets: ['33vh', '66vh'],
+      });
     });
   }
 
   get items() {
-    return this._items = this._items || Array.from(this.children);
+    return (this._items = this._items || Array.from(this.children));
   }
 }
 customElements.define('text-scrolling', TextScrolling);
@@ -5831,10 +6307,15 @@ class TabsElement extends HTMLElement {
     super();
 
     this.selectedIndex = this.selectedIndex;
-    this.buttons.forEach((button, index) => button.addEventListener('click', () => this.selectedIndex = index));
+    this.buttons.forEach((button, index) =>
+      button.addEventListener('click', () => (this.selectedIndex = index)),
+    );
 
     if (Shopify.designMode) {
-      this.addEventListener('shopify:block:select', (event) => this.selectedIndex = this.buttons.indexOf(event.target));
+      this.addEventListener(
+        'shopify:block:select',
+        (event) => (this.selectedIndex = this.buttons.indexOf(event.target)),
+      );
     }
   }
 
@@ -5851,19 +6332,23 @@ class TabsElement extends HTMLElement {
   }
 
   get buttons() {
-    return this._buttons = this._buttons || Array.from(this.querySelectorAll('button[role="tab"]'));
+    return (this._buttons = this._buttons || Array.from(this.querySelectorAll('button[role="tab"]')));
   }
 
   get indicators() {
-    return this._indicators = this._indicators || Array.from(this.querySelectorAll('.indicators'));
+    return (this._indicators = this._indicators || Array.from(this.querySelectorAll('.indicators')));
   }
 
   load() {
     const toButton = this.buttons[parseInt(this.selectedIndex)];
     if (toButton === undefined) return;
-    
+
     const toPanel = document.getElementById(toButton.getAttribute('aria-controls'));
-    Motion.animate(toPanel, { transform: ['translateY(2rem)', 'translateY(0)'], opacity: [0, 1] }, { duration: theme.config.motionReduced ? 0 : 0.15 }).finished;
+    Motion.animate(
+      toPanel,
+      { transform: ['translateY(2rem)', 'translateY(0)'], opacity: [0, 1] },
+      { duration: theme.config.motionReduced ? 0 : 0.15 },
+    ).finished;
     toPanel.querySelector('motion-list')?.load();
   }
 
@@ -5872,7 +6357,11 @@ class TabsElement extends HTMLElement {
     if (fromButton === undefined) return;
 
     const fromPanel = document.getElementById(fromButton.getAttribute('aria-controls'));
-    Motion.animate(fromPanel, { transform: ['translateY(0)', 'translateY(2rem)'], opacity: [1, 0] }, { duration: theme.config.motionReduced ? 0 : 0.15 }).finished;
+    Motion.animate(
+      fromPanel,
+      { transform: ['translateY(0)', 'translateY(2rem)'], opacity: [1, 0] },
+      { duration: theme.config.motionReduced ? 0 : 0.15 },
+    ).finished;
     fromPanel.querySelector('motion-list')?.unload();
   }
 
@@ -5896,19 +6385,30 @@ class TabsElement extends HTMLElement {
     if (name === 'selected-index' && oldValue !== null && oldValue !== newValue) {
       const fromButton = this.buttons[parseInt(oldValue)];
       const toButton = this.buttons[parseInt(newValue)];
-      this.transition(document.getElementById(fromButton.getAttribute('aria-controls')), document.getElementById(toButton.getAttribute('aria-controls')));
+      this.transition(
+        document.getElementById(fromButton.getAttribute('aria-controls')),
+        document.getElementById(toButton.getAttribute('aria-controls')),
+      );
     }
   }
 
   async transition(fromPanel, toPanel) {
     if (fromPanel) {
-      await Motion.animate(fromPanel, { transform: ['translateY(0)', 'translateY(2rem)'], opacity: [1, 0] }, { duration: theme.config.motionReduced ? 0 : 0.15 }).finished;
+      await Motion.animate(
+        fromPanel,
+        { transform: ['translateY(0)', 'translateY(2rem)'], opacity: [1, 0] },
+        { duration: theme.config.motionReduced ? 0 : 0.15 },
+      ).finished;
     }
-    
+
     fromPanel.hidden = true;
     toPanel.hidden = false;
-    
-    Motion.animate(toPanel, { transform: ['translateY(2rem)', 'translateY(0)'], opacity: [0, 1] }, { duration: theme.config.motionReduced ? 0 : 0.15 }).finished;
+
+    Motion.animate(
+      toPanel,
+      { transform: ['translateY(2rem)', 'translateY(0)'], opacity: [0, 1] },
+      { duration: theme.config.motionReduced ? 0 : 0.15 },
+    ).finished;
     toPanel.querySelector('motion-list')?.load();
   }
 }
@@ -5922,11 +6422,14 @@ class CountdownTimer extends HTMLElement {
   }
 
   get date() {
-    return this._date = this._date || new Date(this.getAttribute('data-expires'));
+    return (this._date = this._date || new Date(this.getAttribute('data-expires')));
   }
 
   get isCompact() {
-    return this.getAttribute('data-compact') === 'true' || (this.getAttribute('data-compact') === 'mobile' && theme.config.mqlSmall);
+    return (
+      this.getAttribute('data-compact') === 'true' ||
+      (this.getAttribute('data-compact') === 'mobile' && theme.config.mqlSmall)
+    );
   }
 
   init() {
@@ -5937,7 +6440,7 @@ class CountdownTimer extends HTMLElement {
   calculate() {
     const now = new Date(),
       countTo = new Date(this.date),
-      timeDifference = (countTo - now);
+      timeDifference = countTo - now;
 
     if (timeDifference < 0) {
       this.complete();
@@ -5947,21 +6450,24 @@ class CountdownTimer extends HTMLElement {
     const secondsInADay = 60 * 60 * 1000 * 24,
       secondsInAHour = 60 * 60 * 1000;
 
-    const days = Math.floor(timeDifference / (secondsInADay) * 1);
-    const hours = Math.floor((timeDifference % (secondsInADay)) / (secondsInAHour) * 1);
-    const mins = Math.floor(((timeDifference % (secondsInADay)) % (secondsInAHour)) / (60 * 1000) * 1);
-    const secs = Math.floor((((timeDifference % (secondsInADay)) % (secondsInAHour)) % (60 * 1000)) / 1000 * 1);
+    const days = Math.floor((timeDifference / secondsInADay) * 1);
+    const hours = Math.floor(((timeDifference % secondsInADay) / secondsInAHour) * 1);
+    const mins = Math.floor((((timeDifference % secondsInADay) % secondsInAHour) / (60 * 1000)) * 1);
+    const secs = Math.floor(((((timeDifference % secondsInADay) % secondsInAHour) % (60 * 1000)) / 1000) * 1);
 
     if (this.isCompact) {
-      const dayHTML = days > 0 ? `<div class="countdown__item"><p>${days}${theme.dateStrings.d}</p></div>` : '';
+      const dayHTML =
+        days > 0 ? `<div class="countdown__item"><p>${days}${theme.dateStrings.d}</p></div>` : '';
       const hourHTML = `<div class="countdown__item"><p>${hours}${theme.dateStrings.h}</p></div>`;
       const minHTML = `<div class="countdown__item"><p>${mins}${theme.dateStrings.m}</p></div>`;
       const secHTML = `<div class="countdown__item"><p>${secs}${theme.dateStrings.s}</p></div>`;
 
       this.innerHTML = dayHTML + hourHTML + minHTML + secHTML;
-    }
-    else {
-      const dayHTML = days > 0 ? `<div class="countdown__item"><p>${days}</p><span>${days === 1 ? theme.dateStrings.day : theme.dateStrings.days}</span></div>` : '';
+    } else {
+      const dayHTML =
+        days > 0
+          ? `<div class="countdown__item"><p>${days}</p><span>${days === 1 ? theme.dateStrings.day : theme.dateStrings.days}</span></div>`
+          : '';
       const hourHTML = `<div class="countdown__item"><p>${hours}</p><span>${hours === 1 ? theme.dateStrings.hour : theme.dateStrings.hours}</span></div>`;
       const minHTML = `<div class="countdown__item"><p>${mins}</p><span>${mins === 1 ? theme.dateStrings.minute : theme.dateStrings.minutes}</span></div>`;
       const secHTML = `<div class="countdown__item"><p>${secs}</p><span>${secs === 1 ? theme.dateStrings.second : theme.dateStrings.seconds}</span></div>`;
@@ -6009,10 +6515,22 @@ class ImageComparison extends HTMLElement {
   init() {
     this.active = false;
 
-    this.button.addEventListener('touchstart', this.startHandler.bind(this), theme.supportsPassive ? { passive: false } : false);
-    document.body.addEventListener('touchend', this.endHandler.bind(this), theme.supportsPassive ? { passive: true } : false);
-    document.body.addEventListener('touchmove', this.onHandler.bind(this), theme.supportsPassive ? { passive: true } : false);
-    
+    this.button.addEventListener(
+      'touchstart',
+      this.startHandler.bind(this),
+      theme.supportsPassive ? { passive: false } : false,
+    );
+    document.body.addEventListener(
+      'touchend',
+      this.endHandler.bind(this),
+      theme.supportsPassive ? { passive: true } : false,
+    );
+    document.body.addEventListener(
+      'touchmove',
+      this.onHandler.bind(this),
+      theme.supportsPassive ? { passive: true } : false,
+    );
+
     this.button.addEventListener('mousedown', this.startHandler.bind(this));
     document.body.addEventListener('mouseup', this.endHandler.bind(this));
     document.body.addEventListener('mousemove', this.onHandler.bind(this));
@@ -6042,21 +6560,21 @@ class ImageComparison extends HTMLElement {
 
   onHandler(e) {
     if (!this.active) return;
-    
+
     const event = (e.touches && e.touches[0]) || e;
     let x = this.horizontal
-                ? event.pageX - (this.bounding.left + window.scrollX)
-                : event.pageY - (this.bounding.top + window.scrollY);
-                
+      ? event.pageX - (this.bounding.left + window.scrollX)
+      : event.pageY - (this.bounding.top + window.scrollY);
+
     this.scrollIt(x);
   }
 
   scrollIt(x) {
     const distance = this.horizontal ? this.clientWidth : this.clientHeight;
-    
+
     const max = distance - 20;
     const min = 20;
-    const mouseX = Math.max(min, (Math.min(x, max)));
+    const mouseX = Math.max(min, Math.min(x, max));
     const mousePercent = (mouseX * 100) / distance;
     this.style.setProperty('--percent', mousePercent + '%');
   }
@@ -6078,11 +6596,13 @@ class LookbookElement extends HTMLElement {
   }
 
   get items() {
-    return this._items = this._items || Array.from(this.querySelectorAll('.hotspot'));
+    return (this._items = this._items || Array.from(this.querySelectorAll('.hotspot')));
   }
 
   init() {
-    this.items.forEach((item) => item.addEventListener('mouseenter', (event) => this.select(this.items.indexOf(event.target))));
+    this.items.forEach((item) =>
+      item.addEventListener('mouseenter', (event) => this.select(this.items.indexOf(event.target))),
+    );
 
     if (Shopify.designMode) {
       const section = this.closest('.shopify-section');
@@ -6114,8 +6634,12 @@ class LookbookElement extends HTMLElement {
   }
 
   select(selectedIndex) {
-    this.items.forEach((item, index) => item.setAttribute('aria-current', selectedIndex === index ? 'true' : 'false'));
-    this.dispatchEvent(new CustomEvent('lookbook:change', { bubbles: true, detail: { index: selectedIndex } }));
+    this.items.forEach((item, index) =>
+      item.setAttribute('aria-current', selectedIndex === index ? 'true' : 'false'),
+    );
+    this.dispatchEvent(
+      new CustomEvent('lookbook:change', { bubbles: true, detail: { index: selectedIndex } }),
+    );
   }
 }
 customElements.define('lookbook-element', LookbookElement);
@@ -6144,8 +6668,7 @@ class SpinningText extends HTMLElement {
 
     if (!theme.config.isTouch || Shopify.designMode) {
       Motion.inView(this, this.init.bind(this), { margin: '600px 0px 600px 0px' });
-    }
-    else {
+    } else {
       new theme.initWhenVisible(this.init.bind(this));
     }
   }
@@ -6153,7 +6676,7 @@ class SpinningText extends HTMLElement {
   get string() {
     let string = this.getAttribute('data-string');
     string = string.replace(/  +/g, ' ');
-    return '•' + string.replace(/ +/g, '•')
+    return '•' + string.replace(/ +/g, '•');
   }
 
   init() {
@@ -6188,11 +6711,9 @@ class SpinningText extends HTMLElement {
       canTrig
         ? 'calc((var(--character-width) / sin(var(--inner-angle))) * -1ch)'
         : `calc(
-        (${OPTIONS.SPACING} / ${Math.sin(
-            360 / this.children.length / (180 / Math.PI)
-          )})
+        (${OPTIONS.SPACING} / ${Math.sin(360 / this.children.length / (180 / Math.PI))})
         * -1ch
-      )`
+      )`,
     );
 
     // Append
@@ -6209,8 +6730,7 @@ class SlideshowElement extends HTMLElement {
 
     if (!theme.config.isTouch || Shopify.designMode) {
       Motion.inView(this, this.init.bind(this), { margin: '200px 0px 200px 0px' });
-    }
-    else {
+    } else {
       new theme.initWhenVisible(theme.utils.throttle(this.init.bind(this)));
     }
   }
@@ -6228,7 +6748,7 @@ class SlideshowElement extends HTMLElement {
   }
 
   get items() {
-    return this._items = this._items || Array.from(this.children);
+    return (this._items = this._items || Array.from(this.children));
   }
 
   get autoplay() {
@@ -6258,11 +6778,11 @@ class SlideshowElement extends HTMLElement {
         autoPlay: this.autoplay ? this.speed : false,
         adaptiveHeightProperty: this.adaptiveHeightProperty,
         on: {
-          ready: function() {
+          ready: function () {
             const { selectedElement } = this;
             that.onReady(selectedElement);
-          }
-        }
+          },
+        },
       });
 
       this.slider.on('change', this.onChange.bind(this));
@@ -6270,12 +6790,13 @@ class SlideshowElement extends HTMLElement {
       this.addEventListener('slider:next', () => this.slider.next());
       this.addEventListener('slider:play', () => this.slider.playPlayer());
       this.addEventListener('slider:pause', () => this.slider.pausePlayer());
-  
+
       if (Shopify.designMode) {
-        this.addEventListener('shopify:block:select', (event) => this.slider.select(this.items.indexOf(event.target)));
+        this.addEventListener('shopify:block:select', (event) =>
+          this.slider.select(this.items.indexOf(event.target)),
+        );
       }
-    }
-    else if (this.items.length === 1) {
+    } else if (this.items.length === 1) {
       const selectedElement = this.firstChild;
       that.onReady(selectedElement);
     }
@@ -6307,7 +6828,9 @@ class SlideshowElement extends HTMLElement {
 
   onChange() {
     this.selectedIndex = this.slider.selectedIndex;
-    this.dispatchEvent(new CustomEvent('slider:change', { bubbles: true, detail: { currentPage: this.slider.selectedIndex } }));
+    this.dispatchEvent(
+      new CustomEvent('slider:change', { bubbles: true, detail: { currentPage: this.slider.selectedIndex } }),
+    );
   }
 
   select(selectedIndex) {
@@ -6346,7 +6869,11 @@ class SlideshowHero extends SlideshowElement {
   get nextSection() {
     let nextSibling = this.heroSection.nextElementSibling;
     for (let i = 0; i < 20; i++) {
-      if (nextSibling.classList.contains('shopify-section') && !nextSibling.classList.contains('header-section')) break;
+      if (
+        nextSibling.classList.contains('shopify-section') &&
+        !nextSibling.classList.contains('header-section')
+      )
+        break;
       nextSibling = nextSibling.nextElementSibling;
     }
 
@@ -6371,7 +6898,10 @@ class SlideshowWords extends HTMLElement {
     this.selectedIndex = this.selectedIndex;
 
     if (this.controlledElement) {
-      this.controlledElement.addEventListener('slider:change', (event) => this.selectedIndex = event.detail.currentPage);
+      this.controlledElement.addEventListener(
+        'slider:change',
+        (event) => (this.selectedIndex = event.detail.currentPage),
+      );
     }
   }
 
@@ -6388,11 +6918,13 @@ class SlideshowWords extends HTMLElement {
   }
 
   get controlledElement() {
-    return this.hasAttribute('aria-controls') ? document.getElementById(this.getAttribute('aria-controls')) : null;
+    return this.hasAttribute('aria-controls')
+      ? document.getElementById(this.getAttribute('aria-controls'))
+      : null;
   }
 
   get items() {
-    return this._items = this._items || Array.from(this.children);
+    return (this._items = this._items || Array.from(this.children));
   }
 
   attributeChangedCallback(name, oldValue, newValue) {
@@ -6407,13 +6939,19 @@ class SlideshowWords extends HTMLElement {
 
     fromWords.forEach((element) => element.reset());
 
-    setTimeout(() => {
-      this.items.forEach((item) => {
-        item.setAttribute('aria-current', parseInt(item.getAttribute('data-index')) === parseInt(this.selectedIndex) ? 'true' : 'false');
-      });
-      
-      toWords.forEach((element) => element.refresh());
-    }, 500 + (30 * fromWords.length));
+    setTimeout(
+      () => {
+        this.items.forEach((item) => {
+          item.setAttribute(
+            'aria-current',
+            parseInt(item.getAttribute('data-index')) === parseInt(this.selectedIndex) ? 'true' : 'false',
+          );
+        });
+
+        toWords.forEach((element) => element.refresh());
+      },
+      500 + 30 * fromWords.length,
+    );
   }
 }
 customElements.define('slideshow-words', SlideshowWords);
@@ -6426,7 +6964,9 @@ class SlideshowParallax extends HTMLDivElement {
   }
 
   get controlledElement() {
-    return this.hasAttribute('aria-controls') ? document.getElementById(this.getAttribute('aria-controls')) : null;
+    return this.hasAttribute('aria-controls')
+      ? document.getElementById(this.getAttribute('aria-controls'))
+      : null;
   }
 
   get mobileDisabled() {
@@ -6442,8 +6982,13 @@ class SlideshowParallax extends HTMLDivElement {
 
   motion() {
     this.animation = Motion.scroll(
-      Motion.animate(this, { transform: [`translateY(${this.getAttribute('data-start')})`, `translateY(${this.getAttribute('data-stop')})`] }),
-      { target: this.controlledElement ?? document.body, offset: Motion.ScrollOffset.Exit }
+      Motion.animate(this, {
+        transform: [
+          `translateY(${this.getAttribute('data-start')})`,
+          `translateY(${this.getAttribute('data-stop')})`,
+        ],
+      }),
+      { target: this.controlledElement ?? document.body, offset: Motion.ScrollOffset.Exit },
     );
   }
 }
@@ -6457,7 +7002,9 @@ class ControlButton extends HTMLButtonElement {
   }
 
   get controlledElement() {
-    return this.hasAttribute('aria-controls') ? document.getElementById(this.getAttribute('aria-controls')) : null;
+    return this.hasAttribute('aria-controls')
+      ? document.getElementById(this.getAttribute('aria-controls'))
+      : null;
   }
 
   get paused() {
@@ -6471,11 +7018,15 @@ class ControlButton extends HTMLButtonElement {
   attributeChangedCallback(name, oldValue, newValue) {
     if (name === 'paused') {
       if (oldValue === null && newValue === '') {
-        return (this.controlledElement ?? this).dispatchEvent(new CustomEvent('slider:pause', { bubbles: true }));
+        return (this.controlledElement ?? this).dispatchEvent(
+          new CustomEvent('slider:pause', { bubbles: true }),
+        );
       }
 
       if (newValue === null) {
-        return (this.controlledElement ?? this).dispatchEvent(new CustomEvent('slider:play', { bubbles: true }));
+        return (this.controlledElement ?? this).dispatchEvent(
+          new CustomEvent('slider:play', { bubbles: true }),
+        );
       }
     }
   }
@@ -6500,7 +7051,10 @@ class QuickView extends XModal {
   connectedCallback() {
     super.connectedCallback();
 
-    this.cartUpdateUnsubscriber = theme.pubsub.subscribe(theme.pubsub.PUB_SUB_EVENTS.cartUpdate, this.hide.bind(this));
+    this.cartUpdateUnsubscriber = theme.pubsub.subscribe(
+      theme.pubsub.PUB_SUB_EVENTS.cartUpdate,
+      this.hide.bind(this),
+    );
   }
 
   disconnectedCallback() {
@@ -6519,11 +7073,13 @@ class QuickView extends XModal {
   afterShow() {
     super.afterShow();
 
-    document.dispatchEvent(new CustomEvent('quickview:open', {
-      detail: {
-        productUrl: this.getAttribute('data-product-url')
-      }
-    }));
+    document.dispatchEvent(
+      new CustomEvent('quickview:open', {
+        detail: {
+          productUrl: this.getAttribute('data-product-url'),
+        },
+      }),
+    );
   }
 
   afterHide() {
@@ -6539,8 +7095,8 @@ class QuickView extends XModal {
     const sectionUrl = `${productUrl}?view=modal`;
 
     fetch(sectionUrl)
-      .then(response => response.text())
-      .then(responseText => {
+      .then((response) => response.text())
+      .then((responseText) => {
         setTimeout(() => {
           const parsedHTML = new DOMParser().parseFromString(responseText, 'text/html');
           const productElement = parsedHTML.querySelector(this.selector);
@@ -6551,14 +7107,16 @@ class QuickView extends XModal {
             Shopify.PaymentButton.init();
           }
 
-          document.dispatchEvent(new CustomEvent('quickview:loaded', {
-            detail: {
-              productUrl: this.getAttribute('data-product-url')
-            }
-          }));
+          document.dispatchEvent(
+            new CustomEvent('quickview:loaded', {
+              detail: {
+                productUrl: this.getAttribute('data-product-url'),
+              },
+            }),
+          );
         }, 200);
       })
-      .catch(e => {
+      .catch((e) => {
         console.error(e);
       });
   }
@@ -6567,10 +7125,10 @@ class QuickView extends XModal {
     element.innerHTML = innerHTML;
 
     // Reinjects the script tags to allow execution. By default, scripts are disabled when using element.innerHTML.
-    element.querySelectorAll('script').forEach(oldScriptTag => {
+    element.querySelectorAll('script').forEach((oldScriptTag) => {
       const newScriptTag = document.createElement('script');
-      Array.from(oldScriptTag.attributes).forEach(attribute => {
-        newScriptTag.setAttribute(attribute.name, attribute.value)
+      Array.from(oldScriptTag.attributes).forEach((attribute) => {
+        newScriptTag.setAttribute(attribute.name, attribute.value);
       });
       newScriptTag.appendChild(document.createTextNode(oldScriptTag.innerHTML));
       oldScriptTag.parentNode.replaceChild(newScriptTag, oldScriptTag);
@@ -6592,7 +7150,9 @@ class FiltersToggle extends HoverButton {
   }
 
   get controlledElement() {
-    return this.hasAttribute('aria-controls') ? document.getElementById(this.getAttribute('aria-controls')) : null;
+    return this.hasAttribute('aria-controls')
+      ? document.getElementById(this.getAttribute('aria-controls'))
+      : null;
   }
 
   get expanded() {
@@ -6624,16 +7184,31 @@ class RevealBanner extends HTMLElement {
   init() {
     const tracker = this.querySelector('.reveal-banner__tracker');
     Motion.scroll(
-      Motion.animate(this.querySelectorAll('.banner__media'), { clipPath: ['inset(20% 35% 0% 35% round var(--rounded-block))', 'inset(0% 0%)'] }, { easing: 'linear' }),
-      { target: tracker, offset: Motion.ScrollOffset.Enter }
+      Motion.animate(
+        this.querySelectorAll('.banner__media'),
+        { clipPath: ['inset(20% 35% 0% 35% round var(--rounded-block))', 'inset(0% 0%)'] },
+        { easing: 'linear' },
+      ),
+      { target: tracker, offset: Motion.ScrollOffset.Enter },
     );
-    
+
     const tracker2nd = this.querySelector('.reveal-banner__tracker2nd');
     if (tracker2nd) {
-      Motion.scroll(Motion.timeline([
-        [this.querySelector('.banner__overlay'), { opacity: [0, 1] }, { easing: 'linear' }],
-        [this.querySelector('.banner__content'), { opacity: [0, 1], visibility: ['hidden', 'visible'], transform: ['translateY(10%)', 'translateY(0)'] }, { easing: 'linear', at: '<' }],
-      ]), { target: tracker2nd, offset: Motion.ScrollOffset.Enter });
+      Motion.scroll(
+        Motion.timeline([
+          [this.querySelector('.banner__overlay'), { opacity: [0, 1] }, { easing: 'linear' }],
+          [
+            this.querySelector('.banner__content'),
+            {
+              opacity: [0, 1],
+              visibility: ['hidden', 'visible'],
+              transform: ['translateY(10%)', 'translateY(0)'],
+            },
+            { easing: 'linear', at: '<' },
+          ],
+        ]),
+        { target: tracker2nd, offset: Motion.ScrollOffset.Enter },
+      );
     }
   }
 }
@@ -6662,21 +7237,36 @@ class SplittingBanner extends HTMLElement {
 
     const wrapper = this.querySelector('.splitting-wrapper');
     const tracker = this.querySelector('.reveal-banner__tracker');
-    Motion.scroll(Motion.timeline([
-      [splitting[0].chars, { opacity: [0.3, 1] }, { delay: theme.config.motionReduced ? 0 : Motion.stagger(0.1) }],
-      //[wrapper, { transform: ['translateY(-20vh)', 'translateY(0)'] }, { easing: 'linear', at: '<' }]
-    ]), { target: tracker, offset: Motion.ScrollOffset.Enter });
+    Motion.scroll(
+      Motion.timeline([
+        [
+          splitting[0].chars,
+          { opacity: [0.3, 1] },
+          { delay: theme.config.motionReduced ? 0 : Motion.stagger(0.1) },
+        ],
+        //[wrapper, { transform: ['translateY(-20vh)', 'translateY(0)'] }, { easing: 'linear', at: '<' }]
+      ]),
+      { target: tracker, offset: Motion.ScrollOffset.Enter },
+    );
 
     Motion.scroll(
-      Motion.animate(wrapper, { opacity: theme.config.mqlSmall ? [1, 0, 0] : [1, 1, 0] }, { easing: 'linear' }),
-      { target: tracker, offset: Motion.ScrollOffset.Exit }
+      Motion.animate(
+        wrapper,
+        { opacity: theme.config.mqlSmall ? [1, 0, 0] : [1, 1, 0] },
+        { easing: 'linear' },
+      ),
+      { target: tracker, offset: Motion.ScrollOffset.Exit },
     );
 
     const tracker2nd = this.querySelector('.reveal-banner__tracker2nd');
     if (tracker2nd) {
       Motion.scroll(
-        Motion.animate(this.querySelector('.button-wrapper'), { opacity: [0, 1, 1], transform: ['translateY(100%)', 'translateY(0)'] }, { easing: 'linear' }),
-        { target: tracker2nd, offset: Motion.ScrollOffset.Enter }
+        Motion.animate(
+          this.querySelector('.button-wrapper'),
+          { opacity: [0, 1, 1], transform: ['translateY(100%)', 'translateY(0)'] },
+          { easing: 'linear' },
+        ),
+        { target: tracker2nd, offset: Motion.ScrollOffset.Enter },
       );
     }
   }
@@ -6693,7 +7283,9 @@ class ProductBundleInfo extends ProductInfo {
   }
 
   getSelectedVariant(productInfoNode) {
-    const selectedVariant = productInfoNode.querySelector(`product-bundle-info[data-product-id="${this.productId}"] [data-selected-variant]`)?.textContent;
+    const selectedVariant = productInfoNode.querySelector(
+      `product-bundle-info[data-product-id="${this.productId}"] [data-selected-variant]`,
+    )?.textContent;
     return !!selectedVariant ? JSON.parse(selectedVariant) : null;
   }
 }
@@ -6708,11 +7300,13 @@ class ProductBundleForm extends HTMLFormElement {
   }
 
   get controlledElement() {
-    return this.hasAttribute('aria-controls') ? document.getElementById(this.getAttribute('aria-controls')) : null;
+    return this.hasAttribute('aria-controls')
+      ? document.getElementById(this.getAttribute('aria-controls'))
+      : null;
   }
 
   get submitButton() {
-    return this._submitButton = this._submitButton || this.querySelector('[type="submit"]');
+    return (this._submitButton = this._submitButton || this.querySelector('[type="submit"]'));
   }
 
   getSelectedVariant() {
@@ -6726,10 +7320,14 @@ class ProductBundleForm extends HTMLFormElement {
 
     const product = this.closest('.product-card');
     const variant = this.getSelectedVariant();
-    variant.default_featured_media = this.hasAttribute('data-product-image') ? this.getAttribute('data-product-image') : '';
+    variant.default_featured_media = this.hasAttribute('data-product-image')
+      ? this.getAttribute('data-product-image')
+      : '';
 
     this.submitButton.removeAttribute('aria-busy');
-    (this.controlledElement ?? this).dispatchEvent(new CustomEvent('bundle:added', { bubbles: true, detail: { product: product, variant: variant } }));
+    (this.controlledElement ?? this).dispatchEvent(
+      new CustomEvent('bundle:added', { bubbles: true, detail: { product: product, variant: variant } }),
+    );
   }
 
   handleErrorMessage() {
@@ -6747,8 +7345,7 @@ class ProductBundleForm extends HTMLFormElement {
       if (text) {
         (submitButtonTextChild || submitButtonText).textContent = text;
       }
-    }
-    else {
+    } else {
       this.submitButton.removeAttribute('disabled');
       (submitButtonTextChild || submitButtonText).textContent = theme.variantStrings.addToBundle;
     }
@@ -6762,12 +7359,16 @@ class ProductBundleRemoveButton extends HTMLElement {
 
     this.addEventListener('click', (event) => {
       const variant = event.target.closest('[data-product-bundle-variant]');
-      (this.controlledElement ?? this).dispatchEvent(new CustomEvent('bundle:removed', { bubbles: true, detail: { variant: variant } }));
+      (this.controlledElement ?? this).dispatchEvent(
+        new CustomEvent('bundle:removed', { bubbles: true, detail: { variant: variant } }),
+      );
     });
   }
 
   get controlledElement() {
-    return this.hasAttribute('aria-controls') ? document.getElementById(this.getAttribute('aria-controls')) : null;
+    return this.hasAttribute('aria-controls')
+      ? document.getElementById(this.getAttribute('aria-controls'))
+      : null;
   }
 }
 customElements.define('product-bundle-remove-button', ProductBundleRemoveButton);
@@ -6782,7 +7383,9 @@ class ProductBundleToggleButton extends HTMLElement {
   }
 
   get controlledElement() {
-    return this.hasAttribute('aria-controls') ? document.getElementById(this.getAttribute('aria-controls')) : null;
+    return this.hasAttribute('aria-controls')
+      ? document.getElementById(this.getAttribute('aria-controls'))
+      : null;
   }
 }
 customElements.define('product-bundle-toggle-button', ProductBundleToggleButton);
@@ -6827,7 +7430,8 @@ class ProductBundle extends HTMLElement {
   }
 
   get template() {
-    return this._template = this._template || this.querySelector('[data-product-bundle-variant][available]').cloneNode(true);
+    return (this._template =
+      this._template || this.querySelector('[data-product-bundle-variant][available]').cloneNode(true));
   }
 
   onChangeHandler() {
@@ -6844,11 +7448,9 @@ class ProductBundle extends HTMLElement {
 
       if (inputValue < parseInt(target.getAttribute('data-min'))) {
         message = theme.quickOrderListStrings.minError.replace('[min]', target.getAttribute('data-min'));
-      }
-      else if (inputValue > parseInt(target.max)) {
+      } else if (inputValue > parseInt(target.max)) {
         message = theme.quickOrderListStrings.maxError.replace('[max]', target.max);
-      }
-      else if (inputValue % parseInt(target.step) !== 0) {
+      } else if (inputValue % parseInt(target.step) !== 0) {
         message = theme.quickOrderListStrings.stepError.replace('[step]', target.step);
       }
 
@@ -6866,21 +7468,21 @@ class ProductBundle extends HTMLElement {
     if (!validateQuantity) return;
 
     const data = {
-      items: this.variants.map(variant => ({
+      items: this.variants.map((variant) => ({
         id: variant.getAttribute('data-variant-id'),
-        quantity: variant.querySelector('quantity-input').value || 1
-      }))
+        quantity: variant.querySelector('quantity-input').value || 1,
+      })),
     };
 
     if (document.body.classList.contains('template-cart') || theme.settings.cartType === 'page') {
       theme.utils.postLink2(theme.routes.cart_add_url, {
         parameters: {
-          ...data
-        }
+          ...data,
+        },
       });
       return;
     }
-    
+
     event.preventDefault();
     if (this.submitButton.hasAttribute('aria-disabled')) return;
     this.activeElement = event.submitter || event.currentTarget;
@@ -6888,12 +7490,14 @@ class ProductBundle extends HTMLElement {
     this.handleErrorMessage();
 
     let sectionsToBundle = [];
-    document.documentElement.dispatchEvent(new CustomEvent('cart:bundled-sections', { bubbles: true, detail: { sections: sectionsToBundle } }));
-    
+    document.documentElement.dispatchEvent(
+      new CustomEvent('cart:bundled-sections', { bubbles: true, detail: { sections: sectionsToBundle } }),
+    );
+
     const body = JSON.stringify({
       ...data,
       sections: sectionsToBundle,
-      sections_url: window.location.pathname
+      sections_url: window.location.pathname,
     });
 
     this.submitButton.setAttribute('aria-disabled', 'true');
@@ -6904,12 +7508,14 @@ class ProductBundle extends HTMLElement {
       .then(async (parsedState) => {
         if (parsedState.status) {
           this.handleErrorMessage(parsedState.description);
-          document.dispatchEvent(new CustomEvent('ajaxProduct:error', {
-            detail: {
-              errorMessage: parsedState.description
-            }
-          }));
-          
+          document.dispatchEvent(
+            new CustomEvent('ajaxProduct:error', {
+              detail: {
+                errorMessage: parsedState.description,
+              },
+            }),
+          );
+
           const submitButtonText = this.submitButton.querySelector('.btn-text>span');
           if (!submitButtonText || !submitButtonText.hasAttribute('data-sold-out')) return;
           submitButtonText.innerText = submitButtonText.getAttribute('data-sold-out');
@@ -6918,15 +7524,22 @@ class ProductBundle extends HTMLElement {
           return;
         }
 
-        const cartJson = await (await fetch(theme.routes.cart_url, { ...theme.utils.fetchConfig('json', 'GET')})).json();
+        const cartJson = await (
+          await fetch(theme.routes.cart_url, { ...theme.utils.fetchConfig('json', 'GET') })
+        ).json();
         cartJson['sections'] = parsedState['sections'];
 
-        theme.pubsub.publish(theme.pubsub.PUB_SUB_EVENTS.cartUpdate, { source: 'product-bundle', cart: cartJson });
-        document.dispatchEvent(new CustomEvent('ajaxProduct:added', {
-          detail: {
-            product: parsedState
-          }
-        }));
+        theme.pubsub.publish(theme.pubsub.PUB_SUB_EVENTS.cartUpdate, {
+          source: 'product-bundle',
+          cart: cartJson,
+        });
+        document.dispatchEvent(
+          new CustomEvent('ajaxProduct:added', {
+            detail: {
+              product: parsedState,
+            },
+          }),
+        );
 
         this.cartDrawer?.show(this.activeElement);
         this.resetVariants();
@@ -6945,7 +7558,7 @@ class ProductBundle extends HTMLElement {
 
   handleErrorMessage(errorMessage = false) {
     if (this.hideErrors) return;
-    
+
     this.errorMessage = this.errorMessage || this.querySelector('.product-form__error-message');
     if (!this.errorMessage) return;
 
@@ -6997,7 +7610,7 @@ class ProductBundle extends HTMLElement {
   }
 
   updateProgressBar() {
-    const percent = 100 * this.bundleCount / this.bundleMin;
+    const percent = (100 * this.bundleCount) / this.bundleMin;
     const element = this.querySelector('[data-product-bundle-progress-bar]');
     element.style.setProperty('--progress', `${percent}%`);
   }
@@ -7020,7 +7633,9 @@ class ProductBundle extends HTMLElement {
     }
 
     if (variantElement) {
-      const preview_image = variant.featured_media ? variant.featured_media.preview_image.src : variant.default_featured_media;
+      const preview_image = variant.featured_media
+        ? variant.featured_media.preview_image.src
+        : variant.default_featured_media;
       const media = variantElement.querySelector('[data-product-bundle-variant-media]');
       if (preview_image.length > 0) {
         media.innerHTML = `<img src="${this.getResizedImageSrc(preview_image, 180)}" srcset="${this.getResizedImageSrc(preview_image, 180)} 180w, ${this.getResizedImageSrc(preview_image, 360)} 360w, ${this.getResizedImageSrc(preview_image, 540)} 540w" loading="lazy" is="lazy-image" />`;
@@ -7030,13 +7645,19 @@ class ProductBundle extends HTMLElement {
       content.innerHTML = `
         <div class="flex flex-col gap-1">
           <p class="horizontal-product__title font-medium text-base leading-tight">${product.querySelector('[data-product-bundle-title]').textContent}</p>
-          ${variant.options.length > 0 ? `
+          ${
+            variant.options.length > 0
+              ? `
             <ul class="grid gap-1d5">
-              ${variant.options.map(option => {
-                return `<li class="text-xs text-opacity leading-tight">${option}</li>`;
-              }).join('')}
+              ${variant.options
+                .map((option) => {
+                  return `<li class="text-xs text-opacity leading-tight">${option}</li>`;
+                })
+                .join('')}
             </ul>
-          ` : ''}
+          `
+              : ''
+          }
         </div>
         <div class="price text-sm flex flex-wrap gap-1d5" data-price="${variant.price}" data-product-bundle-variant-price>
           ${theme.Currency.formatMoney(variant.price, theme.settings.moneyFormat)}
@@ -7059,15 +7680,15 @@ class ProductBundle extends HTMLElement {
     variant.removeAttribute('data-variant-id');
     variant.querySelector('[data-product-bundle-variant-media]').innerHTML = '';
     variant.querySelector('[data-product-bundle-variant-media]').classList.remove('loading');
-    variant.querySelector('[data-product-bundle-variant-content]').innerHTML = '<span class="horizontal-product__skeleton"></span><span class="horizontal-product__skeleton"></span>';
+    variant.querySelector('[data-product-bundle-variant-content]').innerHTML =
+      '<span class="horizontal-product__skeleton"></span><span class="horizontal-product__skeleton"></span>';
     variant.querySelector('quantity-input').reset();
 
     this.bundleCount--;
 
     if (this.bundleCount < this.bundleMin) {
       this.submitButton.disabled = true;
-    }
-    else {
+    } else {
       variant.remove();
     }
     if (this.bundleCount < this.bundleMax) {
@@ -7098,8 +7719,11 @@ class ProductBundle extends HTMLElement {
     return this.querySelector('[data-product-bundle-variant][available]');
   }
 
-  getResizedImageSrc(src, size, crop = "center") {
-    return `${src}${src.includes("?")?"&":"?"}width=${size}&height=${size}&crop=${crop}`.replace(/\n|\r|\s/g, "");
+  getResizedImageSrc(src, size, crop = 'center') {
+    return `${src}${src.includes('?') ? '&' : '?'}width=${size}&height=${size}&crop=${crop}`.replace(
+      /\n|\r|\s/g,
+      '',
+    );
   }
 }
 customElements.define('product-bundle', ProductBundle);
@@ -7112,8 +7736,7 @@ class NumberCounter extends HTMLElement {
 
     if (!theme.config.isTouch || Shopify.designMode) {
       Motion.inView(this, this.init.bind(this), { margin: '200px 0px 200px 0px' });
-    }
-    else {
+    } else {
       new theme.initWhenVisible(this.init.bind(this));
     }
   }
@@ -7123,12 +7746,15 @@ class NumberCounter extends HTMLElement {
     this.initialized = true;
 
     const matches = this.textContent.trim().match(/\d+(?:[,. ]\d+)*/);
-    const toReplace = matches[0].replace(/[,\. ]+/, "");
+    const toReplace = matches[0].replace(/[,\. ]+/, '');
 
-    Motion.animate((progress) => {
-      const formattedString = Math.round(progress * parseInt(toReplace)).toString();
-      this.textContent = progress === 1 ? matches[0] : formattedString;
-    }, { duration: parseFloat(this.getAttribute('data-duration')), easing: [0.16, 1, 0.3, 1] });
+    Motion.animate(
+      (progress) => {
+        const formattedString = Math.round(progress * parseInt(toReplace)).toString();
+        this.textContent = progress === 1 ? matches[0] : formattedString;
+      },
+      { duration: parseFloat(this.getAttribute('data-duration')), easing: [0.16, 1, 0.3, 1] },
+    );
   }
 }
 customElements.define('number-counter', NumberCounter);
@@ -7139,14 +7765,13 @@ class ScrollingBanner extends HTMLElement {
 
     if (!theme.config.isTouch || Shopify.designMode) {
       Motion.inView(this, this.init.bind(this), { margin: '600px 0px 600px 0px' });
-    }
-    else {
+    } else {
       new theme.initWhenVisible(this.init.bind(this));
     }
   }
 
   get media() {
-    return this._media = this._media || Array.from(this.querySelectorAll('.image-with-text__image>.media'));
+    return (this._media = this._media || Array.from(this.querySelectorAll('.image-with-text__image>.media')));
   }
 
   get stickyElement() {
@@ -7163,7 +7788,7 @@ class ScrollingBanner extends HTMLElement {
     if (mql.matches) this.load();
     mql.onchange = (mql) => {
       mql.matches ? this.load() : this.unload();
-    }
+    };
   }
 
   setMediaHeight() {
@@ -7184,19 +7809,20 @@ class ScrollingBanner extends HTMLElement {
       if (index !== 0 && offsetTop < 0) {
         const mediaScrollTop = mediaHeight * (index - 1);
         if (Math.abs(offsetTop) > mediaScrollTop) {
-          let progress = 100 - Math.floor((Math.abs(offsetTop) - mediaScrollTop) / mediaHeight * 100);
+          let progress = 100 - Math.floor(((Math.abs(offsetTop) - mediaScrollTop) / mediaHeight) * 100);
           if (progress > 95) progress = 100;
           if (progress < 5) progress = 0;
 
           media.style.clipPath = `polygon(0 ${progress}%, 100% ${progress}%, 100% 100%, 0 100%)`;
 
-          const controlledElement = media.hasAttribute('aria-controls') ? document.getElementById(media.getAttribute('aria-controls')) : null;
+          const controlledElement = media.hasAttribute('aria-controls')
+            ? document.getElementById(media.getAttribute('aria-controls'))
+            : null;
           if (controlledElement) {
             if (progress === 100) controlledElement.classList.add('opacity-0', 'pointer-events-none');
             if (progress === 0) controlledElement.classList.remove('opacity-0', 'pointer-events-none');
           }
-        }
-        else {
+        } else {
           media.style.clipPath = '';
         }
       }
@@ -7282,7 +7908,9 @@ class SocialFeedButton extends APIButton {
   }
 
   get controlledElement() {
-    return this.hasAttribute('aria-controls') ? document.getElementById(this.getAttribute('aria-controls')) : null;
+    return this.hasAttribute('aria-controls')
+      ? document.getElementById(this.getAttribute('aria-controls'))
+      : null;
   }
 
   onButtonClick() {
@@ -7308,7 +7936,7 @@ class IconsCarousel extends HTMLDivElement {
 
   disconnectedCallback() {
     if (theme.config.isTouch) return;
-    
+
     this.removeEventListener('mouseenter', this.onEnterListener);
     this.removeEventListener('mouseleave', this.onLeaveListener);
   }
@@ -7316,14 +7944,14 @@ class IconsCarousel extends HTMLDivElement {
   onEnterHandler() {
     this.scrollTo({
       left: this.scrollWidth,
-      behavior: theme.config.motionReduced ? 'auto' : 'smooth'
+      behavior: theme.config.motionReduced ? 'auto' : 'smooth',
     });
   }
 
   onLeaveHandler() {
     this.scrollTo({
       left: 0,
-      behavior: theme.config.motionReduced ? 'auto' : 'smooth'
+      behavior: theme.config.motionReduced ? 'auto' : 'smooth',
     });
   }
 }

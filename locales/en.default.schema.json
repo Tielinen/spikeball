@@ -379,6 +379,9 @@
           "options__11": {
             "label": "900px"
           },
+          "options__14":{
+            "label":"1200px"
+          },
           "options__12": {
             "label": "Full screen"
           },

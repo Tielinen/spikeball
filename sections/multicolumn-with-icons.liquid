@@ -4,15 +4,66 @@
     --section-padding-bottom: {{ section.settings.padding_bottom }}px;
     {%- render 'section-variables', section: section -%}
   }
+
+
+  {% comment %}
+    Mobile CLS fix: reserve minimum height for icon/title/text to prevent layout shifts during load (fonts/icons rendering).
+  {% endcomment %}
+  {%- if section.settings.disable_mobile_carousel -%}
+    .text-with-icons {
+      display: grid;
+      gap: 1.25rem;
+    }
+
+    .text-with-icons .column {
+      width: 100%;
+    }
+
+    @media screen and (min-width: 1024px) {
+      .text-with-icons {
+      --multicolumn-template: repeat(4, minmax(0, 1fr));
+      grid-template-columns: var(--multicolumn-template);
+    }
+
+    .text-with-icons.grid--2 {
+      --multicolumn-template: repeat(2, minmax(0, 1fr));
+    }
+
+    .text-with-icons.grid--3 {
+      --multicolumn-template: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  @media screen and (max-width: 1023px) {
+    #shopify-section-{{ section.id }} .column__icon {
+      min-height: 25px
+    }
+
+    #shopify-section-{{ section.id }} .column__title {
+      min-height: 23px;
+    }
+
+    #shopify-section-{{ section.id }} .column__text {
+      min-height: 25px;
+    }
+  }
+  {%- endif -%}
 </style>
 
 <div class="section section--padding{% if section.settings.divider %} section--divider{% endif %}{% if section.settings.rounded %} section--rounded relative{% endif %}">
   <div class="page-width{% if section.settings.full_width %} page-width--full{% endif %} relative">
     {%- render 'section-heading', section: section -%}
 
-    <carousel-element
+    {%- assign wrapper_tag = 'carousel-element' -%}
+    {%- if section.settings.disable_mobile_carousel -%}
+      {%- assign wrapper_tag = 'div' -%}
+    {%- endif -%}
+
+    <{{ wrapper_tag }}
       class="text-with-icons {{ section.settings.style }} block lg:grid grid--{{ section.settings.columns }} relative z-1"
-      watch-css
+      {% unless section.settings.disable_mobile_carousel %}
+        watch-css
+      {% endunless %}
     >
       {%- liquid
         assign with_gradient = false
@@ -54,7 +105,7 @@
           </div>
         </div>
       {%- endfor -%}
-    </carousel-element>
+    </{{ wrapper_tag }}>
   </div>
 </div>
 
@@ -381,6 +432,47 @@
       "id": "rounded",
       "default": false,
       "label": "t:sections.global.settings.rounded.label"
+    },
+    {
+      "type": "header",
+      "content": "Mobile layout sizing (CLS stabilization)",
+      "info": "Min height settings apply only when 'Disable mobile carousel' is enabled. They reserve space to prevent layout shifts during load."
+    },
+    {
+      "type": "checkbox",
+      "id": "disable_mobile_carousel",
+      "label": "Disable mobile carousel",
+      "default": false
+    },
+    {
+      "type": "range",
+      "id": "mobile_icon_min_height",
+      "min": 16,
+      "max": 48,
+      "step": 1,
+      "unit": "px",
+      "label": "Icon min height",
+      "default": 25
+    },
+    {
+      "type": "range",
+      "id": "mobile_title_min_height",
+      "min": 16,
+      "max": 60,
+      "step": 1,
+      "unit": "px",
+      "label": "Title min height",
+      "default": 23
+    },
+    {
+      "type": "range",
+      "id": "mobile_text_min_height",
+      "min": 16,
+      "max": 80,
+      "step": 1,
+      "unit": "px",
+      "label": "Text min height",
+      "default": 25
     }
   ],
   "blocks": [
@@ -741,10 +833,7 @@
     }
   ],
   "disabled_on": {
-    "groups": [
-      "header",
-      "custom.overlay"
-    ]
+    "groups": ["header", "custom.overlay"]
   }
 }
 {% endschema %}

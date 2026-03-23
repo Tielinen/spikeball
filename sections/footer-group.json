@@ -55,7 +55,7 @@
       ],
       "settings": {
         "style": "with-border",
-        "columns": 4,
+        "columns": 3,
         "text_alignment": "left",
         "heading": "",
         "heading_size": "title-md",
@@ -81,7 +81,11 @@
         "padding_bottom": 60,
         "divider": true,
         "full_width": false,
-        "rounded": false
+        "rounded": false,
+        "disable_mobile_carousel": true,
+        "mobile_icon_min_height": 25,
+        "mobile_title_min_height": 23,
+        "mobile_text_min_height": 25
       }
     },
     "footer": {

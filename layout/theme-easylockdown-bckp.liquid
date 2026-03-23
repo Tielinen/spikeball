@@ -2,17 +2,16 @@
 <!doctype html>
 <html class="no-js" lang="{{ request.locale.iso_code }}" dir="{{ direction }}">
   <head>
-  {% comment %}
- {% endcomment %}
-<meta name="viewport" content="width=device-width, initial-scale=1">
-{% render 'hyperspeed-imports' %}
+    {% comment %}
+    {% endcomment %}
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    {% render 'hyperspeed-imports' %}
 
     {% comment %}
-      
     {% endcomment %}
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
-    
+
     <meta name="theme-color" content="{{ settings.color_button_background }}">
     <link rel="canonical" href="{{ canonical_url }}">
     <link rel="preconnect" href="https://cdn.shopify.com" crossorigin>
@@ -21,6 +20,9 @@
     <link rel="dns-prefetch" href="https://ajax.googleapis.com">
     <link rel="dns-prefetch" href="https://maps.googleapis.com">
     <link rel="dns-prefetch" href="https://maps.gstatic.com">
+    <link rel="preconnect" href="https://cdn-widgetsrepository.yotpo.com">
+    <meta name="cf-2fa-verify" content="ef5574ec8c4d325">
+
     {% # theme-check-enable RemoteAsset %}
 
     {%- if settings.favicon != blank -%}

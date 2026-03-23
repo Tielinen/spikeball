@@ -3785,7 +3785,9 @@ html:not(.touch) .mouse-cursor.active.pressed .icon {
 .media--900px {
   height: 585px
 }
-
+.media--1200px{
+  height:1200px;
+}
 .media--100vh {
   height: 100vh
 }
@@ -8149,6 +8151,8 @@ details.active .drawer__promotions .mega-menu__item,
 .js .footer-overlay {
   opacity: 0.8;
   height: var(--section-padding-top);
+  min-height:var(--section-padding-top);
+    contain-intrinsic-size: var(--section-padding-top);
   background-image: linear-gradient(to bottom, rgb(var(--color-background)), rgb(var(--color-background)/ 0));
   inset-block-start: calc(-1 * var(--border-radius));
 }
@@ -8202,12 +8206,16 @@ details.active .drawer__promotions .mega-menu__item,
 .footer__logo img {
   max-width: calc(var(--image-width) * 0.75);
   max-height: calc(var(--image-height) * 0.75);
+  min-height:50px;
+  min-width:174px;
 }
 
 @media screen and (min-width: 1024px) {
   .footer__logo img {
     max-width: var(--image-width);
     max-height: var(--image-height);
+    min-height:50px;
+  min-width:174px;
   }
 }
 

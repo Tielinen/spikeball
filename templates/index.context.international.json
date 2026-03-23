@@ -13,10 +13,63 @@
     "market": "international"
   },
   "sections": {
-    "slideshow": {
-      "settings": {},
+    "slideshow_UH8WRM": {
+      "type": "slideshow",
+      "disabled": false,
+      "settings": {
+        "autoplay": true,
+        "autoplay_speed": 7,
+        "show_navigation": true,
+        "image_height": "1200px",
+        "banner_object_fit_desktop": "cover",
+        "banner_object_fit_tablet": "contain",
+        "banner_object_fit_mobile": "cover",
+        "content_width": "small",
+        "header-2d1ac48b3ee30e553454614b63e78477": null,
+        "image_height_mobile": "500px",
+        "header-0480a2be27a8efb985c91418d2b4f75d": null,
+        "color_text": "#ffffff",
+        "color_background": "#ffffff",
+        "gradient_background": "",
+        "color_button_text": "#000000",
+        "color_button_background": "#fee100",
+        "color_button_gradient": "",
+        "color_overlay": "#000000",
+        "overlay_opacity": 5,
+        "header-09022de792f040f22d9ade5f604de478": null,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "divider": false,
+        "full_width": true,
+        "rounded": false,
+        "enable_parallax": false,
+        "parallax_direction": "vertical"
+      },
       "blocks": {
-        "image_MwAXwJ": {
+        "image_4T77nJ": {
+          "type": "image",
+          "disabled": false,
+          "settings": {
+            "image": "shopify://shop_images/Egg-Hunt-Bigger-Box_2_1.jpg",
+            "button_position": "right",
+            "button_position_mobile": "right",
+            "image_position": "center center",
+            "image_mobile": "shopify://shop_images/Mobile-Egg-Hunt-NEW.jpg",
+            "header-300873d5660911a1f0e9c9a156182081": null,
+            "heading": "",
+            "sub_heading": "",
+            "heading_size": "title-lg tracking-heading",
+            "heading_tag": "h1",
+            "button_label": "",
+            "link_classes": "",
+            "button_font": "sans_serif_n4",
+            "button_link": "shopify://products/spikepong",
+            "button_style": "primary",
+            "button_external": false,
+            "button_icon": false
+          }
+        },
+        "image_Bx3jND": {
           "type": "image",
           "disabled": false,
           "settings": {
@@ -25,7 +78,7 @@
             "button_position_mobile": "center",
             "image_position": "center center",
             "image_mobile": "shopify://shop_images/Spring_Fixed_Mobile.png",
-            "header-359d4ae275a2f0e8abf0006c7b721b0a": null,
+            "header-300873d5660911a1f0e9c9a156182081": null,
             "heading": "",
             "sub_heading": "",
             "heading_size": "title-lg tracking-heading",
@@ -39,16 +92,16 @@
             "button_icon": false
           }
         },
-        "image_4i7UWR": {
+        "image_9Qqf4t": {
           "type": "image",
           "disabled": false,
           "settings": {
             "image": "shopify://shop_images/Spinrg_HP_Web.gif",
-            "button_position": "center-right",
-            "button_position_mobile": "right",
+            "button_position": "right",
+            "button_position_mobile": "center",
             "image_position": "center center",
             "image_mobile": "shopify://shop_images/Spring_HP_Mobile.gif",
-            "header-230c6c42b05a24ba8877e8b8a0726370": null,
+            "header-300873d5660911a1f0e9c9a156182081": null,
             "heading": "",
             "sub_heading": "",
             "heading_size": "title-lg tracking-heading",
@@ -62,24 +115,47 @@
             "button_icon": false
           }
         },
-        "image_LPfWc6": {
+        "image_97WabR": {
           "type": "image",
-          "disabled": true,
+          "disabled": false,
           "settings": {
-            "image": "shopify://shop_images/SpikePong_Holiday_Desktop-Hero_banner_V4_.2560x1440jpg.jpg",
+            "image": "shopify://shop_images/Good_Times_Ahead_HP.png",
             "button_position": "right",
-            "button_position_mobile": "right",
-            "image_position": "bottom left",
-            "image_mobile": "shopify://shop_images/SpikePong_Holiday_Mobile-Hero_banner_V4_1300x1800_1df8ca20-3880-41af-9c30-9319161e6ecd.jpg",
-            "header-944c5a962812b6cde92116eadb8e13be": null,
+            "button_position_mobile": "center",
+            "image_position": "center center",
+            "image_mobile": "shopify://shop_images/mobile-good-times.png",
+            "header-300873d5660911a1f0e9c9a156182081": null,
             "heading": "",
             "sub_heading": "",
-            "heading_size": "title-md",
-            "heading_tag": "h1",
-            "button_label": "Shop Gifts",
-            "link_classes": "holiday-btn",
+            "heading_size": "title-lg tracking-heading",
+            "heading_tag": "h2",
+            "button_label": "BUY NOW",
+            "link_classes": "spike-button",
             "button_font": "sans_serif_n4",
-            "button_link": "shopify://pages/holiday-lander-page-international",
+            "button_link": "shopify://products/titan-set",
+            "button_style": "primary",
+            "button_external": false,
+            "button_icon": false
+          }
+        },
+        "image_wNrJw6": {
+          "type": "image",
+          "disabled": false,
+          "settings": {
+            "image": "shopify://shop_images/Patch-Hoodie-Sale_Edit_1600x900_cc58d7f0-ccd4-4d4b-9123-340386964ede_1.jpg",
+            "button_position": "right",
+            "button_position_mobile": "center",
+            "image_position": "bottom center",
+            "image_mobile": "shopify://shop_images/Mobile-Hoodie-Patch_Edit_350x500_47db8346-8dc4-4011-87b4-455daa723eeb.png",
+            "header-300873d5660911a1f0e9c9a156182081": null,
+            "heading": "",
+            "sub_heading": "",
+            "heading_size": "title-lg tracking-heading",
+            "heading_tag": "h2",
+            "button_label": "BUY NOW",
+            "link_classes": "spike-button",
+            "button_font": "sans_serif_n4",
+            "button_link": "shopify://products/spikeball-signature-patch-hoodie-gray",
             "button_style": "primary",
             "button_external": false,
             "button_icon": false
@@ -87,11 +163,24 @@
         }
       },
       "block_order": [
-        "image_MwAXwJ",
-        "image_4i7UWR",
-        "image_LPfWc6",
-        "image_tLi3gF"
-      ]
+        "image_4T77nJ",
+        "image_Bx3jND",
+        "image_9Qqf4t",
+        "image_97WabR",
+        "image_wNrJw6"
+      ],
+      "name": "Dynamic Hero - Slideshow"
     }
-  }
+  },
+  "order": [
+    "slideshow_UH8WRM",
+    "rich_text_gXbVid",
+    "featured-collections",
+    "collection-list",
+    "rich-text-1",
+    "video-with-text-overlay",
+    "shop-the-feed",
+    "testimonials_P8Lmjm",
+    "17457707526307583d"
+  ]
 }
