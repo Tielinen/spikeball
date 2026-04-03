@@ -23,12 +23,12 @@
         "content_width": "small",
         "content_position": "md:items-center md:justify-center",
         "text_alignment": "center",
-        "header-66deb46dbd38217bd4d9f5435033bd08": null,
+        "header-0072d403f00c3ae6eb2c755e28f2f09a": null,
         "image_mobile": "shopify://shop_images/hero_titan_people01.jpg",
         "image_height_mobile": "500px",
         "content_position_mobile": "items-center justify-center",
         "text_alignment_mobile": "center",
-        "header-e2e81e9585380e627f72679b4b8f0c53": null,
+        "header-0fa469b25327101930ba851e1a0f2148": null,
         "color_text": "#ffffff",
         "color_highlight": "#e0a580",
         "gradient_highlight": "",
@@ -37,7 +37,7 @@
         "color_button_gradient": "",
         "color_overlay": "#171717",
         "overlay_opacity": 0,
-        "header-0e9b1aeb05326a922cc19d9d3e0d5fcf": null,
+        "header-9cbdcbdcaad255d529fd7da62789ed98": null,
         "padding_top": 20,
         "padding_bottom": 20,
         "divider": false,
@@ -76,7 +76,7 @@
             "text_max_size": 70,
             "text_font": "body",
             "secondary_color": false,
-            "header-29843b3c96114f37d0abbacc74714400": null,
+            "header-d77e7c151137fac6406017d5b0f022be": null,
             "highlighted_text": "none",
             "highlighted_scribble": "circle"
           }
@@ -114,9 +114,9 @@
         "banner_object_fit_tablet": "contain",
         "banner_object_fit_mobile": "cover",
         "content_width": "large",
-        "header-1c068ef0cd277a4b8294dd577a3c3e2f": null,
+        "header-0b5804a8ca95a6affcf18d681961c293": null,
         "image_height_mobile": "500px",
-        "header-762e643e3c022a206cb02db6c469e5bd": null,
+        "header-8026d845bc36ec3be43fcb783d6647c5": null,
         "color_text": "#ffffff",
         "color_background": "#ffffff",
         "gradient_background": "",
@@ -125,7 +125,7 @@
         "color_button_gradient": "",
         "color_overlay": "#000000",
         "overlay_opacity": 5,
-        "header-177e332179ec4d7ca74120ae6054ecb5": null,
+        "header-0d53059466ffc611368f591b40ba98b0": null,
         "padding_top": 0,
         "padding_bottom": 0,
         "divider": false,
@@ -144,7 +144,7 @@
             "button_position_mobile": "center",
             "image_position": "center center",
             "image_mobile": "shopify://shop_images/Spring_Fixed_Mobile.png",
-            "header-9696a4377484f1d026c4680d2c339a33": null,
+            "header-6833378cc236f9a415b19272b7e4a561": null,
             "heading": "",
             "sub_heading": "",
             "heading_size": "title-lg tracking-heading",
@@ -167,7 +167,7 @@
             "button_position_mobile": "center",
             "image_position": "center center",
             "image_mobile": "shopify://shop_images/Spring_HP_Mobile.gif",
-            "header-079dc720f7a9f76c80511026e120ca68": null,
+            "header-40241fb62ad7f02e38d495a4d47d4406": null,
             "heading": "",
             "sub_heading": "",
             "heading_size": "title-md",
@@ -190,7 +190,7 @@
             "button_position_mobile": "center",
             "image_position": "center center",
             "image_mobile": "shopify://shop_images/IMG_8143.png",
-            "header-5967f19ae56d5c4af1c3a297b05b2a06": null,
+            "header-f0751275d7c8d3af75798acde454b5ac": null,
             "heading": "",
             "sub_heading": "",
             "heading_size": "title-lg tracking-heading",
@@ -213,7 +213,7 @@
             "button_position_mobile": "center",
             "image_position": "center center",
             "image_mobile": "shopify://shop_images/SMASH_Holiday_HP_Mobile.png",
-            "header-956dc518095fbeb9a682204513afb2f0": null,
+            "header-50a2941f487a13212a184d9c60eea002": null,
             "heading": "",
             "sub_heading": "",
             "heading_size": "title-lg tracking-heading",
@@ -241,14 +241,14 @@
       "disabled": false,
       "settings": {
         "liquid": "<style>\n/* Móvil (default) */\n[id^=\"shopify-section-template--20340880277701__slideshow\"] > div > div > div > div > slideshow-words > div:nth-child(2) > div {\n  position: relative;\n  top: 20px;\n}\n\n/* Tablet (900px o menos) */\n@media (max-width: 900px) {\n  [id^=\"shopify-section-template--20340880277701__slideshow\"] > div > div > div > div > slideshow-words > div:nth-child(2) > div {\n    position: relative;\n    bottom: 65%;\n    top: unset;\n  }\n  \n  /* Para el primer elemento en tablet */\n  [id^=\"shopify-section-template--20340880277701__slideshow\"] > div > div > div > div > slideshow-words > div:nth-child(1) {\n    position: relative;\n    bottom: 30%;\n  }\n}\n\n/* BREAKPOINTS PARA SMASH-BUTTON */\n@media (min-width: 1024px) {\n  a.smash-button {\n    margin-right: 8% !important;\n  }\n}\n\n@media (min-width: 1280px) {\n  a.smash-button {\n    margin-right: 10% !important;\n  }\n}\n\n@media (min-width: 1440px) {\n  a.smash-button {\n    margin-right: 16% !important;\n  }\n  \n  /* Para el tercer elemento en desktop grande */\n  [id^=\"shopify-section-template--20340880277701__slideshow\"] > div > div > div > div > slideshow-words > div:nth-child(3) {\n    position: relative;\n    top: 20%;\n  }\n}\n</style>",
-        "header-1fac656e1b39a65ad60ef0f4b03dc8ed": null,
+        "header-e99310ff3fd7544c5a141e7c650f6eb7": null,
         "color_text": "",
         "color_background": "",
         "gradient_background": "",
         "color_button_text": "",
         "color_button_background": "",
         "color_button_gradient": "",
-        "header-14b436910734521c6d72435c360bf6bb": null,
+        "header-cc137df38ba104167da9fb774fda9cce": null,
         "padding_top": 72,
         "padding_bottom": 72,
         "divider": false,
@@ -262,7 +262,31 @@
     "featured-collections": {
       "settings": {},
       "blocks": {
+        "collection_hKAPkf": {
+          "settings": {
+            "products": [
+              "usa-weekender-set",
+              "spikeball-pro-set",
+              "spikebuoy-set",
+              "atlas-ball-10-pack",
+              "fourth-of-july-ball-bundle",
+              "spikebuoy-2-0",
+              "atlas-ball-2-pack",
+              "limited-weekender-promo-only-84-99-usd",
+              "spikeball-titan-set",
+              "spikeball-standard-3-ball-kit-best-seller"
+            ]
+          }
+        },
         "collection_UhpGUC": {
+          "disabled": true,
+          "settings": {}
+        },
+        "collection-1": {
+          "disabled": true,
+          "settings": {}
+        },
+        "collection-3": {
           "disabled": true,
           "settings": {}
         }

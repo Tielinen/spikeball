@@ -1,0 +1,77 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "context": {
+    "market": "united-kingdom"
+  },
+  "parent": "collection.gp-template-605892174160069175.json",
+  "sections": {
+    "featured_collection_ekPaW": {
+      "type": "featured-collection",
+      "disabled": false,
+      "settings": {
+        "collection": "",
+        "products": [
+          "spikeball-pro-kit",
+          "spikepong"
+        ],
+        "product_limit": 2,
+        "columns": 2,
+        "carousel_on_desktop": true,
+        "show_view_all": false,
+        "header-b21208b14f2d9ae6b12c6e39905752cd": null,
+        "columns_mobile": "1",
+        "swipe_on_mobile": true,
+        "header-539fa0a5fae16853d6fc6ecb0a7042d9": null,
+        "heading": "",
+        "heading_size": "title-md",
+        "heading_alignment": "text-left md:items-end md:flex-row",
+        "heading_tag": "h2",
+        "subheading": "",
+        "description": "",
+        "header-53c3358a8e5a49f15adb60365ee02f46": null,
+        "highlighted_text": "none",
+        "highlighted_scribble": "circle",
+        "header-7fa8c70781c22a0654c8709edfb4f3bf": null,
+        "color_text": "",
+        "color_background": "",
+        "gradient_background": "",
+        "color_highlight": "",
+        "gradient_highlight": "",
+        "color_button_text": "",
+        "color_button_background": "",
+        "color_button_gradient": "",
+        "header-aef414e7079bf22647f1a95c2616f560": null,
+        "padding_top": 72,
+        "padding_bottom": 72,
+        "divider": false,
+        "full_width": false,
+        "rounded": false
+      },
+      "blocks": {},
+      "block_order": [],
+      "name": "t:sections.featured-collection.presets.name"
+    },
+    "gp_section_605968174814331652": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
+    }
+  },
+  "order": [
+    "gp_section_605892179713327876",
+    "gp_section_605892180166312534",
+    "featured_collection_ekPaW",
+    "gp_section_605968174814331652",
+    "gp_section_605892180334084663",
+    "gp_section_606443537281581654",
+    "gp_section_605968392532263684"
+  ]
+}

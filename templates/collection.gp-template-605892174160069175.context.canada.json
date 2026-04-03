@@ -1,0 +1,100 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "context": {
+    "market": "canada"
+  },
+  "parent": "collection.gp-template-605892174160069175.json",
+  "sections": {
+    "featured_collection_j4jx4": {
+      "type": "featured-collection",
+      "disabled": false,
+      "settings": {
+        "collection": "",
+        "products": [
+          "spikeball-titan-set",
+          "the-rookie-kit",
+          "spikeball-pro-kit-1",
+          "spikeball-standard-3-ball-kit-best-seller"
+        ],
+        "product_limit": 6,
+        "columns": 4,
+        "carousel_on_desktop": true,
+        "show_view_all": false,
+        "header-bd8ad46aa9a1260565de40bb901f4390": null,
+        "columns_mobile": "1",
+        "swipe_on_mobile": true,
+        "header-3a4611b34618c2ce6ed7d993c6645300": null,
+        "heading": "",
+        "heading_size": "title-md",
+        "heading_alignment": "text-left md:items-end md:flex-row",
+        "heading_tag": "h2",
+        "subheading": "",
+        "description": "",
+        "header-89b9da51f75c56f57309eee6dc6a8b0e": null,
+        "highlighted_text": "none",
+        "highlighted_scribble": "circle",
+        "header-a078b4cab6e56adc0f5323d395f73bfc": null,
+        "color_text": "",
+        "color_background": "",
+        "gradient_background": "",
+        "color_highlight": "",
+        "gradient_highlight": "",
+        "color_button_text": "",
+        "color_button_background": "",
+        "color_button_gradient": "",
+        "header-7c0c98625f7da859931aeaab325c7887": null,
+        "padding_top": 72,
+        "padding_bottom": 72,
+        "divider": false,
+        "full_width": false,
+        "rounded": false
+      },
+      "blocks": {},
+      "block_order": [],
+      "name": "t:sections.featured-collection.presets.name"
+    },
+    "gp_section_605892180166312534": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
+    },
+    "gp_section_605968174814331652": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
+    },
+    "gp_section_605892180334084663": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
+    },
+    "gp_section_606443537281581654": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
+    },
+    "gp_section_605968392532263684": {
+      "settings": {
+        "ggOlmj1ds5y_childItem_0": "<p><span style=\"color:rgb(31,31,31);font-size:16px;\">Is Roundnet easy to learn?</span></p>"
+      },
+      "blocks": {}
+    }
+  },
+  "order": [
+    "gp_section_605892179713327876",
+    "featured_collection_j4jx4",
+    "gp_section_605892180166312534",
+    "gp_section_605968174814331652",
+    "gp_section_605892180334084663",
+    "gp_section_606443537281581654",
+    "gp_section_605968392532263684"
+  ]
+}
