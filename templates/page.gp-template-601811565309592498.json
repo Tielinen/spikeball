@@ -10,54 +10,54 @@
 {
   "sections": {
     "gp_section_601811604014629594": {
+      "type": "gp-section-601811604014629594",
       "settings": {
+        "section_preload": "true",
         "checksum": "755be2923c1bd45680f8ef96479ca6b978aa767b07f81f47c96990c662112381_1_1_0_0__1",
-        "ggMPteU6dTA_label": "<p>DOWNLOAD THE GAME</p>",
         "ggo_LoAF0zZ_text": "SPIKEBALL: THE VIDEOGAME",
         "ggwC5RcvkLw_text": "<p>Play loud. Spikeball Smash is a 1-4 player online party sport. Smash your way to victory on the beach, the quad, or the arena in fast-pace Perfect for friends, built for parties, and ready to pick up and play ew going solo.</p>",
-        "section_preload": "true"
-      },
-      "type": "gp-section-601811604014629594"
+        "ggMPteU6dTA_label": "<p>DOWNLOAD THE GAME</p>"
+      }
     },
     "gp_section_601827997921575642": {
+      "type": "gp-section-601827997921575642",
       "settings": {
         "checksum": "89ac1cacae3599412717e1169258788b64931dfb74568bb027ae17908c46a0b1_1_1_0_0__1"
-      },
-      "type": "gp-section-601827997921575642"
+      }
     },
     "gp_section_601828319859573682": {
+      "type": "gp-section-601828319859573682",
       "settings": {
         "checksum": "f8a4f6650e766556efba1333bad6b2df60373ca727f2a49075d6d001d9ec515e_1_1_0_0__1",
         "ggLPfe0ViJp_text": "PLAY SPIKEBALL SMASH",
         "ggV-q934T1G_text": "<p>Meet Spikeball Smash, the first ever spikeball video game. Made for 1-4 players, play at the beach, on the quad, or on tournament grounds and find your circle along the way.</p>",
         "ggousME1z-k_label": "<p>Download Now</p>"
-      },
-      "type": "gp-section-601828319859573682"
+      }
     },
     "gp_section_601828861411328730": {
+      "type": "gp-section-601828861411328730",
       "settings": {
         "checksum": "b4c062874afb0075becc3fdef2b6dbbcb22fca3e9ecf0833c480e593e3e30705_1_1_0_0__1",
-        "ggIPZDkuk5t_text": "Customizable Characters",
-        "ggOnkvQU3td_text": "Multiple Arenas",
-        "ggdSr39XVc9_text": "Local and Online Multiplayer (2-4)",
-        "ggfm4pTr_ZG_text": "Ranked and Casual Play",
         "ggiPh_AzbcI_text": "Game Features",
-        "ggqfn6RcHq-_text": "Cross Play with Consoles",
-        "ggwSwZFRAKA_text": "Only licensed Spikebal Video Game"
-      },
-      "type": "gp-section-601828861411328730"
+        "ggwSwZFRAKA_text": "Only licensed Spikebal Video Game",
+        "ggIPZDkuk5t_text": "Customizable Characters",
+        "ggdSr39XVc9_text": "Local and Online Multiplayer (2-4)",
+        "ggOnkvQU3td_text": "Multiple Arenas",
+        "ggfm4pTr_ZG_text": "Ranked and Casual Play",
+        "ggqfn6RcHq-_text": "Cross Play with Consoles"
+      }
     },
     "gp_section_601829121189741519": {
+      "type": "gp-section-601829121189741519",
       "settings": {
         "checksum": "8c0f71d4c83e3eed277cc43bc89bb4f4c2d272ac8cba1531263835e185d12bbe_1_1_0_0__1"
-      },
-      "type": "gp-section-601829121189741519"
+      }
     },
     "gp_section_601830030347076183": {
+      "type": "gp-section-601830030347076183",
       "settings": {
         "checksum": "7efe39e7b96e550cc6ec50695fe94bfe8f81e6a31bd0336c54b68fd2c625e71f_1_1_0_0__1"
-      },
-      "type": "gp-section-601830030347076183"
+      }
     }
   },
   "order": [

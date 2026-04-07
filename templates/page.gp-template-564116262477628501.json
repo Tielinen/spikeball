@@ -10,37 +10,37 @@
 {
   "sections": {
     "gp_section_564116262494536789": {
+      "type": "gp-section-564116262494536789",
       "settings": {
         "checksum": "93b5c88089353832db189b8ed172a2d14898908d355f8c6f42956eccb8634a8b_1_1_0_0__1"
-      },
-      "type": "gp-section-564116262494536789"
+      }
     },
     "gp_section_564116262511182933": {
+      "type": "gp-section-564116262511182933",
       "settings": {
+        "section_preload": "true",
         "checksum": "8de58da36b5a51f4b575d235487a927a8351c4dc33a64b760fbf505dab29ecf8_1_1_0_0__1",
-        "gg2b8oPnOdx_text": "Serving",
+        "ggOhkVVhT-t_text": "<strong>Welcome to Spikeschool</strong>",
+        "ggoV1fuhNOr_text": "<p><strong>Un-take a seat.</strong></p>",
         "gg7RtracmO8_text": "<strong>Passing</strong>",
         "ggEj4WuSrQo_text": "<strong>Hitting</strong>",
-        "ggOhkVVhT-t_text": "<strong>Welcome to Spikeschool</strong>",
         "ggg6JgWgOZQ_text": "Defense",
         "ggjGAhEgI8o_text": "<strong>Deception</strong>",
-        "ggoV1fuhNOr_text": "<p><strong>Un-take a seat.</strong></p>",
-        "section_preload": "true"
-      },
-      "type": "gp-section-564116262511182933"
+        "gg2b8oPnOdx_text": "Serving"
+      }
     },
     "gp_section_564116262511314005": {
+      "type": "gp-section-564116262511314005",
       "settings": {
         "checksum": "c3b5bf83dcba533d903b51927a0f12b55e90e937fc1285c4fce99f1a27ecdc38_1_1_0_0__1",
-        "ggD5Kwyz9aC_text": "<strong>Hitting drills&nbsp;alone</strong>",
-        "ggHfVPLprV0_text": "<strong>Hitting drills&nbsp;with a partner</strong>",
-        "ggUl7Rrs2kU_text": "<strong>Passing drills&nbsp;by yourself</strong>",
-        "ggWcbBJH-Ni_text": "<strong>Defense drills&nbsp;with a partner</strong>",
-        "gg_iK6q1Gl1_text": "<strong>More defensive&nbsp;drills with a partner</strong>",
         "ggsM2AEc9CD_text": "<span style=\"background-color:rgba(254,225,0,0);color:#FEE100;\">LEVEL UP</span><span style=\"background-color:rgba(254,225,0,0);\"> DRILLS</span>",
-        "ggz6TUE9VjJ_text": "<strong>Passing drills&nbsp;with a partner</strong>"
-      },
-      "type": "gp-section-564116262511314005"
+        "ggz6TUE9VjJ_text": "<strong>Passing drills&nbsp;with a partner</strong>",
+        "ggUl7Rrs2kU_text": "<strong>Passing drills&nbsp;by yourself</strong>",
+        "ggHfVPLprV0_text": "<strong>Hitting drills&nbsp;with a partner</strong>",
+        "ggD5Kwyz9aC_text": "<strong>Hitting drills&nbsp;alone</strong>",
+        "ggWcbBJH-Ni_text": "<strong>Defense drills&nbsp;with a partner</strong>",
+        "gg_iK6q1Gl1_text": "<strong>More defensive&nbsp;drills with a partner</strong>"
+      }
     }
   },
   "order": [

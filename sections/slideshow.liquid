@@ -100,35 +100,54 @@
                     paused
                   >
                     <picture class="banner_image_hero media media--height block w-full h-full relative overflow-hidden">
-                      {%- if block.settings.image != blank -%}
-                        {%- if block.settings.image_mobile -%}
-                          <source
-                            media="(max-width: 767px)"
-                            srcset="{{ block.settings.image_mobile | image_url: width: '400x' }} 400w, {{ block.settings.image_mobile | image_url: width: '600x' }} 600w, {{ block.settings.image_mobile | image_url: width: '800x' }} 800w, {{ block.settings.image_mobile | image_url: width: '1000x' }} 1000w"
-                            width="{{ block.settings.image_mobile.width }}"
-                            height="{{ block.settings.image_mobile.height }}"
-                          >
-                        {%- endif -%}
-                        {%- assign image_position = block.settings.image_position | default: 'center center' -%}
-                        {%- assign image_style = 'object-fit: var(--banner-object-fit); object-position: ' | append: image_position -%}
+  {%- if block.settings.image != blank -%}
+    {%- if block.settings.image_mobile -%}
+      <source
+        media="(max-width: 767px)"
+        srcset="{{ block.settings.image_mobile | image_url: width: '400x' }} 400w, {{ block.settings.image_mobile | image_url: width: '600x' }} 600w, {{ block.settings.image_mobile | image_url: width: '800x' }} 800w, {{ block.settings.image_mobile | image_url: width: '1000x' }} 1000w"
+        width="{{ block.settings.image_mobile.width }}"
+        height="{{ block.settings.image_mobile.height }}"
+      >
+    {%- endif -%}
 
-                        {{-
-                          block.settings.image
-                          | image_url: width: block.settings.image.width
-                          | image_tag:
-                            loading: loading,
-                            fetchpriority: fetchpriority,
-                            sizes: sizes,
-                            widths: '300,400,500,600,700,800,900,1000,1200,1400,1600,1800,2000,2200,2400,2600,2800,3000,3200',
-                            is: 'lazy-image',
-                            class: 'banner__image',
-                            style: image_style
-                        -}}
-                      {%- else -%}
-                        {%- capture placeholder -%}{% cycle 'lifestyle-1', 'lifestyle-2' %}{%- endcapture -%}
-                        {{- placeholder | placeholder_svg_tag: 'banner__image banner__overlay placeholder' -}}
-                      {%- endif -%}
-                    </picture>
+    {%- if block.settings.image_tablet -%}
+      <source
+        media="(min-width: 768px) and (max-width: 1023px)"
+        srcset="{{ block.settings.image_tablet | image_url: width: '768x' }} 768w, {{ block.settings.image_tablet | image_url: width: '1024x' }} 1024w"
+        width="{{ block.settings.image_tablet.width }}"
+        height="{{ block.settings.image_tablet.height }}"
+      >
+    {%- endif -%}
+
+    {%- if block.settings.image_laptop -%}
+      <source
+        media="(min-width: 1024px) and (max-width: 1439px)"
+        srcset="{{ block.settings.image_laptop | image_url: width: '1024x' }} 1024w, {{ block.settings.image_laptop | image_url: width: '1280x' }} 1280w, {{ block.settings.image_laptop | image_url: width: '1440x' }} 1440w"
+        width="{{ block.settings.image_laptop.width }}"
+        height="{{ block.settings.image_laptop.height }}"
+      >
+    {%- endif -%}
+
+    {%- assign image_position = block.settings.image_position | default: 'center center' -%}
+    {%- assign image_style = 'object-fit: var(--banner-object-fit); object-position: ' | append: image_position -%}
+
+    {{-
+      block.settings.image
+      | image_url: width: block.settings.image.width
+      | image_tag:
+        loading: loading,
+        fetchpriority: fetchpriority,
+        sizes: sizes,
+        widths: '300,400,500,600,700,800,900,1000,1200,1400,1600,1800,2000,2200,2400,2600,2800,3000,3200',
+        is: 'lazy-image',
+        class: 'banner__image',
+        style: image_style
+    -}}
+  {%- else -%}
+    {%- capture placeholder -%}{% cycle 'lifestyle-1', 'lifestyle-2' %}{%- endcapture -%}
+    {{- placeholder | placeholder_svg_tag: 'banner__image banner__overlay placeholder' -}}
+  {%- endif -%}
+</picture>
                   </animate-element>
                 </media-element>
                 <span class="banner__overlay absolute top-0 left-0 w-full h-full pointer-events-none"></span>
@@ -799,6 +818,16 @@
           "id": "image_mobile",
           "label": "t:sections.global.settings.image_mobile.label"
         },
+        {
+  "type": "image_picker",
+  "id": "image_tablet",
+  "label": "Image (tablet 768px–1023px)"
+},
+{
+  "type": "image_picker",
+  "id": "image_laptop",
+  "label": "Image (laptop 1024px–1439px)"
+},
         {
           "type": "header",
           "content": "t:sections.global.settings.header__heading.content"

@@ -10,48 +10,48 @@
 {
   "sections": {
     "gp_section_571805699361735904": {
+      "type": "gp-section-571805699361735904",
       "settings": {
+        "section_preload": "true",
         "checksum": "37e8ec04272496ae4d6c49db2faff7514d3d7d90d7d5a37500034f07a9c930c9_1_1_1_0__1",
-        "gg5ZVUh_Avv_label": "<p>Unlock the Preview</p>",
         "ggGvVL8ZV-7_text": "COMING SOON",
         "ggcnWDJNxX5_text": "<p>This new product drop is so next-level, we’re not even sure if we’re legally allowed to show you.</p>",
-        "ggmxWstvLB3_text": "<p>FOR AN EXCLUSIVE SNEAK PEEK</p>",
-        "section_preload": "true"
-      },
-      "type": "gp-section-571805699361735904"
+        "gg5ZVUh_Avv_label": "<p>Unlock the Preview</p>",
+        "ggmxWstvLB3_text": "<p>FOR AN EXCLUSIVE SNEAK PEEK</p>"
+      }
     },
     "gp_section_571806915340796800": {
+      "type": "gp-section-571806915340796800",
       "settings": {
         "checksum": "20493a70c3e1e3427e6cd756cda6b8dcded63b1831076dd084774aade53b6a90_1_1_1_0__1"
-      },
-      "type": "gp-section-571806915340796800"
+      }
     },
     "gp_section_571807057192158023": {
+      "type": "gp-section-571807057192158023",
       "settings": {
         "checksum": "04d3eb76528da8c73af1e33ad0ccc625e1f16e5224871ca0435101e4eb3a394c_1_1_1_0__1"
-      },
-      "type": "gp-section-571807057192158023"
+      }
     },
     "gp_section_571807674409157856": {
+      "type": "gp-section-571807674409157856",
       "settings": {
         "checksum": "e4c84e1cc15453d60a2cad9dd52f6dad1597229339a154352ff76824f51965e3_1_1_1_0__1",
         "ggxewDdOXQu_text": "<p>Yes, we're gatekeeping our own product. But you can enter your email below for a first look at our unboxing video. You know you're curious...</p>"
-      },
-      "type": "gp-section-571807674409157856"
+      }
     },
     "gp_section_571808049044390784": {
+      "type": "gp-section-571808049044390784",
       "settings": {
         "checksum": "db2e50cb8af1e690befad2877895073e82a8698c8fa418f3d0d7053b5129338b_1_1_1_0__1",
         "ggGXbXFUI5j_text": "Opt in for an exclusive preview",
         "ggXbJ11uleI_text": "<p>Want an early reveal? Leave us your email and we'll send you the official unboxing video. Plus, you'll be the first in line when this monster drops. 🔥🔥🔥</p>"
-      },
-      "type": "gp-section-571808049044390784"
+      }
     },
     "gp_section_571969460257162464": {
+      "type": "gp-section-571969460257162464",
       "settings": {
         "checksum": "5be2a1b5804c7ef93b77e666082c5e8fa36e2d2315885bb9a7cacbf59278de93_1_1_1_0__1"
-      },
-      "type": "gp-section-571969460257162464"
+      }
     }
   },
   "order": [

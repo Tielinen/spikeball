@@ -10,75 +10,75 @@
 {
   "sections": {
     "gp_section_564341386694886565": {
+      "type": "gp-section-564341386694886565",
       "settings": {
         "checksum": "7bcbe4b74f1cad9fca080bcad2a2b2f03d7b61b5d7f7c6783def176e354462fc_1_1_0_0__1",
         "ggqB2hNGH_M_text": "Ready to Be Part Of This Way Of Life?",
-        "ggtKWaqBDGb_label": "<p>See Communities Near You</p>",
-        "ggzgR2E16mM_text": "<p>Get 20% off your first Spikeball set and join the movement that’s getting students into the game.</p>"
-      },
-      "type": "gp-section-564341386694886565"
+        "ggzgR2E16mM_text": "<p>Get 20% off your first Spikeball set and join the movement that’s getting students into the game.</p>",
+        "ggtKWaqBDGb_label": "<p>See Communities Near You</p>"
+      }
     },
     "gp_section_564341386694952101": {
+      "type": "gp-section-564341386694952101",
       "settings": {
+        "section_preload": "true",
         "checksum": "7d8a2f784d4517aedfd2d1059b35eab2e7b13bb36ebfd5239324bb67b3657a84_1_1_0_0__1",
         "ggeAftDKg87_text": "Find Your Circle, <span style=\"color:#FEE100;\">Find Your Crew</span>",
-        "ggk-WodGbY-_text": "Where strangers become teammates, and teammates become family.",
-        "section_preload": "true"
-      },
-      "type": "gp-section-564341386694952101"
+        "ggk-WodGbY-_text": "Where strangers become teammates, and teammates become family."
+      }
     },
     "gp_section_564341386695017637": {
+      "type": "gp-section-564341386695017637",
       "settings": {
         "checksum": "aebdd6ea129c06012fb06e5be9eb9ebcf07f61a87ec069a6c7c95de37432706e_1_1_0_0__1",
-        "ggCpjGIPVGf_label": "<p>See Tournaments</p>",
         "gghba5jYr5e_text": "Local Roundnet Orgs",
-        "ggv3Fo3WF8f_text": "<p><strong>Build Your Local Scene</strong><br>From parking lot rallies to weekend tournaments, local roundnet orgs are the lifeblood of the game. We’re here with gear, exposure, and tools to keep the momentum going.</p>"
-      },
-      "type": "gp-section-564341386695017637"
+        "ggv3Fo3WF8f_text": "<p><strong>Build Your Local Scene</strong><br>From parking lot rallies to weekend tournaments, local roundnet orgs are the lifeblood of the game. We’re here with gear, exposure, and tools to keep the momentum going.</p>",
+        "ggCpjGIPVGf_label": "<p>See Tournaments</p>"
+      }
     },
     "gp_section_564341645114344613": {
+      "type": "gp-section-564341645114344613",
       "settings": {
         "checksum": "ce62cd9a82826c4e70ecd83bd210d6bbfe4c6ae3364024090a88b25c0732cd42_1_1_0_0__1",
-        "ggc_ads-6tO_text": "<p>From sandy beaches to neighborhood parks and college quads, Spikeball builds real communities for all ages and skill levels. &nbsp;<br>Wherever you are, find your people—or be the one to start the next big crew.</p>",
-        "ggdpYFWDwld_text": "Roundnet’s magic happens in the rallies, the laughs, and the lifelong friendships forged between points"
-      },
-      "type": "gp-section-564341645114344613"
+        "ggdpYFWDwld_text": "Roundnet’s magic happens in the rallies, the laughs, and the lifelong friendships forged between points",
+        "ggc_ads-6tO_text": "<p>From sandy beaches to neighborhood parks and college quads, Spikeball builds real communities for all ages and skill levels. &nbsp;<br>Wherever you are, find your people—or be the one to start the next big crew.</p>"
+      }
     },
     "gp_section_564345226496312485": {
+      "type": "gp-section-564345226496312485",
       "settings": {
         "checksum": "844d530e783c57ef0e782e94ca88eb34295b076327e217268e2e7a6b6a00df43_1_1_0_0__1",
         "ggDx5Re26l6_text": "PE Teachers",
         "ggoutEf5ao3_text": "<p><strong>Bring PE to Life with Spikeball</strong><br>Make movement unforgettable. Spikeball transforms your PE class into a fast-paced, team-building arena. With inclusive rules, minimal setup, and kits for every grade level, it’s more than exercise — it’s a game your students will beg to play again.</p>",
         "ggpJjdIfLbR_label": "<p>Equip Your Class</p>"
-      },
-      "type": "gp-section-564345226496312485"
+      }
     },
     "gp_section_564345361720673445": {
+      "type": "gp-section-564345361720673445",
       "settings": {
         "checksum": "f6b232e59aeb08383380254653499705abcade96402fb2e85572d8eea5b3f32b_1_1_0_0__1",
         "ggZXQ_4OpCq_text": "College Clubs",
-        "gggB7MrEsYL_label": "<p>Join the Club</p>",
-        "ggmfrFVy953_text": "<p><strong>Campus Legends Start Here</strong><br>From dorm-room duels to 2am quad showdowns, college clubs are where Spikeball becomes a lifestyle. We supply the hype with exclusive club kits, ranking boards, and discounts — you bring the energy.</p>"
-      },
-      "type": "gp-section-564345361720673445"
+        "ggmfrFVy953_text": "<p><strong>Campus Legends Start Here</strong><br>From dorm-room duels to 2am quad showdowns, college clubs are where Spikeball becomes a lifestyle. We supply the hype with exclusive club kits, ranking boards, and discounts — you bring the energy.</p>",
+        "gggB7MrEsYL_label": "<p>Join the Club</p>"
+      }
     },
     "gp_section_564345422068319027": {
+      "type": "gp-section-564345422068319027",
       "settings": {
         "checksum": "d0af547e4c75d0677c7c8f88a203ca2f7266f0b56b3f6a8057cb80aa3f0aaa55_1_1_0_0__1",
         "ggNd0o0cc0O_text": "Faith Groups &amp; Camps",
         "ggOQSnvRans_text": "<p><strong>Where Play Meets Purpose</strong><br>Spikeball brings joyful connection to summer camps, youth retreats, and church groups. We make it easy for leaders to inspire teamwork, friendship, and movement through play.</p>",
         "ggc3AxkkuJZ_label": "<p>Bring It to Camp</p>"
-      },
-      "type": "gp-section-564345422068319027"
+      }
     },
     "gp_section_564345443006284595": {
+      "type": "gp-section-564345443006284595",
       "settings": {
         "checksum": "724cb0bb0ab5b0178d2665a88802a57ee216b05fb1cc4cad9cee3f08d6cc7584_1_1_0_0__1",
-        "gg8BzNNMEhp_text": "<p><strong>Unplug Your Teen. Reconnect Outside.</strong><br>Spikeball is movement wrapped in fun — a clever way to get your teen off screens and into laughter. No awkward “go play outside” speeches here — just a game that builds connection, confidence, and healthy habits.</p>",
         "gg8Y9jehS5y_text": "Moms With Teens",
+        "gg8BzNNMEhp_text": "<p><strong>Unplug Your Teen. Reconnect Outside.</strong><br>Spikeball is movement wrapped in fun — a clever way to get your teen off screens and into laughter. No awkward “go play outside” speeches here — just a game that builds connection, confidence, and healthy habits.</p>",
         "ggfRA4WGQV8_label": "<p>Get Them Moving</p>"
-      },
-      "type": "gp-section-564345443006284595"
+      }
     }
   },
   "order": [

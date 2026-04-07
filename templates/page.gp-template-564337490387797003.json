@@ -10,45 +10,45 @@
 {
   "sections": {
     "gp_section_564337490454905867": {
+      "type": "gp-section-564337490454905867",
       "settings": {
         "checksum": "9a6cb90a4c8b84ff9dd59390740b9b1726d8c1639a2ed8b3f36208c0af8afc01_1_1_0_0__1",
         "ggqB2hNGH_M_text": "Ready to Be Part Of This Way Of Life?",
-        "ggtKWaqBDGb_label": "<p>Join the Movement</p>",
-        "ggzgR2E16mM_text": "<p>Get 20% off your first Spikeball set and join the movement that’s getting students into the game.</p>"
-      },
-      "type": "gp-section-564337490454905867"
+        "ggzgR2E16mM_text": "<p>Get 20% off your first Spikeball set and join the movement that’s getting students into the game.</p>",
+        "ggtKWaqBDGb_label": "<p>Join the Movement</p>"
+      }
     },
     "gp_section_564337490454971403": {
+      "type": "gp-section-564337490454971403",
       "settings": {
+        "section_preload": "true",
         "checksum": "8d12ba2515f6f15efbded3690dfce76a9f7ac0b75eb1921d01d633d2b9047da2_1_1_0_0__1",
         "ggeAftDKg87_text": "Roll With a Crew, Rally Like a Legend",
-        "ggk-WodGbY-_text": "Where circles are formed, and legends are made.",
-        "section_preload": "true"
-      },
-      "type": "gp-section-564337490454971403"
+        "ggk-WodGbY-_text": "Where circles are formed, and legends are made."
+      }
     },
     "gp_section_564339976100119563": {
+      "type": "gp-section-564339976100119563",
       "settings": {
         "checksum": "3d9a5a45b8f76064942793db70d3ce76f4a1b03f92cb871c3a8063978bccd46a_1_1_0_0__1",
-        "gg-yfHVI2B9_text": "Bring The Heat",
-        "gg2W5RVpsRq_text": "Communities",
-        "gg2chxU4R0R_text": "<p>Find official tournaments and events. Time to show 'em what you got.</p>",
-        "gg4hyJjPTqg_text": "<p>Get the lowdown on the official roundnet rules. Know 'em, live 'em, dominate with 'em.</p>",
-        "gg8FHDXF2lI_text": "<p>From parking lot pickup games to late-night campus battles, college is where Spikeball becomes a way of life. &nbsp;</p><p><br>Fuel your energy, make your mark, and join <strong>97% of FOMO-fueled</strong> campus warriors who've found their people through the game. &nbsp;</p><p><br>With starter kits, leaderboards, and exclusive discounts, it’s time to rally harder, study smarter, and build a crew that plays forever.</p>",
-        "ggA2dTwis2p_text": "Roll With a Crew",
-        "ggGGpetzGPk_text": "<p>Link up with existing clubs and players near you. Less searching, more playing.</p>",
         "ggGu1JB39XW_text": "Ready to Spike Your Teen’s World?",
-        "ggL4sY07jSb_text": "<p>Ready to lead the charge? We gotchu. Here’s how to start your own roundnet club on campus.</p>",
-        "ggWU5l1nfRG_text": "<p>Tips 'n tricks to make your club epic and keep the good vibes rolling.</p>",
-        "ggc8tSXVXIZ_text": "<p>Discover pick-up games, leagues, and other ways to get your roundnet fix.</p>",
-        "ggffSeuboxS_text": "Find Your Scene",
-        "ggkT1wtTiFk_text": "Clubs",
-        "ggneWzZwSPn_text": "Competitions",
+        "gg8FHDXF2lI_text": "<p>From parking lot pickup games to late-night campus battles, college is where Spikeball becomes a way of life. &nbsp;</p><p><br>Fuel your energy, make your mark, and join <strong>97% of FOMO-fueled</strong> campus warriors who've found their people through the game. &nbsp;</p><p><br>With starter kits, leaderboards, and exclusive discounts, it’s time to rally harder, study smarter, and build a crew that plays forever.</p>",
         "ggzI1842UIm_childItem_0": "<p>Start a campus club with Spikeball’s support &nbsp;</p>",
         "ggzI1842UIm_childItem_1": "<p>Track rankings and player achievements &nbsp;</p>",
-        "ggzI1842UIm_childItem_2": "<p>Get exclusive discounts for students</p>"
-      },
-      "type": "gp-section-564339976100119563"
+        "ggzI1842UIm_childItem_2": "<p>Get exclusive discounts for students</p>",
+        "ggkT1wtTiFk_text": "Clubs",
+        "ggA2dTwis2p_text": "Roll With a Crew",
+        "ggL4sY07jSb_text": "<p>Ready to lead the charge? We gotchu. Here’s how to start your own roundnet club on campus.</p>",
+        "ggWU5l1nfRG_text": "<p>Tips 'n tricks to make your club epic and keep the good vibes rolling.</p>",
+        "gg2W5RVpsRq_text": "Communities",
+        "ggffSeuboxS_text": "Find Your Scene",
+        "ggGGpetzGPk_text": "<p>Link up with existing clubs and players near you. Less searching, more playing.</p>",
+        "ggc8tSXVXIZ_text": "<p>Discover pick-up games, leagues, and other ways to get your roundnet fix.</p>",
+        "ggneWzZwSPn_text": "Competitions",
+        "gg-yfHVI2B9_text": "Bring The Heat",
+        "gg2chxU4R0R_text": "<p>Find official tournaments and events. Time to show 'em what you got.</p>",
+        "gg4hyJjPTqg_text": "<p>Get the lowdown on the official roundnet rules. Know 'em, live 'em, dominate with 'em.</p>"
+      }
     }
   },
   "order": [

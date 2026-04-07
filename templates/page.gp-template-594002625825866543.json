@@ -10,82 +10,82 @@
 {
   "sections": {
     "gp_section_594002625993638703": {
+      "type": "gp-section-594002625993638703",
       "settings": {
         "checksum": "801bb2d2541b331bf618352ebd1283a3487e690261334ea27e4fd7e676def977_1_1_0_0__1",
         "ggI5wNhycII_text": "<p>Give the family something better than polite smiles and forced fun. Spikepong guarantees laughter, chaos, and a story they'll still be talking about next year.</p>",
-        "ggIemkLSbo1_label": "View Product",
-        "ggIemkLSbo1_outOfStockLabel": "Out of stock",
-        "ggIemkLSbo1_unavailableLabel": "Unavailable",
-        "ggIemkLSbo1_variantSelectionRequiredMessage": "Please select a variant to add product to cart",
         "ggrSMz43kvm_label": "Add to cart",
         "ggrSMz43kvm_outOfStockLabel": "Out of stock",
         "ggrSMz43kvm_unavailableLabel": "Unavailable",
-        "ggrSMz43kvm_variantSelectionRequiredMessage": "Please select a variant to add product to cart"
-      },
-      "type": "gp-section-594002625993638703"
+        "ggrSMz43kvm_variantSelectionRequiredMessage": "Please select a variant to add product to cart",
+        "ggIemkLSbo1_label": "View Product",
+        "ggIemkLSbo1_outOfStockLabel": "Out of stock",
+        "ggIemkLSbo1_unavailableLabel": "Unavailable",
+        "ggIemkLSbo1_variantSelectionRequiredMessage": "Please select a variant to add product to cart"
+      }
     },
     "gp_section_594002625993704239": {
+      "type": "gp-section-594002625993704239",
       "settings": {
+        "section_preload": "true",
         "checksum": "ec185a5c673a871298a22c39583b945ad01244c672615c91c1a0df37673aca9d_1_1_0_0__1",
-        "gg6yhBCyZef_label": "<p>Shop bundles</p>",
-        "ggVUoaeuC5p_text": "And Gift like a Champion",
         "ggj16oxCIGl_text": "Win the Holidays",
-        "section_preload": "true"
-      },
-      "type": "gp-section-594002625993704239"
+        "ggVUoaeuC5p_text": "And Gift like a Champion",
+        "gg6yhBCyZef_label": "<p>Shop bundles</p>"
+      }
     },
     "gp_section_594002625993835311": {
+      "type": "gp-section-594002625993835311",
       "settings": {
         "checksum": "7040fd9b7240aa204c65fb4831941a6d3603fbe58005eb1edfdc6cd869433fdb_1_1_0_0__1"
-      },
-      "type": "gp-section-594002625993835311"
+      }
     },
     "gp_section_594002625993900847": {
+      "type": "gp-section-594002625993900847",
       "settings": {
         "checksum": "dc7ca7209ed469e09559b4e5c4af2cce95bcd1fd037fa02109460d50cb5ed618_1_1_0_0__1",
-        "ggC5lLgV1ez_text": "<p>The holidays aren’t just all cocoa and caroling. They’re a competition. So be the person who turns family gatherings into highlight reels. The one who gifts glory, chaos, and bragging rights in a box. The one who wins the holidays – by gifting Spikeball.</p>",
-        "ggdgvLQ4Y3l_text": "<strong>EARN THE TITLE OF </strong><span style=\"color:#FEE100;\"><strong>GREATEST GIFT GIVER</strong></span>"
-      },
-      "type": "gp-section-594002625993900847"
+        "ggdgvLQ4Y3l_text": "<strong>EARN THE TITLE OF </strong><span style=\"color:#FEE100;\"><strong>GREATEST GIFT GIVER</strong></span>",
+        "ggC5lLgV1ez_text": "<p>The holidays aren’t just all cocoa and caroling. They’re a competition. So be the person who turns family gatherings into highlight reels. The one who gifts glory, chaos, and bragging rights in a box. The one who wins the holidays – by gifting Spikeball.</p>"
+      }
     },
     "gp_section_594002625993966383": {
+      "type": "gp-section-594002625993966383",
       "settings": {
         "checksum": "7d8be8448974599d0a7ad08e03a1bc82c4c1811d122cea9428f9b3988548038b_1_1_0_0__1",
-        "gg1DC7pUsL5_label": "<p>View Product</p>",
-        "gg2XIYQQ3OK_label": "Add to cart",
-        "gg2XIYQQ3OK_outOfStockLabel": "Out of stock",
-        "gg2XIYQQ3OK_unavailableLabel": "Unavailable",
-        "gg2XIYQQ3OK_variantSelectionRequiredMessage": "Please select a variant to add product to cart",
-        "gg2kZuWVJ5o_text": "<p>Get 15% off when you buy the Bundle</p>",
-        "gg5O47N9ghL_text": "<p>Snag this deal for the competitor in your life. So they can go big or go home (but preferably both)</p>",
-        "gg5xoQOFJwo_text": "<p>Bundle up and get 6 atlas balls so you can keep those rallies going.</p>",
-        "gg99Ih-aK8e_label": "<p>View Product</p>",
-        "ggMPlPIp8DQ_text": "Champ Starter Pack",
-        "ggSt7h5DMXJ_label": "Add to cart",
-        "ggSt7h5DMXJ_outOfStockLabel": "Out of stock",
-        "ggSt7h5DMXJ_unavailableLabel": "Unavailable",
-        "ggSt7h5DMXJ_variantSelectionRequiredMessage": "Please select a variant to add product to cart",
         "ggUGSWl2OxG_text": "<span style=\"font-size:px;\">OR</span>",
         "ggXtSQeeziA_text": "SHOP BUNDLES<br><span style=\"color:#FEE100;\">FOR MORE SAVINGS</span>",
-        "gge28RbvcG__text": "Balls Balls Balls",
-        "gghfV1oVeWS_label": "<p>View Product</p>",
-        "ggsc88t6_d4_text": "<p>Get 15% off when you buy the Bundle</p>",
+        "ggMPlPIp8DQ_text": "Champ Starter Pack",
+        "gg5O47N9ghL_text": "<p>Snag this deal for the competitor in your life. So they can go big or go home (but preferably both)</p>",
         "ggtDOLhJ2QF_label": "Add to cart",
         "ggtDOLhJ2QF_outOfStockLabel": "Out of stock",
         "ggtDOLhJ2QF_unavailableLabel": "Unavailable",
         "ggtDOLhJ2QF_variantSelectionRequiredMessage": "Please select a variant to add product to cart",
-        "ggtF2Q0QRpd_label": "Add to cart",
-        "ggtF2Q0QRpd_outOfStockLabel": "Out of stock",
-        "ggtF2Q0QRpd_unavailableLabel": "Unavailable",
-        "ggtF2Q0QRpd_variantSelectionRequiredMessage": "Please select a variant to add product to cart",
+        "ggxIPhWKfrt_label": "<p>View Product</p>",
         "ggtkj0GV5F8_label": "Add to cart",
         "ggtkj0GV5F8_outOfStockLabel": "Out of stock",
         "ggtkj0GV5F8_unavailableLabel": "Unavailable",
         "ggtkj0GV5F8_variantSelectionRequiredMessage": "Please select a variant to add product to cart",
-        "ggxIPhWKfrt_label": "<p>View Product</p>",
-        "ggyNQ38t2e9_label": "<p>View Product</p>"
-      },
-      "type": "gp-section-594002625993966383"
+        "gg1DC7pUsL5_label": "<p>View Product</p>",
+        "ggsc88t6_d4_text": "<p>Get 15% off when you buy the Bundle</p>",
+        "gge28RbvcG__text": "Balls Balls Balls",
+        "gg5xoQOFJwo_text": "<p>Bundle up and get 6 atlas balls so you can keep those rallies going.</p>",
+        "gg2XIYQQ3OK_label": "Add to cart",
+        "gg2XIYQQ3OK_outOfStockLabel": "Out of stock",
+        "gg2XIYQQ3OK_unavailableLabel": "Unavailable",
+        "gg2XIYQQ3OK_variantSelectionRequiredMessage": "Please select a variant to add product to cart",
+        "gghfV1oVeWS_label": "<p>View Product</p>",
+        "ggSt7h5DMXJ_label": "Add to cart",
+        "ggSt7h5DMXJ_outOfStockLabel": "Out of stock",
+        "ggSt7h5DMXJ_unavailableLabel": "Unavailable",
+        "ggSt7h5DMXJ_variantSelectionRequiredMessage": "Please select a variant to add product to cart",
+        "ggyNQ38t2e9_label": "<p>View Product</p>",
+        "ggtF2Q0QRpd_label": "Add to cart",
+        "ggtF2Q0QRpd_outOfStockLabel": "Out of stock",
+        "ggtF2Q0QRpd_unavailableLabel": "Unavailable",
+        "ggtF2Q0QRpd_variantSelectionRequiredMessage": "Please select a variant to add product to cart",
+        "gg99Ih-aK8e_label": "<p>View Product</p>",
+        "gg2kZuWVJ5o_text": "<p>Get 15% off when you buy the Bundle</p>"
+      }
     }
   },
   "order": [

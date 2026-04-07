@@ -23,12 +23,12 @@
         "content_width": "small",
         "content_position": "md:items-center md:justify-center",
         "text_alignment": "center",
-        "header-0072d403f00c3ae6eb2c755e28f2f09a": null,
+        "header-d0eb013f1b92bd9f965a1329f0d0129c": null,
         "image_mobile": "shopify://shop_images/hero_titan_people01.jpg",
         "image_height_mobile": "500px",
         "content_position_mobile": "items-center justify-center",
         "text_alignment_mobile": "center",
-        "header-0fa469b25327101930ba851e1a0f2148": null,
+        "header-631c44e469c427510375bea174c4c449": null,
         "color_text": "#ffffff",
         "color_highlight": "#e0a580",
         "gradient_highlight": "",
@@ -37,7 +37,7 @@
         "color_button_gradient": "",
         "color_overlay": "#171717",
         "overlay_opacity": 0,
-        "header-9cbdcbdcaad255d529fd7da62789ed98": null,
+        "header-8204b7fc0823fc64dd100dd18a9a7c61": null,
         "padding_top": 20,
         "padding_bottom": 20,
         "divider": false,
@@ -76,7 +76,7 @@
             "text_max_size": 70,
             "text_font": "body",
             "secondary_color": false,
-            "header-d77e7c151137fac6406017d5b0f022be": null,
+            "header-e0527609f5a6a458093156baaf22a20d": null,
             "highlighted_text": "none",
             "highlighted_scribble": "circle"
           }
@@ -114,9 +114,9 @@
         "banner_object_fit_tablet": "contain",
         "banner_object_fit_mobile": "cover",
         "content_width": "large",
-        "header-0b5804a8ca95a6affcf18d681961c293": null,
+        "header-9eb0b980d7235b4e79940302a53f743f": null,
         "image_height_mobile": "500px",
-        "header-8026d845bc36ec3be43fcb783d6647c5": null,
+        "header-1a6914dfaef85c79dd8da78360765a58": null,
         "color_text": "#ffffff",
         "color_background": "#ffffff",
         "gradient_background": "",
@@ -125,7 +125,7 @@
         "color_button_gradient": "",
         "color_overlay": "#000000",
         "overlay_opacity": 5,
-        "header-0d53059466ffc611368f591b40ba98b0": null,
+        "header-192289120b4396f56e8608af1072e403": null,
         "padding_top": 0,
         "padding_bottom": 0,
         "divider": false,
@@ -135,6 +135,29 @@
         "parallax_direction": "vertical"
       },
       "blocks": {
+        "image_8ammh": {
+          "type": "image",
+          "disabled": false,
+          "settings": {
+            "image": "shopify://shop_images/Web-x2-2.png",
+            "button_position": "right",
+            "button_position_mobile": "right",
+            "image_position": "center center",
+            "image_mobile": "shopify://shop_images/Mobile-x2.png",
+            "header-fc3d52fee2c7eda08283d92ce4fe4903": null,
+            "heading": "",
+            "sub_heading": "",
+            "heading_size": "title-lg tracking-heading",
+            "heading_tag": "h1",
+            "button_label": "",
+            "link_classes": "",
+            "button_font": "sans_serif_n4",
+            "button_link": "https://www.spikeball.com/collections/sets-bundles?sort_by=best-selling",
+            "button_style": "primary",
+            "button_external": false,
+            "button_icon": false
+          }
+        },
         "image_PyDnh": {
           "type": "image",
           "disabled": false,
@@ -144,7 +167,7 @@
             "button_position_mobile": "center",
             "image_position": "center center",
             "image_mobile": "shopify://shop_images/Spring_Fixed_Mobile.png",
-            "header-6833378cc236f9a415b19272b7e4a561": null,
+            "header-8bdfc236f71de5fa97120d46a04b63a0": null,
             "heading": "",
             "sub_heading": "",
             "heading_size": "title-lg tracking-heading",
@@ -152,7 +175,7 @@
             "button_label": "Shop Sets",
             "link_classes": "",
             "button_font": "sans_serif_n4",
-            "button_link": "https://spikeball.com/collections/sets-bundles",
+            "button_link": "https://www.spikeball.com/collections/sets-bundles",
             "button_style": "primary",
             "button_external": false,
             "button_icon": false
@@ -167,7 +190,7 @@
             "button_position_mobile": "center",
             "image_position": "center center",
             "image_mobile": "shopify://shop_images/Spring_HP_Mobile.gif",
-            "header-40241fb62ad7f02e38d495a4d47d4406": null,
+            "header-ce06ec8893d543fe9b1a0776be44efd1": null,
             "heading": "",
             "sub_heading": "",
             "heading_size": "title-md",
@@ -175,7 +198,7 @@
             "button_label": "Gear UP",
             "link_classes": "holiday-btn",
             "button_font": "sans_serif_n4",
-            "button_link": "https://spikeball.com/collections/sets-bundles",
+            "button_link": "https://www.spikeball.com/collections/sets-bundles",
             "button_style": "primary",
             "button_external": false,
             "button_icon": false
@@ -190,7 +213,7 @@
             "button_position_mobile": "center",
             "image_position": "center center",
             "image_mobile": "shopify://shop_images/IMG_8143.png",
-            "header-f0751275d7c8d3af75798acde454b5ac": null,
+            "header-7e941479b75e2caf68e7de2ce462d5ed": null,
             "heading": "",
             "sub_heading": "",
             "heading_size": "title-lg tracking-heading",
@@ -213,7 +236,7 @@
             "button_position_mobile": "center",
             "image_position": "center center",
             "image_mobile": "shopify://shop_images/SMASH_Holiday_HP_Mobile.png",
-            "header-50a2941f487a13212a184d9c60eea002": null,
+            "header-ed1ed55215f79333287ec2d9b6e010ac": null,
             "heading": "",
             "sub_heading": "",
             "heading_size": "title-lg tracking-heading",
@@ -229,6 +252,7 @@
         }
       },
       "block_order": [
+        "image_8ammh",
         "image_PyDnh",
         "image_tgdBe",
         "image_qQ7fY",
@@ -241,14 +265,14 @@
       "disabled": false,
       "settings": {
         "liquid": "<style>\n/* Móvil (default) */\n[id^=\"shopify-section-template--20340880277701__slideshow\"] > div > div > div > div > slideshow-words > div:nth-child(2) > div {\n  position: relative;\n  top: 20px;\n}\n\n/* Tablet (900px o menos) */\n@media (max-width: 900px) {\n  [id^=\"shopify-section-template--20340880277701__slideshow\"] > div > div > div > div > slideshow-words > div:nth-child(2) > div {\n    position: relative;\n    bottom: 65%;\n    top: unset;\n  }\n  \n  /* Para el primer elemento en tablet */\n  [id^=\"shopify-section-template--20340880277701__slideshow\"] > div > div > div > div > slideshow-words > div:nth-child(1) {\n    position: relative;\n    bottom: 30%;\n  }\n}\n\n/* BREAKPOINTS PARA SMASH-BUTTON */\n@media (min-width: 1024px) {\n  a.smash-button {\n    margin-right: 8% !important;\n  }\n}\n\n@media (min-width: 1280px) {\n  a.smash-button {\n    margin-right: 10% !important;\n  }\n}\n\n@media (min-width: 1440px) {\n  a.smash-button {\n    margin-right: 16% !important;\n  }\n  \n  /* Para el tercer elemento en desktop grande */\n  [id^=\"shopify-section-template--20340880277701__slideshow\"] > div > div > div > div > slideshow-words > div:nth-child(3) {\n    position: relative;\n    top: 20%;\n  }\n}\n</style>",
-        "header-e99310ff3fd7544c5a141e7c650f6eb7": null,
+        "header-8a9f4ea1d66e42708770d339b90b2c37": null,
         "color_text": "",
         "color_background": "",
         "gradient_background": "",
         "color_button_text": "",
         "color_button_background": "",
         "color_button_gradient": "",
-        "header-cc137df38ba104167da9fb774fda9cce": null,
+        "header-7e9a8709be1633ea7a21c1b8892f31cd": null,
         "padding_top": 72,
         "padding_bottom": 72,
         "divider": false,
@@ -278,11 +302,11 @@
             ]
           }
         },
-        "collection_UhpGUC": {
+        "collection-1": {
           "disabled": true,
           "settings": {}
         },
-        "collection-1": {
+        "collection_UhpGUC": {
           "disabled": true,
           "settings": {}
         },

@@ -39,20 +39,21 @@
               </li>
             {%- endif -%}
           {%- endfor -%}
-            {% if template.name == 'page' and page.handle == 'download-the-app' or page.handle == 'spikeball-app' %}
-      <li>
-          <small>
-        <a href="/pages/app-privacy-policy" class="block reversed-link">App Privacy Policy</a>
-        </small>
-      </li>
-      <li>
-        <small>
-           <a href="https://spikeball.com/pages/app-terms-and-conditions" class="block reversed-link">App Terms and Conditions</a>
-          </small>
-        </li>
-      {% endif %}
+          {% if template.name == 'page' and page.handle == 'download-the-app' or page.handle == 'spikeball-app' %}
+            <li>
+              <small>
+                <a href="/pages/app-privacy-policy" class="block reversed-link">App Privacy Policy</a>
+              </small>
+            </li>
+            <li>
+              <small>
+                <a href="https://www.spikeball.com/pages/app-terms-and-conditions" class="block reversed-link"
+                  >App Terms and Conditions</a
+                >
+              </small>
+            </li>
+          {% endif %}
         </ul>
-        
       {%- endif -%}
       {%- if section.settings.show_policy -%}
         <ul class="flex flex-wrap gap-3 justify-center lg:justify-start">
@@ -326,9 +327,7 @@
     }
   ],
   "enabled_on": {
-    "groups": [
-      "footer"
-    ]
+    "groups": ["footer"]
   }
 }
 {% endschema %}

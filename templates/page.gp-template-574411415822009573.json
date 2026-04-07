@@ -10,81 +10,81 @@
 {
   "sections": {
     "gp_section_574412773769872228": {
+      "type": "gp-section-574412773769872228",
       "settings": {
+        "section_preload": "true",
         "checksum": "19566ab220795aaac2a0877042d8973620e77725bb7d79fde446c7406a21ba09_1_1_1_0__1",
         "gg_o67KbYOE_text": "<p><strong>Introducing TITAN, a brutally strong set for those who&nbsp;</strong></p><p><strong>&nbsp;play hard and never make excuses.</strong></p>",
-        "ggkWsfv2cea_label": "<p>Get TITAN</p>",
-        "section_preload": "true"
-      },
-      "type": "gp-section-574412773769872228"
+        "ggkWsfv2cea_label": "<p>Get TITAN</p>"
+      }
     },
     "gp_section_574413482187818213": {
+      "type": "gp-section-574413482187818213",
       "settings": {
         "checksum": "0cf2d883b467842fc81bd499232b2ba316734a6395336ad4890fb7db9a7ab4fc_1_1_1_0__1",
         "ggaFfc8s6o-_text": "The Set Your Crew's Been Waiting For"
-      },
-      "type": "gp-section-574413482187818213"
+      }
     },
     "gp_section_574414383745074405": {
+      "type": "gp-section-574414383745074405",
       "settings": {
         "checksum": "aa0eafc68e671e87957bc12899efd736d62150c5f4a18d85a6c33fa5ae4b9304_1_1_1_0__1",
-        "gghezoLt1Ay_text": "<p>WHAT THE PEOPLE ARE SAYING</p>",
-        "ggkjzP6YlYc_text": "<p>WHAT THE PEOPLE ARE SAYING</p>"
-      },
-      "type": "gp-section-574414383745074405"
+        "ggkjzP6YlYc_text": "<p>WHAT THE PEOPLE ARE SAYING</p>",
+        "gghezoLt1Ay_text": "<p>WHAT THE PEOPLE ARE SAYING</p>"
+      }
     },
     "gp_section_574432380262023967": {
+      "type": "gp-section-574432380262023967",
       "settings": {
         "checksum": "c6bee100779aeebdbcdda969811b4812b87f817593cdda6bee7732ea74a2ef9f_1_1_1_0__1"
-      },
-      "type": "gp-section-574432380262023967"
+      }
     },
     "gp_section_574432983889478431": {
+      "type": "gp-section-574432983889478431",
       "settings": {
         "checksum": "9ec98626bec95981b2a46149aff6ece945c4f64c53706a34251ab68fc44b6e24_1_1_1_0__1"
-      },
-      "type": "gp-section-574432983889478431"
+      }
     },
     "gp_section_574996399863628912": {
+      "type": "gp-section-574996399863628912",
       "settings": {
         "checksum": "ef697b4407e5f2d2e68b02a466907532d1372e5a78632f09f3a92f27991ea0c7_1_1_1_0__1",
         "ggDci6JlLD0_text": "<p>Competitive athletes wanted something stronger, so we gave them a war machine.</p><p>&nbsp;</p><p>Sturdier rim. Locked-in legs. An all new Atlas ball for longer rallies.&nbsp;</p><p>&nbsp;</p><p>Engineered for champions, TITAN was made to stand its ground.<br>&nbsp;</p><p>Trust us. You’ve never played like this before.</p>"
-      },
-      "type": "gp-section-574996399863628912"
+      }
     },
     "gp_section_574999293681730404": {
+      "type": "gp-section-574999293681730404",
       "settings": {
         "checksum": "980a732a16c9868c93373c6895aa5f2034a3487d4b2032e64980717b59734871_1_1_1_0__1",
         "ggIwikhPZ0S_text": "<p>That wider rim is diesel, man. It doesn’t move. It’s like it’s weighted.</p>",
         "ggkXf-1Qp4g_text": "<p>Effortless to assemble and fold up. I didn’t even realize the legs folded in - brilliant design.</p>",
         "ggxZnjjasyC_text": "<p>This is so much better than the Pro set. Everything’s an upgrade - Looks, feel, gameplay.</p>"
-      },
-      "type": "gp-section-574999293681730404"
+      }
     },
     "gp_section_575577091320316447": {
+      "type": "gp-section-575577091320316447",
       "settings": {
         "checksum": "a9e8a3d2a2f27dd12a4f6ccf7d7f171fb1394516a433910851d4594185d512c2_1_1_1_0__1",
-        "gg8hSSywvse_text": "<p>When we said engineered, we meant it. Each leg and rim piece clicks securely into place for durability you can trust.&nbsp;</p>",
         "ggMf8c6TTdt_text": "<p>TITAN's new frame is stronger than before. No more adjusting the set between points, because TITAN was engineered to stay grounded.&nbsp;</p>",
-        "ggdRYf3dgN6_text": "<p>First of its kind, TITAN is equiped with more, stronger hooks for even more consistent net tension. More play + less tightening = MORE FUN!</p>",
-        "ggpEXlGwtQW_text": "<p>TITAN's new rim design has a triangular structure for increased stability, fewer rims, and the easiest and most satisfying set-up to date.&nbsp;</p>",
         "ggqWMozBgf2_text": "<p>TITAN comes with 1 Pro ball and 1 all-new Atlas Ball. Engineered for competition, Atlas is 18% bigger for even more defensive touches.</p>",
-        "ggvvG8PWDq__text": "<p>TITAN may be bigger and better, but it's as portable as ever. Take your rallies anywhere with the new TITAN carry-bag.&nbsp;</p>"
-      },
-      "type": "gp-section-575577091320316447"
+        "gg8hSSywvse_text": "<p>When we said engineered, we meant it. Each leg and rim piece clicks securely into place for durability you can trust.&nbsp;</p>",
+        "ggpEXlGwtQW_text": "<p>TITAN's new rim design has a triangular structure for increased stability, fewer rims, and the easiest and most satisfying set-up to date.&nbsp;</p>",
+        "ggvvG8PWDq__text": "<p>TITAN may be bigger and better, but it's as portable as ever. Take your rallies anywhere with the new TITAN carry-bag.&nbsp;</p>",
+        "ggdRYf3dgN6_text": "<p>First of its kind, TITAN is equiped with more, stronger hooks for even more consistent net tension. More play + less tightening = MORE FUN!</p>"
+      }
     },
     "gp_section_575616820724105759": {
+      "type": "gp-section-575616820724105759",
       "settings": {
         "checksum": "ae7f16d78391a8f6d0e3c5053188672ee9bf963b2c04b92cdf3ac97a221acd34_1_1_1_0__1",
         "gg952s5BNrn_text": "$159.00",
-        "ggLxfs2k4ny_label": "Secure Yours Now",
+        "ggkECLbkkOh_text": "Quantity",
         "ggPYqn7t_Qo_label": "Add to cart",
         "ggPYqn7t_Qo_outOfStockLabel": "Out of stock",
         "ggPYqn7t_Qo_unavailableLabel": "Unavailable",
         "ggPYqn7t_Qo_variantSelectionRequiredMessage": "Please select a variant to add product to cart",
-        "ggkECLbkkOh_text": "Quantity"
-      },
-      "type": "gp-section-575616820724105759"
+        "ggLxfs2k4ny_label": "Secure Yours Now"
+      }
     }
   },
   "order": [

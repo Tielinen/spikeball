@@ -10,111 +10,111 @@
 {
   "sections": {
     "gp_section_605892179713327876": {
+      "type": "gp-section-605892179713327876",
       "settings": {
+        "section_preload": "true",
         "checksum": "4e62e70bd721ede932eab42344939174ab43226ea1fa1069961c6ad478bec58e_1_1_0_0__1",
-        "ggYN4H8Gtei_label": "<p>Compare Sets</p>",
         "ggg0dgTovCS_text": "Spikeball Sets",
-        "section_preload": "true"
-      },
-      "type": "gp-section-605892179713327876"
+        "ggYN4H8Gtei_label": "<p>Compare Sets</p>"
+      }
     },
     "gp_section_605892180166312534": {
+      "type": "gp-section-605892180166312534",
       "settings": {
         "checksum": "deccda1f6bb44af6089339ee42c4218b7296d01d68e883b18aabd5528febcb67_1_1_0_0__1",
-        "gg3W6PJ1-8T_text": "<p>Comes with 1 Atlas ball and 1 Pro ball</p>",
-        "ggCekHwIfeK_text": "<p>Our most durable set, for all levels of play</p>",
         "ggNe1zGeopB_text": "<p>Our best set for all levels</p>",
-        "ggQo8AuLj5w_text": "<p>New for 2025</p>",
+        "ggaVq7dkskY_text": "<p>Easy setup and takedown</p>",
+        "ggCekHwIfeK_text": "<p>Our most durable set, for all levels of play</p>",
+        "ggTYbTZjQKc_text": "<p>Seam-sealed waterproof polyester fly</p>",
+        "gg3W6PJ1-8T_text": "<p>Comes with 1 Atlas ball and 1 Pro ball</p>",
         "ggRgOBrD8zJ_label": "Add to cart",
         "ggRgOBrD8zJ_outOfStockLabel": "Out of stock",
         "ggRgOBrD8zJ_unavailableLabel": "Unavailable",
-        "ggTYbTZjQKc_text": "<p>Seam-sealed waterproof polyester fly</p>",
-        "ggaVq7dkskY_text": "<p>Easy setup and takedown</p>",
-        "ggjI5W8SrFF_text": "<p>Strong and Durable</p>"
-      },
-      "type": "gp-section-605892180166312534"
+        "ggjI5W8SrFF_text": "<p>Strong and Durable</p>",
+        "ggQo8AuLj5w_text": "<p>New for 2025</p>"
+      }
     },
     "gp_section_605892180334084663": {
+      "type": "gp-section-605892180334084663",
       "settings": {
         "checksum": "7687f52074502b30c5c2dba35e6d911e676ea143b258124d6a7b6b0ec21c538b_1_1_0_0__1",
-        "gg5atdl-VrD_label": "Add to cart",
-        "gg5atdl-VrD_outOfStockLabel": "Out of stock",
-        "gg5atdl-VrD_unavailableLabel": "Unavailable",
-        "gg5atdl-VrD_variantSelectionRequiredMessage": "Please select a variant to add product to cart",
-        "ggJP7wp7vQT_label": "Add to cart",
-        "ggJP7wp7vQT_outOfStockLabel": "Out of stock",
-        "ggJP7wp7vQT_unavailableLabel": "Unavailable",
-        "ggJP7wp7vQT_variantSelectionRequiredMessage": "Please select a variant to add product to cart",
         "ggOZ5NRN6K__text": "Buy it with",
         "ggkHNdUBlh9_label": "Add to cart",
         "ggkHNdUBlh9_outOfStockLabel": "Out of stock",
         "ggkHNdUBlh9_unavailableLabel": "Unavailable",
-        "ggkHNdUBlh9_variantSelectionRequiredMessage": "Please select a variant to add product to cart"
-      },
-      "type": "gp-section-605892180334084663"
+        "ggkHNdUBlh9_variantSelectionRequiredMessage": "Please select a variant to add product to cart",
+        "ggJP7wp7vQT_label": "Add to cart",
+        "ggJP7wp7vQT_outOfStockLabel": "Out of stock",
+        "ggJP7wp7vQT_unavailableLabel": "Unavailable",
+        "ggJP7wp7vQT_variantSelectionRequiredMessage": "Please select a variant to add product to cart",
+        "gg5atdl-VrD_label": "Add to cart",
+        "gg5atdl-VrD_outOfStockLabel": "Out of stock",
+        "gg5atdl-VrD_unavailableLabel": "Unavailable",
+        "gg5atdl-VrD_variantSelectionRequiredMessage": "Please select a variant to add product to cart"
+      }
     },
     "gp_section_605968174814331652": {
+      "type": "gp-section-605968174814331652",
       "settings": {
         "checksum": "f8fc7385022c5c2a4a29a51386de3c8e379b4a213f9a1a2054cf016f461fea65_1_1_0_0__1",
-        "gg-CXmFrHMj_text": "<p>1 Atlas ball, 1 Pro ball</p><p>1 Bag</p>",
-        "gg-rMzTbQe0_label": "More Info",
-        "gg0ffoF4scv_childItem_0": "<p>Why?</p>",
-        "gg3Ud4aMH4I_text": "<p>There's a set for every style of game</p>",
-        "gg4waB6RADH_text": "<p>Highlight of your vacation</p>",
-        "gg5yWMTyIbj_childItem_0": "<p>Why?</p>",
-        "ggC2dFkHlRw_childItem_0": "<p>Comes with</p>",
-        "ggDsCrEJTDF_text": "<p>New Hotness</p>",
-        "ggG-l6jqzqW_label": "More Info",
-        "ggHefUhFawE_childItem_0": "<p>For who?</p>",
-        "ggIQahfzyEm_childItem_0": "<p>Comes with</p>",
         "ggLag3howT5_text": "Find the perfect set for you",
-        "ggPJURyUji4_text": "<p>Weekend away</p>",
-        "ggUlZV6xAg8_label": "More Info",
-        "ggW9_qkRasd_childItem_0": "<p>For who?</p>",
-        "ggWllHi8QrI_childItem_0": "<p>Why?</p>",
-        "ggYYslel5vv_text": "<p>Trying Spikeball for the first time</p>",
-        "ggcmdWJx700_childItem_0": "<p>For who?</p>",
-        "ggkCCIV2W2t_text": "<p>1 Pro ball, 1 Rally ball</p><p>1 Bag</p>",
-        "gglpEkggIv-_childItem_0": "<p>Comes with</p>",
-        "ggtd8gGBXaZ_text": "<p>All levels, all skills</p>",
+        "gg3Ud4aMH4I_text": "<p>There's a set for every style of game</p>",
         "ggtxdUL1C1J_childItem_0": "<p>Who is this for?</p>",
         "ggtxdUL1C1J_childItem_1": "<p>Comes with...</p>",
         "ggtxdUL1C1J_childItem_2": "<p>Why this set?</p>",
+        "ggDsCrEJTDF_text": "<p>New Hotness</p>",
+        "gg-rMzTbQe0_label": "More Info",
+        "ggW9_qkRasd_childItem_0": "<p>For who?</p>",
+        "ggtd8gGBXaZ_text": "<p>All levels, all skills</p>",
+        "ggC2dFkHlRw_childItem_0": "<p>Comes with</p>",
+        "gg-CXmFrHMj_text": "<p>1 Atlas ball, 1 Pro ball</p><p>1 Bag</p>",
+        "gg0ffoF4scv_childItem_0": "<p>Why?</p>",
+        "ggzrMURwdhX_text": "<p>Durable, sturdy, ready for anything</p>",
+        "ggG-l6jqzqW_label": "More Info",
+        "ggcmdWJx700_childItem_0": "<p>For who?</p>",
         "gguoSMO3fGU_text": "<p>Occasional players</p>",
+        "ggIQahfzyEm_childItem_0": "<p>Comes with</p>",
         "ggyoZWYhGPf_text": "<p>2 Pro balls + pump</p><p>1 Bag</p>",
-        "ggzrMURwdhX_text": "<p>Durable, sturdy, ready for anything</p>"
-      },
-      "type": "gp-section-605968174814331652"
+        "ggWllHi8QrI_childItem_0": "<p>Why?</p>",
+        "ggYYslel5vv_text": "<p>Trying Spikeball for the first time</p>",
+        "ggUlZV6xAg8_label": "More Info",
+        "ggHefUhFawE_childItem_0": "<p>For who?</p>",
+        "ggPJURyUji4_text": "<p>Weekend away</p>",
+        "gglpEkggIv-_childItem_0": "<p>Comes with</p>",
+        "ggkCCIV2W2t_text": "<p>1 Pro ball, 1 Rally ball</p><p>1 Bag</p>",
+        "gg5yWMTyIbj_childItem_0": "<p>Why?</p>",
+        "gg4waB6RADH_text": "<p>Highlight of your vacation</p>"
+      }
     },
     "gp_section_605968392532263684": {
+      "type": "gp-section-605968392532263684",
       "settings": {
         "checksum": "bd53a8a91910ee26021947617f3dcbce30362d8b878d793fa9cd9b8f295fb92c_1_1_0_0__1",
-        "ggHW_ZGs5-c_text": "<p>Spikeball sets include everything you need to start playing roundnet right away.&nbsp;</p><p>&nbsp;</p><p>Each set comes with a durable roundnet frame and net, Spikeball balls designed for consistent bounce and control, and a convenient carrying bag so you can take the game to the beach, park, backyard, or tailgate.</p><p>&nbsp;</p><p>Looking to level up? The Spikeball TITAN Set features a stronger, more durable rim and net built to last a lifetime, plus an Atlas ball and a Pro ball with enhanced texture for improved grip, spin, and ball control during intense rallies.</p><p>&nbsp;</p><p>The included backpack-style carrying case makes it easy to transport your roundnet set wherever the game takes you.</p>",
-        "ggMIHFQz4iz_text": "<p>Spikeball sets are built for fast-paced fun, quick learning, and competitive rallies that start within minutes.&nbsp;</p><p>&nbsp;</p><p>Spikeball is easy to pick up but challenging to master making it perfect for beginners and experienced players alike.</p><p>&nbsp;</p><p>Trying a new sport can feel intimidating, but Spikeball makes it simple.</p><p>&nbsp;</p><p>Check out this page to learn the rules and the basic moves of roundnet:</p><p><br><a href=\"https://spikeball.com/pages/spikeball-rules-how-to-play\" target=\"_blank\">https://spikeball.com/pages/spikeball-rules-how-to-play</a></p>",
-        "ggMpDwE_c6l_text": "<p>Spikeball is great for kids, teens, and adults, making it one of the most versatile outdoor yard games for all ages.&nbsp;</p><p>&nbsp;</p><p>Spikeball sets are recommended for ages 8 and up, as the game requires basic hand-eye coordination and movement similar to volleyball.</p><p>&nbsp;</p><p>Younger players can still enjoy Spikeball with light supervision and modified rules, while teens and adults often play at a faster, more competitive level.&nbsp;</p><p>&nbsp;</p><p>Because the learning curve is short, beginners can start rallying within minutes, which makes Spikeball a favorite for family gatherings, beach days, school recess, and backyard competitions.</p><p>&nbsp;</p><p>Whether you’re shopping for a Spikeball set for kids, a family game night, or a competitive roundnet setup for teens and adults, you're buying a game that's played and loved by all ages.</p>",
+        "ggofuJWHLhE_text": "Ask us anything",
         "ggOlmj1ds5y_childItem_0": "<p><span style=\"color:rgb(31,31,31);font-size:16px;\">Is Spikeball easy to learn?</span></p>",
         "ggOlmj1ds5y_childItem_1": "<p><span style=\"background-color:rgba(255,255,255,0);color:rgb(31,31,31);font-size:16px;\">What equipment do I need to play Spikeball?</span></p>",
         "ggOlmj1ds5y_childItem_2": "<p><span style=\"background-color:rgba(255,255,255,0);color:rgb(31,31,31);font-size:16px;\">What age is Spikeball good for?</span></p>",
-        "ggofuJWHLhE_text": "Ask us anything"
-      },
-      "type": "gp-section-605968392532263684"
+        "ggMIHFQz4iz_text": "<p>Spikeball sets are built for fast-paced fun, quick learning, and competitive rallies that start within minutes.&nbsp;</p><p>&nbsp;</p><p>Spikeball is easy to pick up but challenging to master making it perfect for beginners and experienced players alike.</p><p>&nbsp;</p><p>Trying a new sport can feel intimidating, but Spikeball makes it simple.</p><p>&nbsp;</p><p>Check out this page to learn the rules and the basic moves of roundnet:</p><p><br><a href=\"https://www.spikeball.com/pages/spikeball-rules-how-to-play\" target=\"_blank\">https://www.spikeball.com/pages/spikeball-rules-how-to-play</a></p>",
+        "ggHW_ZGs5-c_text": "<p>Spikeball sets include everything you need to start playing roundnet right away.&nbsp;</p><p>&nbsp;</p><p>Each set comes with a durable roundnet frame and net, Spikeball balls designed for consistent bounce and control, and a convenient carrying bag so you can take the game to the beach, park, backyard, or tailgate.</p><p>&nbsp;</p><p>Looking to level up? The Spikeball TITAN Set features a stronger, more durable rim and net built to last a lifetime, plus an Atlas ball and a Pro ball with enhanced texture for improved grip, spin, and ball control during intense rallies.</p><p>&nbsp;</p><p>The included backpack-style carrying case makes it easy to transport your roundnet set wherever the game takes you.</p>",
+        "ggMpDwE_c6l_text": "<p>Spikeball is great for kids, teens, and adults, making it one of the most versatile outdoor yard games for all ages.&nbsp;</p><p>&nbsp;</p><p>Spikeball sets are recommended for ages 8 and up, as the game requires basic hand-eye coordination and movement similar to volleyball.</p><p>&nbsp;</p><p>Younger players can still enjoy Spikeball with light supervision and modified rules, while teens and adults often play at a faster, more competitive level.&nbsp;</p><p>&nbsp;</p><p>Because the learning curve is short, beginners can start rallying within minutes, which makes Spikeball a favorite for family gatherings, beach days, school recess, and backyard competitions.</p><p>&nbsp;</p><p>Whether you’re shopping for a Spikeball set for kids, a family game night, or a competitive roundnet setup for teens and adults, you're buying a game that's played and loved by all ages.</p>"
+      }
     },
     "gp_section_606443537281581654": {
+      "type": "gp-section-606443537281581654",
       "settings": {
         "checksum": "9de3fcdf624cc4f7a2d373f919c19138609d8983f1073e987b51168968ae6f6a_1_1_0_0__1",
         "gg2Y2y-z0sz_text": "Choosing the right Spikeball set feel impossible?&nbsp;",
-        "ggCF00-oFEM_text": "<p>Titan is an investment in awesome: one set for a lifetime of fun. Buy once, enjoy endless rallies, and never worry about replacing your set.</p>",
-        "ggKetQMD-hg_text": "<p>Titan comes complete: rugged rims and foldable legs, one Atlas ball, one Pro ball, and a carrying bag. It’s ready for play from the first rally to championship-level games.</p>",
-        "ggLDumT0wi3_text": "<p>Titan outperforms every other set: stronger, more durable, easier to transport, and ready for every level of play. Setup is instant, takedown is faster, and it can survive the rowdiest rallies.</p>",
-        "ggOZ15SO0Cd_text": "Your First Set and Your Last Set",
+        "ggoKEjkoXkj_text": "<p>Every option looks the same, and you’re left guessing: worried about wasting money, frustrating your kids, or getting a set that won’t last.</p><p>&nbsp;</p><p>The Titan set solves it all. Built for everyone, from beginners to pros. Strong, durable, and designed to last a lifetime, it removes the guesswork and guarantees fun every time.</p><p>&nbsp;</p><p>We took years of feedback from families, college crews, and competitive players to create the Titan. Every detail, from foldable legs to pro-level rims, was tested to meet real-world play, making it the ultimate Spikeball set.</p>",
         "ggP3FRYvGyY_text": "<p>Long-Lasting Performance</p>",
+        "ggLDumT0wi3_text": "<p>Titan outperforms every other set: stronger, more durable, easier to transport, and ready for every level of play. Setup is instant, takedown is faster, and it can survive the rowdiest rallies.</p>",
         "ggP_Q18bQha_text": "Open the Box and Call Your Friends",
+        "ggKetQMD-hg_text": "<p>Titan comes complete: rugged rims and foldable legs, one Atlas ball, one Pro ball, and a carrying bag. It’s ready for play from the first rally to championship-level games.</p>",
+        "ggOZ15SO0Cd_text": "Your First Set and Your Last Set",
+        "ggCF00-oFEM_text": "<p>Titan is an investment in awesome: one set for a lifetime of fun. Buy once, enjoy endless rallies, and never worry about replacing your set.</p>",
         "ggcMDhTjdkh_label": "Add TITAN to Cart",
         "ggcMDhTjdkh_outOfStockLabel": "Out of stocks",
-        "ggcMDhTjdkh_unavailableLabel": "Unavailable",
-        "ggoKEjkoXkj_text": "<p>Every option looks the same, and you’re left guessing: worried about wasting money, frustrating your kids, or getting a set that won’t last.</p><p>&nbsp;</p><p>The Titan set solves it all. Built for everyone, from beginners to pros. Strong, durable, and designed to last a lifetime, it removes the guesswork and guarantees fun every time.</p><p>&nbsp;</p><p>We took years of feedback from families, college crews, and competitive players to create the Titan. Every detail, from foldable legs to pro-level rims, was tested to meet real-world play, making it the ultimate Spikeball set.</p>"
-      },
-      "type": "gp-section-606443537281581654"
+        "ggcMDhTjdkh_unavailableLabel": "Unavailable"
+      }
     }
   },
   "order": [

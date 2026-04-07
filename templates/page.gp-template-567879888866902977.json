@@ -10,47 +10,47 @@
 {
   "sections": {
     "gp_section_567879961042486181": {
+      "type": "gp-section-567879961042486181",
       "settings": {
         "checksum": "6220f1ed9937a4e9db0dad3f429767b8bb9c6525620f995afe608260499f22cc_1_1_1_0__1",
         "gg_BFvJel8W_text": "This Is Your Brain on Summer"
-      },
-      "type": "gp-section-567879961042486181"
+      }
     },
     "gp_section_567937892584784937": {
+      "type": "gp-section-567937892584784937",
       "settings": {
         "checksum": "c566f0991ab6163406a6d8ce06a0f86bbc8ef98069fb8d65fbf5e1647090813f_1_1_1_0__1",
         "ggbIKDqIdP__text": "We’re flying you and a friend out for a legendary weekend &nbsp;✈️",
         "ggsRP33VPhr_text": "<p>Summer's Looking for a Chief Vibes Officer. You’ll score $500 in Spikeball gear, soak up that Cali sun, and become our official content creator of the weekend.</p>"
-      },
-      "type": "gp-section-567937892584784937"
+      }
     },
     "gp_section_567938325436957605": {
+      "type": "gp-section-567938325436957605",
       "settings": {
         "checksum": "473319204690d096ef4ab658767f18ce315eed22aa4b9e3ffc74378253fe5ea8_1_1_1_0__1",
         "gg7TWxh-DyC_text": "Legally We Can’t Say We Own Summer... But We Basically Do"
-      },
-      "type": "gp-section-567938325436957605"
+      }
     },
     "gp_section_567939563209622465": {
+      "type": "gp-section-567939563209622465",
       "settings": {
         "checksum": "9ff03952670bffc9bbc18dae4769313598c261c1111f6142affec7fd3404fba0_1_1_1_0__1"
-      },
-      "type": "gp-section-567939563209622465"
+      }
     },
     "gp_section_567939912528036945": {
+      "type": "gp-section-567939912528036945",
       "settings": {
         "checksum": "9f43068b013cbf0a7b2d07e40cfbeec9650cd25a9adfb4e3ed2c4cac9ca33b06_1_1_1_0__1",
         "ggPnC3iQ6VB_text": "Weather forecast: 100% chance of Spikeball with a side of legendary",
         "ggXge3jj8Ro_text": "<p>Sand, sun, and serves—Mother Nature’s new rules for the season. Are you in?</p>"
-      },
-      "type": "gp-section-567939912528036945"
+      }
     },
     "gp_section_579671433127396100": {
+      "type": "gp-section-579671433127396100",
       "settings": {
-        "checksum": "b64e091e76a6b68c3fa5400f6a2262b2db2db189a5fa13775f0463d290265073_1_1_1_0__1",
-        "section_preload": "true"
-      },
-      "type": "gp-section-579671433127396100"
+        "section_preload": "true",
+        "checksum": "b64e091e76a6b68c3fa5400f6a2262b2db2db189a5fa13775f0463d290265073_1_1_1_0__1"
+      }
     }
   },
   "order": [

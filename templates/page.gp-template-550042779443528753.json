@@ -10,65 +10,65 @@
 {
   "sections": {
     "gp_section_550042779493860401": {
+      "type": "gp-section-550042779493860401",
       "settings": {
         "checksum": "5b5b0eacafd96da4cc3c968ab939213deb5ec245b33e0a68080a682a23c55aaa_1_1_0_0__1",
-        "ggO7MQ6On8Q_label": "<p>Setting up</p>",
-        "gggCwkJYT2D_label": "<p>FAQ</p>",
         "ggjAltUNljl_text": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(0,0,0);font-size:16px;\">So you just got your new <strong>Spikeball MAMMOTH </strong>Set and you’re ready to get playing. NICE.</span><br><br><span style=\"background-color:rgb(255,255,255);color:rgb(0,0,0);font-size:16px;\">Here’s everything you’ll need to know in order to set up your equipment and start spiking. The truth is, it’s pretty simple, we’re just here to make sure you spend less time wondering and more time having fun.</span></p>",
-        "ggppL9FBYi7_label": "<p>How To Play</p>"
-      },
-      "type": "gp-section-550042779493860401"
+        "ggO7MQ6On8Q_label": "<p>Setting up</p>",
+        "ggppL9FBYi7_label": "<p>How To Play</p>",
+        "gggCwkJYT2D_label": "<p>FAQ</p>"
+      }
     },
     "gp_section_550042779493991473": {
+      "type": "gp-section-550042779493991473",
       "settings": {
         "checksum": "af7b3605c0831ecb7f816be60710710155f41cb50c003955f673ca66e4c41dd2_1_1_0_0__1",
-        "gg203krBmol_text": "<p><span style=\"background-color:rgba(0, 0, 0, 0);color:#000000;\">Packing away&nbsp;Spikeball MAMMOTH&nbsp;comes with a strap to keep your frame sections neatly together.</span><br>&nbsp;</p><p><span style=\"background-color:rgba(0, 0, 0, 0);color:#000000;\">Simply slide your secured frame sections into the Smuggler Bag along with the accessories.</span></p>",
-        "gg6pvkiEo2z_text": "<p><span style=\"background-color:rgba(22,22,22,0);color:#000000;font-size:16px;\">The Ball Pump up the MAV1 ball to your desired inflation:&nbsp;</span><br><span style=\"background-color:rgba(22,22,22,0);color:#000000;font-size:16px;\">we recommend 90% full.</span></p>",
-        "ggA-j-fdBnq_text": "<p><span style=\"color:#000000;font-size:24px;\"><strong>The Ball</strong></span></p>",
-        "ggKxaTx42li_text": "<p><span style=\"color:#000000;font-size:24px;\"><strong>Packing away</strong></span></p>",
+        "ggrp7iPJTwI_text": "<span style=\"color:rgb(0,0,0);\"><strong>Building the frame</strong></span>",
         "ggQ_Gue0KQN_text": "<ol><li><span style=\"color:#000000;\">Slot together the 4 frame sections to form a complete circle.</span><br>&nbsp;</li><li><span style=\"color:#000000;\">Turn your <strong>Spikeball MAMMOTH set </strong>upside down and insert the feet screws into the base of each frame section.</span><br>&nbsp;</li><li><span style=\"color:#000000;\">Attach the <strong>Spikeball MAMMOTH net </strong>by pulling the elastic cord over the net tabs.</span></li></ol>",
-        "ggrp7iPJTwI_text": "<span style=\"color:rgb(0,0,0);\"><strong>Building the frame</strong></span>"
-      },
-      "type": "gp-section-550042779493991473"
+        "ggA-j-fdBnq_text": "<p><span style=\"color:#000000;font-size:24px;\"><strong>The Ball</strong></span></p>",
+        "gg6pvkiEo2z_text": "<p><span style=\"background-color:rgba(22,22,22,0);color:#000000;font-size:16px;\">The Ball Pump up the MAV1 ball to your desired inflation:&nbsp;</span><br><span style=\"background-color:rgba(22,22,22,0);color:#000000;font-size:16px;\">we recommend 90% full.</span></p>",
+        "ggKxaTx42li_text": "<p><span style=\"color:#000000;font-size:24px;\"><strong>Packing away</strong></span></p>",
+        "gg203krBmol_text": "<p><span style=\"background-color:rgba(0, 0, 0, 0);color:#000000;\">Packing away&nbsp;Spikeball MAMMOTH&nbsp;comes with a strap to keep your frame sections neatly together.</span><br>&nbsp;</p><p><span style=\"background-color:rgba(0, 0, 0, 0);color:#000000;\">Simply slide your secured frame sections into the Smuggler Bag along with the accessories.</span></p>"
+      }
     },
     "gp_section_550042779494057009": {
+      "type": "gp-section-550042779494057009",
       "settings": {
+        "section_preload": "true",
         "checksum": "9ac25d70e9d10d7995e4a6170f72dee8972d7f88e8f888481ea5f1badb9aa6cb_1_1_0_0__1",
-        "ggY6qPrth-w_text": "MAMMOTH 101",
-        "section_preload": "true"
-      },
-      "type": "gp-section-550042779494057009"
+        "ggY6qPrth-w_text": "MAMMOTH 101"
+      }
     },
     "gp_section_550044890755498912": {
+      "type": "gp-section-550044890755498912",
       "settings": {
         "checksum": "e84b33accc9fa197632f306ff19527a8a6fd579bffe87602067f87a5eb241e1c_1_1_0_0__1",
-        "ggcHLbVTz21_text": "<p><span style=\"background-color:rgba(0, 0, 0, 0);color:#000000;\">Same rules apply to playing on <strong>Spikeball MAMMOTH</strong> as other Spikeball sets :)</span><br>&nbsp;</p><p><span style=\"background-color:rgba(0, 0, 0, 0);color:#000000;\">Team One serves by tossing the ball and spiking it down on the <strong>Spikeball MAMMOTH net</strong> towards Team Two. Just like volleyball, Team Two has up to 3 alternating hits (ie, bump, set, spike) before they have to spike it back on the net. This continues as a rally until one team cannot return the ball. Once the ball is in play, there are no longer “sides.” Players can run and hit in any direction.</span><br>&nbsp;</p><p><span style=\"background-color:rgba(0, 0, 0, 0);color:#000000;\"><strong>So there you have it, everything you need to know to get started with your new Spikeball MAMMOTH set. Happy spiking!</strong></span></p>",
-        "ggrZS9vWMy__text": "<span style=\"color:rgb(0,0,0);\"><strong>How to play</strong></span>"
-      },
-      "type": "gp-section-550044890755498912"
+        "ggrZS9vWMy__text": "<span style=\"color:rgb(0,0,0);\"><strong>How to play</strong></span>",
+        "ggcHLbVTz21_text": "<p><span style=\"background-color:rgba(0, 0, 0, 0);color:#000000;\">Same rules apply to playing on <strong>Spikeball MAMMOTH</strong> as other Spikeball sets :)</span><br>&nbsp;</p><p><span style=\"background-color:rgba(0, 0, 0, 0);color:#000000;\">Team One serves by tossing the ball and spiking it down on the <strong>Spikeball MAMMOTH net</strong> towards Team Two. Just like volleyball, Team Two has up to 3 alternating hits (ie, bump, set, spike) before they have to spike it back on the net. This continues as a rally until one team cannot return the ball. Once the ball is in play, there are no longer “sides.” Players can run and hit in any direction.</span><br>&nbsp;</p><p><span style=\"background-color:rgba(0, 0, 0, 0);color:#000000;\"><strong>So there you have it, everything you need to know to get started with your new Spikeball MAMMOTH set. Happy spiking!</strong></span></p>"
+      }
     },
     "gp_section_550045564260058309": {
+      "type": "gp-section-550045564260058309",
       "settings": {
         "checksum": "741e4dbf73474d6134a376d6860cea7008ab7d2998934c80ef714e1a0ca15d13_1_1_0_0__1"
-      },
-      "type": "gp-section-550045564260058309"
+      }
     },
     "gp_section_550046074555859872": {
+      "type": "gp-section-550046074555859872",
       "settings": {
         "checksum": "84d7f64d928e101b62948d90cc00abf68f8210efc5d3a17a6be36a5c0f86b42a_1_1_0_0__1",
+        "ggZEW-oZPZD_text": "<span style=\"color:#000000;\"><strong>Frequently Asked Questions</strong></span>",
         "gg6SK081xKb_text": "<p><span style=\"background-color:rgba(0, 0, 0, 0);color:#000000;font-size:20px;\"><i>Is MAMMOTH going to be the new tournament set?</i></span></p>",
-        "gg8aUK7gM5Y_text": "<p><span style=\"color:#000000;font-size:18px;\">July 20, 2023, from Chris Ruder, CEO, Spikeball Inc.</span></p><p>&nbsp;</p><p><span style=\"color:#000000;font-size:18px;\">Hey roundnet players and Spikeball community,</span></p><p>&nbsp;</p><p><span style=\"color:#000000;font-size:18px;\">We are so pumped about the rollout of MAMMOTH and can’t wait to ship out the hundreds of orders we’ve received! We love the notes and support we've been receiving and see there seems to be some concern that we’re going to try to force this to be the official kit in tournaments (spoiler alert: we’re not) while others have concerns with the price ($299). I appreciate the concerns. That means you care, which is something most companies would die for. I’d like to give a little background on why we created it and what we’re hoping to accomplish. &nbsp;</span></p><p>&nbsp;</p><p><span style=\"color:#000000;font-size:18px;\">While we would like for the Spikeball MAMMOTH roundnet kit to become the standard equipment used in tournaments but, we don't see that happening any time soon. Don't worry though, we're not going to try to force anything through. Our Pro sets will continue to be the ones we use at least through the 2024 season.&nbsp;</span></p><p>&nbsp;</p><p><span style=\"color:#000000;font-size:18px;\">Over time, we are hoping that everyone (players, tournament directors, governing bodies, spectators, etc) will choose it to become the new standard. We may host some smaller, Mammoth-only tournaments next year but they won’t count towards STS rankings/points/etc. You will start seeing MAMMOTH sets on the sidelines at the bigger tournaments so more players can experience it. Who knows, if the players aren't into it, it may never become the official set. We hope this isn't the case, but either way, this will be a collaborative effort!</span></p><p>&nbsp;</p><p><span style=\"color:#000000;font-size:18px;\">So, why did we create MAMMOTH and what are we hoping to accomplish? Over the years we've noticed that gameplay at its highest level tends to have the shortest rallies. We heard the desire for more defendable rallies, and we got to work. Amongst other drawbacks, these shorter rallies can limit interest from fans and people watching online. The sport needs way more fans to continue to grow.</span></p><p>&nbsp;</p><p><span style=\"color:#000000;font-size:18px;\">For the past 10+ years, in collaboration with players and the community, we've been testing variations on equipment and rules in hopes to advance the sport. One big, recent improvement from this testing was the no hit zone. Most people had reservations about it when it was announced but once they tried it, they loved it. &nbsp;</span></p><p>&nbsp;</p><p><span style=\"color:#000000;font-size:18px;\">With all innovations, like MAMMOTH, the creators should expect some resistance. We are confident that once people play with it, they'll see what makes it so special. We invested a ton and are placing a big bet that we can continue to innovate and grow. That’s what we think is needed to move something forward, especially an emerging sport. We’re hoping you can continue to push the sport forward with us.</span></p><p>&nbsp;</p><p><span style=\"color:#000000;font-size:18px;\">Thanks,</span></p><p><span style=\"color:#000000;font-size:18px;\">Chris Ruder</span></p><p><span style=\"color:#000000;font-size:18px;\">CEO, Spikeball Inc.</span></p>",
-        "ggZEW-oZPZD_text": "<span style=\"color:#000000;\"><strong>Frequently Asked Questions</strong></span>"
-      },
-      "type": "gp-section-550046074555859872"
+        "gg8aUK7gM5Y_text": "<p><span style=\"color:#000000;font-size:18px;\">July 20, 2023, from Chris Ruder, CEO, Spikeball Inc.</span></p><p>&nbsp;</p><p><span style=\"color:#000000;font-size:18px;\">Hey roundnet players and Spikeball community,</span></p><p>&nbsp;</p><p><span style=\"color:#000000;font-size:18px;\">We are so pumped about the rollout of MAMMOTH and can’t wait to ship out the hundreds of orders we’ve received! We love the notes and support we've been receiving and see there seems to be some concern that we’re going to try to force this to be the official kit in tournaments (spoiler alert: we’re not) while others have concerns with the price ($299). I appreciate the concerns. That means you care, which is something most companies would die for. I’d like to give a little background on why we created it and what we’re hoping to accomplish. &nbsp;</span></p><p>&nbsp;</p><p><span style=\"color:#000000;font-size:18px;\">While we would like for the Spikeball MAMMOTH roundnet kit to become the standard equipment used in tournaments but, we don't see that happening any time soon. Don't worry though, we're not going to try to force anything through. Our Pro sets will continue to be the ones we use at least through the 2024 season.&nbsp;</span></p><p>&nbsp;</p><p><span style=\"color:#000000;font-size:18px;\">Over time, we are hoping that everyone (players, tournament directors, governing bodies, spectators, etc) will choose it to become the new standard. We may host some smaller, Mammoth-only tournaments next year but they won’t count towards STS rankings/points/etc. You will start seeing MAMMOTH sets on the sidelines at the bigger tournaments so more players can experience it. Who knows, if the players aren't into it, it may never become the official set. We hope this isn't the case, but either way, this will be a collaborative effort!</span></p><p>&nbsp;</p><p><span style=\"color:#000000;font-size:18px;\">So, why did we create MAMMOTH and what are we hoping to accomplish? Over the years we've noticed that gameplay at its highest level tends to have the shortest rallies. We heard the desire for more defendable rallies, and we got to work. Amongst other drawbacks, these shorter rallies can limit interest from fans and people watching online. The sport needs way more fans to continue to grow.</span></p><p>&nbsp;</p><p><span style=\"color:#000000;font-size:18px;\">For the past 10+ years, in collaboration with players and the community, we've been testing variations on equipment and rules in hopes to advance the sport. One big, recent improvement from this testing was the no hit zone. Most people had reservations about it when it was announced but once they tried it, they loved it. &nbsp;</span></p><p>&nbsp;</p><p><span style=\"color:#000000;font-size:18px;\">With all innovations, like MAMMOTH, the creators should expect some resistance. We are confident that once people play with it, they'll see what makes it so special. We invested a ton and are placing a big bet that we can continue to innovate and grow. That’s what we think is needed to move something forward, especially an emerging sport. We’re hoping you can continue to push the sport forward with us.</span></p><p>&nbsp;</p><p><span style=\"color:#000000;font-size:18px;\">Thanks,</span></p><p><span style=\"color:#000000;font-size:18px;\">Chris Ruder</span></p><p><span style=\"color:#000000;font-size:18px;\">CEO, Spikeball Inc.</span></p>"
+      }
     },
     "gp_section_550046575137653957": {
+      "type": "gp-section-550046575137653957",
       "settings": {
         "checksum": "5071bb7a8084a05b0697062e08168f24d417e01c8e493e3faff15af5d1f766fc_1_1_0_0__1",
         "ggUuY3jcc5G_text": "Want to take your game to the next level?",
         "gg_K1pg-w-s_label": "<p>Find tournaments Near Me</p>"
-      },
-      "type": "gp-section-550046575137653957"
+      }
     }
   },
   "order": [

@@ -10,72 +10,72 @@
 {
   "sections": {
     "gp_section_564134138433504248": {
+      "type": "gp-section-564134138433504248",
       "settings": {
+        "section_preload": "true",
         "checksum": "213fda51bf176cd89a56c67de9a01d2d7d0f2a8cbe372d4cae985c915a057156_1_1_0_0__1",
         "ggOhkVVhT-t_text": "<span style=\"color:#FEE100;\">OUR</span> PURPOSE",
-        "ggVzCLgAjhg_text": "To Bring People Together",
-        "section_preload": "true"
-      },
-      "type": "gp-section-564134138433504248"
+        "ggVzCLgAjhg_text": "To Bring People Together"
+      }
     },
     "gp_section_564134138450281464": {
+      "type": "gp-section-564134138450281464",
       "settings": {
         "checksum": "535a8efc376cacc0251f757fd3ffb15ff0ac7e433babca5f14fa99d2bbd06421_1_1_0_0__1",
-        "ggIpLCMNu47_text": "<p>We go above and beyond, tackling challenges with a positive, can-do attitude. Every player, every team member, brings their best self to the game.</p>",
-        "ggLYWHcSpFu_text": "<p>Passion meets focus here. Our disciplined approach means we’re intentional in our actions and steadfast in our pursuit of excellence, even when the game gets intense.</p>",
+        "ggrbn9tlR7I_text": "The North Star of Our Game",
         "ggNXH1lHUpp_text": "<p>Our core values aren’t just words on a page—they guide everything we do, from the way we design our products to the way we connect with you.</p>",
-        "ggXiwDhPme2_label": "<p>DISCIPLINED</p>",
-        "gga5Q56QfFL_label": "<p>MOTIVATED</p>",
+        "ggvk3a6fwD6_label": "<p>PROACTIVE</p>",
+        "ggvKPi7sTYx_text": "<p>We don’t wait for opportunities to knock—we go out and find them. By staying ahead of needs and trends, we’re always ready to elevate the game.</p>",
         "ggb2fra9rRU_label": "<p>COLLABORATIVE</p>",
         "ggcHiTmjwvS_text": "<p>At Spikeball, synergy is our secret sauce. We work side by side with teammates, players, partners, and retailers to create experiences that are greater than the sum of their parts.</p>",
         "gghn0SbmxCE_label": "<p>CHALLENGE THE STATUS QUO</p>",
         "ggqgHTPguRT_text": "<p>We’re not afraid to break the mold. Embracing new ideas and daring to experiment ensures that every game gets a fresh twist.</p>",
-        "ggrbn9tlR7I_text": "The North Star of Our Game",
-        "ggvKPi7sTYx_text": "<p>We don’t wait for opportunities to knock—we go out and find them. By staying ahead of needs and trends, we’re always ready to elevate the game.</p>",
-        "ggvk3a6fwD6_label": "<p>PROACTIVE</p>"
-      },
-      "type": "gp-section-564134138450281464"
+        "ggXiwDhPme2_label": "<p>DISCIPLINED</p>",
+        "ggLYWHcSpFu_text": "<p>Passion meets focus here. Our disciplined approach means we’re intentional in our actions and steadfast in our pursuit of excellence, even when the game gets intense.</p>",
+        "gga5Q56QfFL_label": "<p>MOTIVATED</p>",
+        "ggIpLCMNu47_text": "<p>We go above and beyond, tackling challenges with a positive, can-do attitude. Every player, every team member, brings their best self to the game.</p>"
+      }
     },
     "gp_section_564134138450347000": {
+      "type": "gp-section-564134138450347000",
       "settings": {
         "checksum": "86a4b0221bc987e6777e559fb080d718173259ce7da28921ed09c323b951df31_1_1_0_0__1",
-        "gg0Ww-hcLSy_text": "<p>\"Find Your Circle\" is both our purpose and promise. We're committed to finding more ways for more people to connect and have more fun through the game of Roundnet. Whatever your skill level or background, everyone belongs in our circle.</p>",
-        "gg2welAxreG_text": "find your people",
-        "ggVqM-ULS7R_text": "<p>👻That new kid at camp<br>&nbsp;</p><p>😎 The college crew that bonded over 2 AM Waffle House runs<br><br>👀 The mom who just wants her teen to see sunlight</p>",
         "ggXG4gG0gXr_text": "find your circle",
-        "ggqmyI3rBwh_text": "Look, we’ve all been there..."
-      },
-      "type": "gp-section-564134138450347000"
+        "gg2welAxreG_text": "find your people",
+        "ggqmyI3rBwh_text": "Look, we’ve all been there...",
+        "ggVqM-ULS7R_text": "<p>👻That new kid at camp<br>&nbsp;</p><p>😎 The college crew that bonded over 2 AM Waffle House runs<br><br>👀 The mom who just wants her teen to see sunlight</p>",
+        "gg0Ww-hcLSy_text": "<p>\"Find Your Circle\" is both our purpose and promise. We're committed to finding more ways for more people to connect and have more fun through the game of Roundnet. Whatever your skill level or background, everyone belongs in our circle.</p>"
+      }
     },
     "gp_section_564134138450412536": {
+      "type": "gp-section-564134138450412536",
       "settings": {
         "checksum": "bf4fdbd9fe9d732ce0ee686e568e0fe7cf63adc008355ec2d2e1843284376593_1_1_0_0__1",
         "ggVNjwEQFnx_text": "Started in a Garage. Now We’re That Friend Who Won’t Shut Up About Roundnet.",
         "ggwIin3MmAI_text": "<p><span style=\"color:#000000;\"><strong>Spikeball is more than just a brand.</strong></span><strong> </strong>It’s a community built around competition, fun, inclusivity, and influence. We believe in bringing people together. Good ol' human connection. It's the moments in between the points that matter to us. The trash talking, the memories, the feeling of athleticism you get when you layout for a ball. It's the people you'll meet and the risks you'll take.</p>"
-      },
-      "type": "gp-section-564134138450412536"
+      }
     },
     "gp_section_564134138450478072": {
+      "type": "gp-section-564134138450478072",
       "settings": {
         "checksum": "c98a6d5685724285b03387278388b922a715f006764502ee1b19ee9fa95e011a_1_1_0_0__1",
-        "gg11475W5g7_text": "<p>From local meetups to major tournaments, these groups are the backbone of the sport. We support the leaders turning parking lots into packed courts. No org left behind.</p>",
-        "ggJnlg8txXF_text": "Faith and Fellowship",
-        "ggM2xTYqf6J_text": "<strong>Moms Changing the Game</strong>",
-        "ggMQji28P49_text": "<p>From 2am rallies to campus rivalries, Spikeball is fueling the ultimate student experience. We provide the gear, the hype, and exclusive discounts to keep it all going.</p>",
-        "ggNrfq0Q2Z7_text": "College Crews",
-        "ggaUdjQlqhF_text": "Local Roundnet Organizations",
         "ggaevHlQLeL_text": "Community Impact",
+        "ggJnlg8txXF_text": "Faith and Fellowship",
         "ggnKv2zPjav_text": "<p>Summer camps and retreats turn connection into a team sport. Spikeball helps youth leaders create moments that stick — fun, faith, and just a little friendly competition.</p>",
-        "ggrB4EU4Aom_text": "<p>For moms ready to swap screen time for sunshine. Spikeball is connection in disguise — part fitness, part fun, all about real-world wins. Warning: may cause teen enthusiasm.</p>"
-      },
-      "type": "gp-section-564134138450478072"
+        "ggaUdjQlqhF_text": "Local Roundnet Organizations",
+        "gg11475W5g7_text": "<p>From local meetups to major tournaments, these groups are the backbone of the sport. We support the leaders turning parking lots into packed courts. No org left behind.</p>",
+        "ggM2xTYqf6J_text": "<strong>Moms Changing the Game</strong>",
+        "ggrB4EU4Aom_text": "<p>For moms ready to swap screen time for sunshine. Spikeball is connection in disguise — part fitness, part fun, all about real-world wins. Warning: may cause teen enthusiasm.</p>",
+        "ggNrfq0Q2Z7_text": "College Crews",
+        "ggMQji28P49_text": "<p>From 2am rallies to campus rivalries, Spikeball is fueling the ultimate student experience. We provide the gear, the hype, and exclusive discounts to keep it all going.</p>"
+      }
     },
     "gp_section_564135205196006411": {
+      "type": "gp-section-564135205196006411",
       "settings": {
         "checksum": "f4ae3e73c749d3bf0da24ab030223d68bc3ba7d1ca9f88d684d4bbac764317ec_1_1_0_0__1",
         "ggsIphrjJ4R_label": "<p>Learn more about our communites</p>"
-      },
-      "type": "gp-section-564135205196006411"
+      }
     }
   },
   "order": [

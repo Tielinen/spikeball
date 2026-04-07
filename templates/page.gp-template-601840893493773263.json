@@ -10,135 +10,135 @@
 {
   "sections": {
     "gp_section_601841061802804146": {
+      "type": "gp-section-601841061802804146",
       "settings": {
+        "section_preload": "true",
         "checksum": "9a621a5d54b7278e93c1335143a4a25e85f814c6537c584e954b15d5c844e36f_1_1_1_0__1",
-        "ggCT9WapeVR_label": "<p>Find Players &amp; Tournaments</p>",
-        "ggf0mGXWNV4_text": "<p>Your game starts here.</p>",
         "ggvqAEQq7qU_text": "Find Players. Play Tournaments. Compete.",
-        "section_preload": "true"
-      },
-      "type": "gp-section-601841061802804146"
+        "ggf0mGXWNV4_text": "<p>Your game starts here.</p>",
+        "ggCT9WapeVR_label": "<p>Find Players &amp; Tournaments</p>"
+      }
     },
     "gp_section_601954574416544719": {
+      "type": "gp-section-601954574416544719",
       "settings": {
         "checksum": "73ab9135f4eb432463b000af8b65f77872a01dc2d006ffb54bd540b6d82e450a_1_1_1_0__1",
         "ggaJbZcZT2Z_text": "Play More Competitively"
-      },
-      "type": "gp-section-601954574416544719"
+      }
     },
     "gp_section_601955833764381402": {
+      "type": "gp-section-601955833764381402",
       "settings": {
         "checksum": "00758aacfd41d49c5bb1bb7763c437a042ff312641f7ab053d4a7eec9460f0e7_1_1_1_0__1",
-        "gg6gTnmadJ6_text": "PRO ROUNDNET LEAGUE",
-        "ggBL7XoyPfA_label": "<p>Learn More</p>",
-        "ggTmls8z2md_text": "<p>Join the competitive&nbsp;</p><p>Community in EU</p>",
-        "ggU_NgzablO_label": "<p>Learn More</p>",
         "ggj2s5pcc_x_text": "USA ROUNDNET",
-        "ggv6KtDwIi0_text": "<p>Join the competitive community&nbsp;</p><p>in the USA/Canada</p>"
-      },
-      "type": "gp-section-601955833764381402"
+        "ggv6KtDwIi0_text": "<p>Join the competitive community&nbsp;</p><p>in the USA/Canada</p>",
+        "ggBL7XoyPfA_label": "<p>Learn More</p>",
+        "gg6gTnmadJ6_text": "PRO ROUNDNET LEAGUE",
+        "ggTmls8z2md_text": "<p>Join the competitive&nbsp;</p><p>Community in EU</p>",
+        "ggU_NgzablO_label": "<p>Learn More</p>"
+      }
     },
     "gp_section_601956343439426266": {
+      "type": "gp-section-601956343439426266",
       "settings": {
         "checksum": "b68509b8f8eb0a85931c1b8d082d793b77f7735e21f3dae3a3d4dbdae5873519_1_1_1_0__1",
         "gguk1C0eiPV_text": "Find Players or Tournaments Near You"
-      },
-      "type": "gp-section-601956343439426266"
+      }
     },
     "gp_section_601957352790295503": {
+      "type": "gp-section-601957352790295503",
       "settings": {
         "checksum": "31aa6fff88ef8126198e56be245b684873062fe270fb732e4ecd3750efbfe9a9_1_1_1_0__1",
         "ggCwqSNI-7Y_text": "THE SPIKEBALL APP",
-        "ggE08mZyYZz_label": "<p>Find Players</p>",
-        "ggXlwAhP0mZ_label": "<p>Find Tournaments</p>",
-        "ggfvhjeCZ1Y_text": "<p>Find tournaments of all levels on our&nbsp;</p><p>all-in-one event hosting platform</p>",
         "gghU4U3cOZq_text": "<p>Download the app and find other</p><p>players near you</p>",
-        "ggp8Fp_aC34_text": "FWANGO"
-      },
-      "type": "gp-section-601957352790295503"
+        "ggE08mZyYZz_label": "<p>Find Players</p>",
+        "ggp8Fp_aC34_text": "FWANGO",
+        "ggfvhjeCZ1Y_text": "<p>Find tournaments of all levels on our&nbsp;</p><p>all-in-one event hosting platform</p>",
+        "ggXlwAhP0mZ_label": "<p>Find Tournaments</p>"
+      }
     },
     "gp_section_601958948739744343": {
+      "type": "gp-section-601958948739744343",
       "settings": {
         "checksum": "32d7e82a0175f0c9caad4056c9448da1a11ea3e8455873ef2ce58c39de52d78d_1_1_1_0__1",
         "gg3jU7f9nBk_text": "Are you an organization or event organizer looking for support?",
         "ggNf528aE7Y_label": "<p>We Got You</p>"
-      },
-      "type": "gp-section-601958948739744343"
+      }
     },
     "gp_section_602126193390519069": {
+      "type": "gp-section-602126193390519069",
       "settings": {
         "checksum": "77694def7288d603233a79af02c1f58fd71bd79b7ad8327703c0687fb48ef258_1_1_1_0__1",
-        "gg-dN6GkM30_text": "<p>Find answers to common questions about tournaments,&nbsp;</p><p>competitive play, and organizer support.</p>",
         "ggLEkiAH61Z_text": "FAQs",
+        "gg-dN6GkM30_text": "<p>Find answers to common questions about tournaments,&nbsp;</p><p>competitive play, and organizer support.</p>",
         "gghe726uA5M_label": "<p>View FAQs</p>"
-      },
-      "type": "gp-section-602126193390519069"
+      }
     },
     "gp_section_602126999904846386": {
+      "type": "gp-section-602126999904846386",
       "settings": {
         "checksum": "3e5c6bf93e1eea8af3dea0d33c1be7d6867fddf0941f075af1686840bb4fdcc6_1_1_1_0__1",
-        "gg-bFXcAsdx_text": "<p>Nope! We will continue to evaluate when and where it makes sense for us to run/operate our own roundnet events. This might mean that we run a fun beach event every so often, or a roundnet training camp, or even a pro invitational. In 2025, the only event we have on the schedule that will be fully owned and operated by us is the 2025 Spikeball College National Championship.</p>",
         "gg5aY8EZ6Pb_text": "For Support:",
-        "gg8pBEO5Gjr_text": "<p>At Spikeball, we pride ourselves on our relationships with the various roundnet organizations out there. Not only are the leaders of these organizations our partners on a business level, they are also our personal friends! In 2025 and beyond we plan to provide sponsorship for as many of their events as possible, and provide direct assistance toward building and expanding their organizations.</p><p><br>We are here to help these organizations grow roundnet for the long term. Our measure for success is if these organizations are growing and then in turn, the sport itself is growing as well.</p>",
-        "ggAo745licK_text": "<p>We are here to provide the best competitive roundnet equipment on the market and we will continue to do so for as long as possible. We pride ourselves on our ability to listen to the competitive community and produce equipment that they want. Speaking of this process, we have some equipment that is set to launch later this year that follows this exact process and we couldn’t be more excited to reveal that to you when the time comes!</p>",
-        "ggCn1duCvYf_text": "<p><span style=\"background-color:#ffffff;color:#242424;font-size:12pt;\">Premier Status was originally created to serve as a qualification tool for Spikeball-run events. In 2025, there will not be any Spikeball-run events, so in turn, there is no need for Premier status/qualification. That being said, you may be wondering how Premier status translates to rankings within other roundnet organizations.</span></p><p>&nbsp;</p><p><span style=\"background-color:#ffffff;color:#242424;font-size:12pt;\">For US players, we are working with USAR to transition Premier status into the current USAR Rankings system. More information on this will be released soon but for now, check out USAR’s Rankings page.&nbsp;</span><a href=\"https://www.usaroundnet.org/rankings\"><span style=\"background-color:#ffffff;color:#1155cc;font-size:12pt;\"><u>https://www.usaroundnet.org/rankings</u></span></a></p><p>&nbsp;</p><p><span style=\"background-color:#ffffff;color:#242424;font-size:12pt;\">For European Players, EURA has its own player status for those who participate in ETS events. Those European players that hold Premier status will automatically be qualified for EURA Gold status. For more information check out EURA’s Rankings page:&nbsp;</span><a href=\"https://www.roundnet.eu/seeding-rankings-2024\"><span style=\"background-color:#ffffff;color:#1155cc;font-size:12pt;\"><u>https://www.roundnet.eu/seeding-rankings-2024</u></span></a></p><p>&nbsp;</p><p><span style=\"background-color:#ffffff;color:#242424;font-size:12pt;\">For Canadian players that hold Premier status, Roundnet Canada and USAR are working together to create a North American ranking and player status system. Once the system has been finalized there will be more details on how Premier status will translate to within this new system.</span></p><p>&nbsp;</p><p><span style=\"background-color:#ffffff;color:#242424;font-size:12pt;\">For all other players, we recommend reaching out to your National Governing Bodies to find more information about their respective player rankings and status.</span></p>",
+        "ggTlYr9E-De_text": "<p>Email our support team at&nbsp;<a href=\"mailto:clubs@spikeball.com\" target=\"_blank\"><span style=\"color:#0410E8;\"><u>clubs@spikeball.com</u></span></a> We typically respond within 24 hours.</p>",
         "ggGfwEgphvG_childItem_0": "<p>What happens to Premier status?</p>",
         "ggGfwEgphvG_childItem_1": "<p>Why are you discontinuing the Spikeball Tour Series?</p>",
         "ggGfwEgphvG_childItem_2": "<p>Does this mean that Spikeball is done hosting events forever?</p>",
         "ggGfwEgphvG_childItem_3": "<p>What happens to College Roundnet?</p>",
         "ggGfwEgphvG_childItem_4": "<p>Will Spikeball provide future upgrades to competitive equipment?</p>",
-        "ggKfiaPyVpB_text": "<p>Throughout 2025, we will be working together with various roundnet organizations to test out rules for the IRF and the RRR25. While we may not be hosting planned events ourselves, we will be looking into the potential of sponsoring/coordinating additional testing weekends depending on the needs of the IRF when the time comes.</p>",
-        "ggTFllPA-Hx_text": "<p>YES! We are looking forward to all of the different tournament partnerships that we have cooking in 2025! Our goal is to sponsor the efforts of tournament organizers worldwide by providing financial support, logistics assistance, equipment donations, and more!<br><br>When making the decision on which tournaments and events to sponsor we look at 3 things:<br><br>1. Does this event align with our values?<br>2. Are the event organizers reflective of the Spikeball Brand and its Vision/Purpose?&nbsp;</p><p>3. What are the tangible goals for this event and are they conducive to bringing new people into the roundnet community?<br><br>Together with various roundnet organizations, we are going to help create hundreds of opportunities for roundnet players to compete in tournaments worldwide!</p>",
-        "ggTlYr9E-De_text": "<p>Email our support team at&nbsp;<a href=\"mailto:clubs@spikeball.com\" target=\"_blank\"><span style=\"color:#0410E8;\"><u>clubs@spikeball.com</u></span></a> We typically respond within 24 hours.</p>",
-        "gghLXoMxVCN_text": "<p>We are still continuing forward with our involvement in college roundnet for the foreseeable future. This means that there will continue to be college sectionals coordinated by us and hosted by college clubs around the US and then a college National Championship at the end of every school year that is hosted by Spikeball. College roundnet is one space where Spikeball is the only organization working toward hosting a national collegiate series. Until another group comes in to help host collegiate roundnet events, we will continue to host our own!</p>",
+        "ggCn1duCvYf_text": "<p><span style=\"background-color:#ffffff;color:#242424;font-size:12pt;\">Premier Status was originally created to serve as a qualification tool for Spikeball-run events. In 2025, there will not be any Spikeball-run events, so in turn, there is no need for Premier status/qualification. That being said, you may be wondering how Premier status translates to rankings within other roundnet organizations.</span></p><p>&nbsp;</p><p><span style=\"background-color:#ffffff;color:#242424;font-size:12pt;\">For US players, we are working with USAR to transition Premier status into the current USAR Rankings system. More information on this will be released soon but for now, check out USAR’s Rankings page.&nbsp;</span><a href=\"https://www.usaroundnet.org/rankings\"><span style=\"background-color:#ffffff;color:#1155cc;font-size:12pt;\"><u>https://www.usaroundnet.org/rankings</u></span></a></p><p>&nbsp;</p><p><span style=\"background-color:#ffffff;color:#242424;font-size:12pt;\">For European Players, EURA has its own player status for those who participate in ETS events. Those European players that hold Premier status will automatically be qualified for EURA Gold status. For more information check out EURA’s Rankings page:&nbsp;</span><a href=\"https://www.roundnet.eu/seeding-rankings-2024\"><span style=\"background-color:#ffffff;color:#1155cc;font-size:12pt;\"><u>https://www.roundnet.eu/seeding-rankings-2024</u></span></a></p><p>&nbsp;</p><p><span style=\"background-color:#ffffff;color:#242424;font-size:12pt;\">For Canadian players that hold Premier status, Roundnet Canada and USAR are working together to create a North American ranking and player status system. Once the system has been finalized there will be more details on how Premier status will translate to within this new system.</span></p><p>&nbsp;</p><p><span style=\"background-color:#ffffff;color:#242424;font-size:12pt;\">For all other players, we recommend reaching out to your National Governing Bodies to find more information about their respective player rankings and status.</span></p>",
         "ggkNOq4VoZd_text": "<p>When we started hosting events back in 2013, we were the only group/organization that was hosting roundnet events. These events were fun, small, grass-roots level events that brought people together in a structured way to play roundnet competitively. Little did we know that our events and event series would be the catalyst for a thriving global community of passionate roundnet players who would eventually begin to create their own organizations and run their own roundnet events.<br><br>Over the past 5 or so years, we have helped and supported the formation of dozens of roundnet organizations across the globe in hopes that these organizations would take on the role of hosting these competitive roundnet events. We feel that these roundnet organizations and National Governing Bodies are currently putting in the work to host top tier events and we cannot be more excited to step aside in the event hosting space and give them our full support in every way possible.<br><br>With us stepping back from hosting our own events, we are going to be much better equipped to progress the sport in a multitude of ways including providing higher quality equipment, providing direct support to the growth of National Governing Bodies, and providing top tier marketing efforts to increase the attention on the marquee roundnet events around the world.<br><br>It is now time for Spikeball to play the role of supporter, amplifier, and ambassador, and hang up the role of builder, establisher, and architect in the roundnet space.</p>",
-        "ggqzaJv_7vG_text": "<p>We are committed to supporting roundnet organizations and organizers around the world and that doesn’t mean just handing out sets. We want to walk alongside organizers and help them achieve the goals that they set for their events. This might mean that we are sending 100 pizzas to a world-record breaking roundnet pickup event, or marketing local events by designing flyers and posting on our social media accounts, or even sending Andrew in the SpikeVan to help with tournament logistics and throw a bomb after-party.</p>",
+        "gg-bFXcAsdx_text": "<p>Nope! We will continue to evaluate when and where it makes sense for us to run/operate our own roundnet events. This might mean that we run a fun beach event every so often, or a roundnet training camp, or even a pro invitational. In 2025, the only event we have on the schedule that will be fully owned and operated by us is the 2025 Spikeball College National Championship.</p>",
+        "gghLXoMxVCN_text": "<p>We are still continuing forward with our involvement in college roundnet for the foreseeable future. This means that there will continue to be college sectionals coordinated by us and hosted by college clubs around the US and then a college National Championship at the end of every school year that is hosted by Spikeball. College roundnet is one space where Spikeball is the only organization working toward hosting a national collegiate series. Until another group comes in to help host collegiate roundnet events, we will continue to host our own!</p>",
+        "ggAo745licK_text": "<p>We are here to provide the best competitive roundnet equipment on the market and we will continue to do so for as long as possible. We pride ourselves on our ability to listen to the competitive community and produce equipment that they want. Speaking of this process, we have some equipment that is set to launch later this year that follows this exact process and we couldn’t be more excited to reveal that to you when the time comes!</p>",
         "ggs-_pb-u_c_childItem_0": "<p>Will Spikeball still be sponsoring tournaments?</p>",
         "ggs-_pb-u_c_childItem_1": "<p>How will Spikeball be supporting organizations like USAR, Roundnet Canada, IRF, EURA, ASL, etc?</p>",
         "ggs-_pb-u_c_childItem_2": "<p>How is Spikeball going to support the RRR25 if they aren’t hosting events in 2025?</p>",
-        "ggs-_pb-u_c_childItem_3": "<p>What is Spikeball going to provide outside of equipment for roundnet organizations/the competitive roundnet community?</p>"
-      },
-      "type": "gp-section-602126999904846386"
+        "ggs-_pb-u_c_childItem_3": "<p>What is Spikeball going to provide outside of equipment for roundnet organizations/the competitive roundnet community?</p>",
+        "ggTFllPA-Hx_text": "<p>YES! We are looking forward to all of the different tournament partnerships that we have cooking in 2025! Our goal is to sponsor the efforts of tournament organizers worldwide by providing financial support, logistics assistance, equipment donations, and more!<br><br>When making the decision on which tournaments and events to sponsor we look at 3 things:<br><br>1. Does this event align with our values?<br>2. Are the event organizers reflective of the Spikeball Brand and its Vision/Purpose?&nbsp;</p><p>3. What are the tangible goals for this event and are they conducive to bringing new people into the roundnet community?<br><br>Together with various roundnet organizations, we are going to help create hundreds of opportunities for roundnet players to compete in tournaments worldwide!</p>",
+        "gg8pBEO5Gjr_text": "<p>At Spikeball, we pride ourselves on our relationships with the various roundnet organizations out there. Not only are the leaders of these organizations our partners on a business level, they are also our personal friends! In 2025 and beyond we plan to provide sponsorship for as many of their events as possible, and provide direct assistance toward building and expanding their organizations.</p><p><br>We are here to help these organizations grow roundnet for the long term. Our measure for success is if these organizations are growing and then in turn, the sport itself is growing as well.</p>",
+        "ggKfiaPyVpB_text": "<p>Throughout 2025, we will be working together with various roundnet organizations to test out rules for the IRF and the RRR25. While we may not be hosting planned events ourselves, we will be looking into the potential of sponsoring/coordinating additional testing weekends depending on the needs of the IRF when the time comes.</p>",
+        "ggqzaJv_7vG_text": "<p>We are committed to supporting roundnet organizations and organizers around the world and that doesn’t mean just handing out sets. We want to walk alongside organizers and help them achieve the goals that they set for their events. This might mean that we are sending 100 pizzas to a world-record breaking roundnet pickup event, or marketing local events by designing flyers and posting on our social media accounts, or even sending Andrew in the SpikeVan to help with tournament logistics and throw a bomb after-party.</p>"
+      }
     },
     "gp_section_602258320593519378": {
+      "type": "gp-section-602258320593519378",
       "settings": {
         "checksum": "b0615afbf914f9a3d062d8de2071870e3f83650b4719b51a69f64eeb2213bc26_1_1_1_0__1",
-        "gg10A7yB21b_text": "<p>Great for organized local play with basic support and leadership guidance.</p>",
-        "gg1n9A9iThp_text": "<p><strong>Modest Planning Support</strong></p>",
-        "gg5TOu1AGYI_text": "<p><strong>Equipment: </strong>Small donation</p>",
-        "gg94lUtXKop_text": "<span style=\"font-size:23px;\">Level 3&nbsp;</span>",
-        "ggCNy1wqjtn_text": "<p><strong>Marketing: </strong>Optional support</p>",
-        "ggD2BJaOs28_text": "<p><strong>Equipment: </strong>Medium donation</p>",
-        "ggG64NiiTFt_text": "<p>Ideal for big community events with planning help, gear, and exposure.</p>",
-        "ggHM1q74CwQ_text": "<p><strong>Network:</strong> Access to national orgs</p>",
-        "ggHUDF21i9w_text": "<span style=\"font-size:16px;\">( 100-500 players )</span>",
-        "ggJA7oksBde_text": "<span style=\"font-size:16px;\">( 50-100 players )</span>",
-        "ggKuI-BPS-j_text": "<span style=\"font-size:16px;\">( 500-1000+ players )</span>",
-        "ggNQ055oMsP_text": "<p><strong>Marketing: </strong>Some support</p>",
-        "ggP9C9MjspA_text": "<span style=\"font-size:23px;\">Level 2&nbsp;</span>",
-        "ggRAWbIVYBo_text": "<span style=\"font-size:16px;\">( &lt; 50 players)</span>",
-        "ggRXKCV_OUQ_text": "<p><strong>Sponsorship: </strong>High-tier brands</p>",
         "ggXZP-5sXuH_text": "Are you an organization leader or event organizer looking for support?",
         "ggZ91WGo-PV_text": "<p>We offer a variety of support options, typically correlating with the sophistication of your organization and/or the size of the event you want to host. Here’s an example of our various support options to help set expectations about what’s possible. Once you know what you want to do, please contact us.</p>",
-        "gg_5EzYvssd_text": "<span style=\"font-size:23px;\">Level 4&nbsp;</span>",
-        "ggaTUYZWmuu_text": "<p><strong>Equipment: </strong>Large donation</p>",
-        "ggbqiiVHjD8_text": "<p><strong>Equipment:</strong> Not included</p>",
-        "ggcuA-FPDJI_text": "<p><strong>Event Guide:</strong> Playbook provided</p>",
         "ggd6-ahdqoK_text": "<span style=\"font-size:23px;\">Level 1&nbsp;</span>",
+        "ggRAWbIVYBo_text": "<span style=\"font-size:16px;\">( &lt; 50 players)</span>",
+        "ggcuA-FPDJI_text": "<p><strong>Event Guide:</strong> Playbook provided</p>",
         "ggg_v8dTZ4f_text": "<p><strong>Network:</strong> Community connections</p>",
-        "gggozjZMvHP_text": "<p><strong>Robust Logistical Support</strong></p>",
-        "ggjWP_w8bEI_text": "<p><strong>Modest Planning Support</strong></p>",
-        "ggkn41U0B-J_text": "<p><strong>Sponsorship: </strong>Available</p>",
+        "ggbqiiVHjD8_text": "<p><strong>Equipment:</strong> Not included</p>",
         "gglN-Wek1Ve_text": "<p><strong>Sponsorship:</strong> Not available</p>",
+        "ggzsUnFHq0P_text": "<p><strong>Marketing:</strong> Not included</p>",
         "ggn_kb4jpLQ_text": "<p>Best for casual gatherings—just you, friends, and the playbook.</p>",
+        "ggP9C9MjspA_text": "<span style=\"font-size:23px;\">Level 2&nbsp;</span>",
+        "ggJA7oksBde_text": "<span style=\"font-size:16px;\">( 50-100 players )</span>",
+        "ggjWP_w8bEI_text": "<p><strong>Modest Planning Support</strong></p>",
         "ggrDMJEOChB_text": "<p><strong>Network:</strong> Local leadership guidance</p>",
+        "gg5TOu1AGYI_text": "<p><strong>Equipment: </strong>Small donation</p>",
         "ggrfSddJyBo_text": "<p><strong>Sponsorship: </strong>Limited options</p>",
-        "ggtiawjk_7d_text": "<p><strong>Marketing: </strong>Promotion included</p>",
+        "ggNQ055oMsP_text": "<p><strong>Marketing: </strong>Some support</p>",
+        "gg10A7yB21b_text": "<p>Great for organized local play with basic support and leadership guidance.</p>",
+        "gg94lUtXKop_text": "<span style=\"font-size:23px;\">Level 3&nbsp;</span>",
+        "ggHUDF21i9w_text": "<span style=\"font-size:16px;\">( 100-500 players )</span>",
+        "gg1n9A9iThp_text": "<p><strong>Modest Planning Support</strong></p>",
+        "ggHM1q74CwQ_text": "<p><strong>Network:</strong> Access to national orgs</p>",
+        "ggD2BJaOs28_text": "<p><strong>Equipment: </strong>Medium donation</p>",
+        "ggkn41U0B-J_text": "<p><strong>Sponsorship: </strong>Available</p>",
+        "ggCNy1wqjtn_text": "<p><strong>Marketing: </strong>Optional support</p>",
+        "ggG64NiiTFt_text": "<p>Ideal for big community events with planning help, gear, and exposure.</p>",
+        "gg_5EzYvssd_text": "<span style=\"font-size:23px;\">Level 4&nbsp;</span>",
+        "ggKuI-BPS-j_text": "<span style=\"font-size:16px;\">( 500-1000+ players )</span>",
+        "gggozjZMvHP_text": "<p><strong>Robust Logistical Support</strong></p>",
         "gguBD764GoJ_text": "<p><strong>Network:</strong> High-level partnerships</p>",
-        "ggzqj0Kmlak_text": "<p>Top-tier support for large, competitive tournaments with national reach.</p>",
-        "ggzsUnFHq0P_text": "<p><strong>Marketing:</strong> Not included</p>"
-      },
-      "type": "gp-section-602258320593519378"
+        "ggaTUYZWmuu_text": "<p><strong>Equipment: </strong>Large donation</p>",
+        "ggRXKCV_OUQ_text": "<p><strong>Sponsorship: </strong>High-tier brands</p>",
+        "ggtiawjk_7d_text": "<p><strong>Marketing: </strong>Promotion included</p>",
+        "ggzqj0Kmlak_text": "<p>Top-tier support for large, competitive tournaments with national reach.</p>"
+      }
     }
   },
   "order": [

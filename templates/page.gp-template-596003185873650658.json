@@ -10,80 +10,80 @@
 {
   "sections": {
     "gp_section_596003420788229090": {
+      "type": "gp-section-596003420788229090",
       "settings": {
         "checksum": "89bce275b26e07df1395c2e058c8cf2e048f42a83f8bcc8c78b172f19b5f528d_1_1_0_0__1",
         "gVHIZdArMqPvB_text": "Find Your Circle.... In the Spikeball App.",
+        "glHxmIiJVMqeM_text": "You're not just downloading an app.&nbsp;<br>You're getting in early on Spikeball's new home for play, people,&nbsp;and points.<br><br>Download Now:&nbsp;",
         "gYqHfJqQMewuh_label": "<p>APP STORE</p>",
-        "ggtW-GCwTu__label": "<p>GOOGLE PLAY</p>",
-        "glHxmIiJVMqeM_text": "You're not just downloading an app.&nbsp;<br>You're getting in early on Spikeball's new home for play, people,&nbsp;and points.<br><br>Download Now:&nbsp;"
-      },
-      "type": "gp-section-596003420788229090"
+        "ggtW-GCwTu__label": "<p>GOOGLE PLAY</p>"
+      }
     },
     "gp_section_596003444645430242": {
+      "type": "gp-section-596003444645430242",
       "settings": {
         "checksum": "0a82c7893b2c216b3534c6325493d9d6b3d6b5c67e9334e7551f2716498d94cc_1_1_0_0__1",
-        "ggaY3Xh_4Ad_text": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(29,28,29);font-size:px;\">This is where Spikeball finally lives off the lawn and on your phone.&nbsp;</span></p><p>&nbsp;</p><p><span style=\"background-color:rgb(255,255,255);color:rgb(29,28,29);font-size:px;\">The app helps you <strong>play more</strong>, meet new people to run games with &nbsp;and bring the Spikeball energy to parks, beaches, and campuses everywhere.</span></p><p>&nbsp;</p><p><span style=\"background-color:rgb(255,255,255);color:rgb(29,28,29);font-size:px;\">As one of the first players in the beta, you're getting early access to features we're still building, tweaking, and leveling up based on what you do and what you tell us. Please be patient as we are still working out bugs (with your help)!</span></p>",
-        "ggd8hW-1Ng4_text": "Meet The Spikeball App (beta)"
-      },
-      "type": "gp-section-596003444645430242"
+        "ggd8hW-1Ng4_text": "Meet The Spikeball App (beta)",
+        "ggaY3Xh_4Ad_text": "<p><span style=\"background-color:rgb(255,255,255);color:rgb(29,28,29);font-size:px;\">This is where Spikeball finally lives off the lawn and on your phone.&nbsp;</span></p><p>&nbsp;</p><p><span style=\"background-color:rgb(255,255,255);color:rgb(29,28,29);font-size:px;\">The app helps you <strong>play more</strong>, meet new people to run games with &nbsp;and bring the Spikeball energy to parks, beaches, and campuses everywhere.</span></p><p>&nbsp;</p><p><span style=\"background-color:rgb(255,255,255);color:rgb(29,28,29);font-size:px;\">As one of the first players in the beta, you're getting early access to features we're still building, tweaking, and leveling up based on what you do and what you tell us. Please be patient as we are still working out bugs (with your help)!</span></p>"
+      }
     },
     "gp_section_596003444779647561": {
+      "type": "gp-section-596003444779647561",
       "settings": {
         "checksum": "0f76bb970a88d9b751103774a0ead5ade390d59d1b5d0580cd7b8f06f2083c0d_1_1_0_0__1",
+        "gkiSlTJFFWNeP_text": "DOWNLOAD THE APP",
         "gAsLZlHISNbib_label": "<p>APP STORE</p>",
-        "ggolFjAOEwr_label": "<p>GOOGLE PLAY</p>",
-        "gkiSlTJFFWNeP_text": "DOWNLOAD THE APP"
-      },
-      "type": "gp-section-596003444779647561"
+        "ggolFjAOEwr_label": "<p>GOOGLE PLAY</p>"
+      }
     },
     "gp_section_596003494993920917": {
+      "type": "gp-section-596003494993920917",
       "settings": {
         "checksum": "f32b4b9c379aa32676cf20c0ed0d2aae0f712fcaa61835553f619e834348bbc3_1_1_0_0__1",
         "ggfwYM6-ctA_label": "<p>Button</p>",
         "ggzv0gg3-mW_label": "<p>Button</p>",
         "gtcGQykGkXvmg_text": "<a href=\" https://chat.whatsapp.com/GiM7pMU1A5N2UAcULrWGti\" target=\"_blank\">&nbsp;</a>Don't forget to <strong>join our WhatsApp</strong> group to share.<br>&nbsp;feedback and meet other app testers. Link here:<br><a href=\" https://chat.whatsapp.com/GiM7pMU1A5N2UAcULrWGti\" target=\"_blank\"><u>&nbsp;https://chat.whatsapp.com/GiM7pMU1A5N2UAcULrWGti</u></a>"
-      },
-      "type": "gp-section-596003494993920917"
+      }
     },
     "gp_section_596006753531855584": {
+      "type": "gp-section-596006753531855584",
       "settings": {
         "checksum": "38b36725d984098f1f6e3125b468b0285b800bf3c6a0c12e22bb4b476b59bbed_1_1_0_0__1",
         "gEUwhJxsrPuui_text": "Why This Beta Is a Big Deal.",
         "ggafJYoITBT_text": "<p>We're building this <strong>for the Spikeball/roundnet community</strong>.&nbsp;<br>not as another place to spend more time on your phone.&nbsp;</p><p>&nbsp;</p><p>Early players and community-builders like you will help shape what the app becomes: what stays, what improves, and what we&nbsp;create next.&nbsp;</p><p>&nbsp;</p><p>You'll get early access to new features and a&nbsp;direct line to share what's working and what isn't.<br>&nbsp;If you've ever wished it were easier to start a game or find&nbsp;<br>people who love to play as much as you do, this is your&nbsp;<br>chance to help build the community you've been wanting</p>"
-      },
-      "type": "gp-section-596006753531855584"
+      }
     },
     "gp_section_596007335097271189": {
+      "type": "gp-section-596007335097271189",
       "settings": {
-        "checksum": "ae9f45366d9038a0b8325f63a089fc9db9301010658bc7e3d58e6fd14e54dd5d_1_1_0_0__1",
-        "section_preload": "true"
-      },
-      "type": "gp-section-596007335097271189"
+        "section_preload": "true",
+        "checksum": "ae9f45366d9038a0b8325f63a089fc9db9301010658bc7e3d58e6fd14e54dd5d_1_1_0_0__1"
+      }
     },
     "gp_section_596009971133448928": {
+      "type": "gp-section-596009971133448928",
       "settings": {
         "checksum": "d19230595a19a191acb5cd7365abb329b1dc1146f40fc4fa4da185dc4d46681c_1_1_0_0__1",
-        "gg1vTxeSktY_label": "<p><span style=\"font-size:px;\">GET ON GOOGLE PLAY</span></p>",
-        "gg2nkeJM0Qq_label": "<p><span style=\"font-size:px;\">GET ON APP STORE</span></p>"
-      },
-      "type": "gp-section-596009971133448928"
+        "gg2nkeJM0Qq_label": "<p><span style=\"font-size:px;\">GET ON APP STORE</span></p>",
+        "gg1vTxeSktY_label": "<p><span style=\"font-size:px;\">GET ON GOOGLE PLAY</span></p>"
+      }
     },
     "gp_section_596013595179877269": {
+      "type": "gp-section-596013595179877269",
       "settings": {
         "checksum": "04446c1792dce95dd4773fc0e4e234340fcde29c104b6d1cca34f1a1ad3f23ca_1_1_0_0__1",
-        "gg-BabP2G8U_text": "Climb leaderboards",
-        "gg4XzNiD1Ds_text": "<p>Get notified when local pick up games are happening - See who's playing around you and jump into open games</p>",
-        "gg61g0Jr1uN_text": "<p>Get notified when local pick up games are happening - See who's playing around you and jump into open games</p>",
-        "gg7O0XaZIRr_text": "<p>Get rewarded for playing more, showing up , and bringing people together.</p>",
-        "ggC0m_jc3rW_text": "<p>Compete for status in your city, school, or crew.</p>",
-        "ggL757EuHXe_text": "<p>Connect with other players so you're never short a squad</p>",
-        "ggRzOQp3G___text": "Host your own games",
-        "ggSJFt0UvF-_text": "Find Games Near You",
         "gg_ayJ8lrn-_text": "What You Can Do in the App",
+        "ggSJFt0UvF-_text": "Find Games Near You",
+        "gg4XzNiD1Ds_text": "<p>Get notified when local pick up games are happening - See who's playing around you and jump into open games</p>",
+        "ggRzOQp3G___text": "Host your own games",
+        "gg61g0Jr1uN_text": "<p>Get notified when local pick up games are happening - See who's playing around you and jump into open games</p>",
+        "ggtWWfFHmew_text": "Earn SpikePoints",
+        "gg7O0XaZIRr_text": "<p>Get rewarded for playing more, showing up , and bringing people together.</p>",
+        "gg-BabP2G8U_text": "Climb leaderboards",
+        "ggC0m_jc3rW_text": "<p>Compete for status in your city, school, or crew.</p>",
         "ggmllLTGH8Q_text": "Grow your circle",
-        "ggtWWfFHmew_text": "Earn SpikePoints"
-      },
-      "type": "gp-section-596013595179877269"
+        "ggL757EuHXe_text": "<p>Connect with other players so you're never short a squad</p>"
+      }
     }
   },
   "order": [

@@ -10,17 +10,17 @@
 {
   "sections": {
     "gp_section_584871779663872600": {
+      "type": "gp-section-584871779663872600",
       "settings": {
-        "checksum": "1839c9aae4cc0f0ebeef752f3546999863fc6fb06b01f9f2472b325eeb06feb5_1_1_1_0__1",
-        "section_preload": "true"
-      },
-      "type": "gp-section-584871779663872600"
+        "section_preload": "true",
+        "checksum": "1839c9aae4cc0f0ebeef752f3546999863fc6fb06b01f9f2472b325eeb06feb5_1_1_1_0__1"
+      }
     },
     "gp_section_584871878951174922": {
+      "type": "gp-section-584871878951174922",
       "settings": {
         "checksum": "467de2e5fe7daa7c07dc42355567b62e4ff13538df415df500a4cb0f25cc2722_1_1_1_0__1"
-      },
-      "type": "gp-section-584871878951174922"
+      }
     }
   },
   "order": [

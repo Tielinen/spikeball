@@ -10,44 +10,44 @@
 {
   "sections": {
     "gp_section_601960512393053135": {
+      "type": "gp-section-601960512393053135",
       "settings": {
-        "checksum": "304f872cde00ba7fed56e49f7a4ddbe48fd490bf802e8c7c87240a07d091af57_1_1_1_0__1",
-        "section_preload": "true"
-      },
-      "type": "gp-section-601960512393053135"
+        "section_preload": "true",
+        "checksum": "304f872cde00ba7fed56e49f7a4ddbe48fd490bf802e8c7c87240a07d091af57_1_1_1_0__1"
+      }
     },
     "gp_section_601960562540151730": {
+      "type": "gp-section-601960562540151730",
       "settings": {
         "checksum": "18c2afdd68fe652101068492ce95bb1fbaece4475e0d093453269c84a5cf7d1b_1_1_1_0__1",
         "ggasOsrOTaX_childItem_0": "<p>America’s Fastest Growing Sport</p>",
         "ggasOsrOTaX_childItem_1": "<p>Appeared on Shark Tank</p>",
         "ggasOsrOTaX_childItem_2": "<p>Dedicated wholesale support team</p>",
         "ggasOsrOTaX_childItem_3": "<p>Come join the family</p>"
-      },
-      "type": "gp-section-601960562540151730"
+      }
     },
     "gp_section_601960833072759759": {
+      "type": "gp-section-601960833072759759",
       "settings": {
         "checksum": "f9c87449c9c57db2bb47fe911825e3d27fdd39252c73d2d36d875ebaecd2bca0_1_1_1_0__1",
         "ggsxO0Qv5XA_text": "<p><span style=\"color:#000000;\"><strong>Have questions?</strong></span><span style=\"color:rgb(0,0,0);\"> Email wholesale.support@spikeball.com</span></p>"
-      },
-      "type": "gp-section-601960833072759759"
+      }
     },
     "gp_section_601961263643230807": {
+      "type": "gp-section-601961263643230807",
       "settings": {
         "checksum": "5a62f8db1d36782cd4d4865d1fb3ff2b782909c23bdc9f30aa21f3b515c2a844_1_1_1_0__1",
         "ggAXXRDaiqt_text": "<p><i><strong>“If you want to bring some buzz &amp; excitement to your store, Spikeball™ is a great product to pique customer’s interest. It’s a high energy sport that anyone can enjoy and a great selling item. We started displaying at the front entrance a year ago and now it’s our #1 selling item”</strong></i></p><p>- Jay Yount, General Manager Play It Again Sports, San Diego</p>"
-      },
-      "type": "gp-section-601961263643230807"
+      }
     },
     "gp_section_601961325685375951": {
+      "type": "gp-section-601961325685375951",
       "settings": {
         "checksum": "c458ca31a1e23bb87e3636608ec1e1f7091d73b6d6ebba43be5a7b88f60f8e4e_1_1_1_0__1",
+        "ggplyCokpbZ_text": "<p><strong>US Wholesale Applicants:</strong><span style=\"background-color:rgb(255,255,255);color:rgb(48,49,48);font-size:16px;\"> To complete the online US application, you will need:</span></p>",
         "ggXbxtHOpKo_childItem_0": "<p>Valid state business license</p>",
-        "ggXbxtHOpKo_childItem_1": "<p>A description of selling locations: we work with brick and mortar stores and select e-commerce retailers. We are not currently looking for drop ship partners or sellers on major e-commerce platforms (amazon, ebay, etc.)</p>",
-        "ggplyCokpbZ_text": "<p><strong>US Wholesale Applicants:</strong><span style=\"background-color:rgb(255,255,255);color:rgb(48,49,48);font-size:16px;\"> To complete the online US application, you will need:</span></p>"
-      },
-      "type": "gp-section-601961325685375951"
+        "ggXbxtHOpKo_childItem_1": "<p>A description of selling locations: we work with brick and mortar stores and select e-commerce retailers. We are not currently looking for drop ship partners or sellers on major e-commerce platforms (amazon, ebay, etc.)</p>"
+      }
     }
   },
   "order": [

@@ -10,75 +10,75 @@
 {
   "sections": {
     "gp_section_579615898696942164": {
+      "type": "gp-section-579615898696942164",
       "settings": {
         "checksum": "b2e733f90fd20e7ecac945a57d0dcc79650c79df073e866d40f1a6134c7908b8_1_1_1_0__1",
-        "ggaGk0pnCnm_text": "New school? Looking for players at your university? Join Spikeball-U and let us connect you.",
-        "ggccO0-1XA9_label": "<p>Enroll. Play. Get Connected.</p>"
-      },
-      "type": "gp-section-579615898696942164"
+        "ggccO0-1XA9_label": "<p>Enroll. Play. Get Connected.</p>",
+        "ggaGk0pnCnm_text": "New school? Looking for players at your university? Join Spikeball-U and let us connect you."
+      }
     },
     "gp_section_579617673306964740": {
+      "type": "gp-section-579617673306964740",
       "settings": {
         "checksum": "12f1db02b91e1dc371c8e12c9fc6b8e9f6cd590394fd50f626aa3b4e039a0a17_1_1_1_0__1",
-        "gg8CTtCouzk_text": "<p>The only college with zero tuition, zero lectures, and zero actual campus. Spikeball-U is the un-institution that exists wherever students gather, and the hardest core memories are played. Join Spikeball-U and get connected to real players in your college town.</p>",
-        "ggEYbTfv81U_text": "<p>The only A we care about is your A-game</p>"
-      },
-      "type": "gp-section-579617673306964740"
+        "ggEYbTfv81U_text": "<p>The only A we care about is your A-game</p>",
+        "gg8CTtCouzk_text": "<p>The only college with zero tuition, zero lectures, and zero actual campus. Spikeball-U is the un-institution that exists wherever students gather, and the hardest core memories are played. Join Spikeball-U and get connected to real players in your college town.</p>"
+      }
     },
     "gp_section_579619524236542724": {
+      "type": "gp-section-579619524236542724",
       "settings": {
         "checksum": "2ca376b5b2c74c13d0c9d08aa443edbbf09f9180c005069579eea658055e3d1a_1_1_1_0__1",
-        "gg3thHZXFSL_childItem_0": "<p><strong>Start Playing</strong><br>You’ll gain access to a network of players so you can join pickups between classes or train with the on-campus Roundnet Club.</p>",
-        "gg7dWhran5A_label": "<p>Enroll Now</p>",
         "ggBDkC64AUz_text": "<p>Find Players at Your University</p>",
+        "gg7dWhran5A_label": "<p>Enroll Now</p>",
+        "gguSMDzWpmS_childItem_0": "<p><strong>Enroll</strong><br>Signup for Spikeball-U. Let us know what college you’ll be attending this fall.</p>",
         "ggCNGZoFS5U_childItem_0": "<p><strong>Get Connected</strong><br>We’ve got a network of 200+ clubs and players. We’ll connect you to students at your school</p>",
-        "gguSMDzWpmS_childItem_0": "<p><strong>Enroll</strong><br>Signup for Spikeball-U. Let us know what college you’ll be attending this fall.</p>"
-      },
-      "type": "gp-section-579619524236542724"
+        "gg3thHZXFSL_childItem_0": "<p><strong>Start Playing</strong><br>You’ll gain access to a network of players so you can join pickups between classes or train with the on-campus Roundnet Club.</p>"
+      }
     },
     "gp_section_579624795822359300": {
+      "type": "gp-section-579624795822359300",
       "settings": {
         "checksum": "187ec6b527bae865e56d2ecd3da8287f6867da06538506d409b7b104a34ba985_1_1_1_0__1"
-      },
-      "type": "gp-section-579624795822359300"
+      }
     },
     "gp_section_579624921181717013": {
+      "type": "gp-section-579624921181717013",
       "settings": {
         "checksum": "6c40c5bb336078fe92d49965554dac6c4bd2c0f0cf2ff880268e4177d1c690f3_1_1_1_0__1",
-        "ggKmPaL4050_text": "<p>Look, you can't enroll in Spike-U without the proper equipment. That's just science.</p>",
-        "ggf_ep4O8Ux_text": "Official Spike-U Gear"
-      },
-      "type": "gp-section-579624921181717013"
+        "ggf_ep4O8Ux_text": "Official Spike-U Gear",
+        "ggKmPaL4050_text": "<p>Look, you can't enroll in Spike-U without the proper equipment. That's just science.</p>"
+      }
     },
     "gp_section_579628239245279765": {
+      "type": "gp-section-579628239245279765",
       "settings": {
         "checksum": "003d68e69b3205c646dbe3d8315b3c3c930e954102aa4b731298ab03f399e455_1_1_1_0__1"
-      },
-      "type": "gp-section-579628239245279765"
+      }
     },
     "gp_section_579930364156314372": {
+      "type": "gp-section-579930364156314372",
       "settings": {
-        "checksum": "c609f66c47f83ca24152f2fd062c4fb66b237cd8b03eeb3c12ac98f82673a85c_1_1_1_0__1",
-        "section_preload": "true"
-      },
-      "type": "gp-section-579930364156314372"
+        "section_preload": "true",
+        "checksum": "c609f66c47f83ca24152f2fd062c4fb66b237cd8b03eeb3c12ac98f82673a85c_1_1_1_0__1"
+      }
     },
     "gp_section_586746666334290913": {
+      "type": "gp-section-586746666334290913",
       "settings": {
         "checksum": "0ffe9692aa71fcfc08fcf7c8e14a4735c9c813c51eb2f95d9897734222342922_1_1_1_0__1",
-        "ggAyYIx05Hd_text": "<p>Think you’re the best and deserve to compete for a national title? Prove it! These events make up the official Spikeball College Roundnet Series and are the best way to play with and against the best college roundnet athletes in the country on the path to a National Championship in May (more info to come).</p><p>&nbsp;</p><p>For those less concerned about competing for a title, these events will have divisions for all skill levels and club sizes from large clubs with hundreds of members, all the way to you and your roommate.</p>",
         "ggDKUHWN0M9_text": "2025-2026 Spikeball&nbsp;<br>College Roundnet Series",
+        "ggAyYIx05Hd_text": "<p>Think you’re the best and deserve to compete for a national title? Prove it! These events make up the official Spikeball College Roundnet Series and are the best way to play with and against the best college roundnet athletes in the country on the path to a National Championship in May (more info to come).</p><p>&nbsp;</p><p>For those less concerned about competing for a title, these events will have divisions for all skill levels and club sizes from large clubs with hundreds of members, all the way to you and your roommate.</p>",
         "ggEStkFB9NM_label": "<p>See all upcoming events</p>"
-      },
-      "type": "gp-section-586746666334290913"
+      }
     },
     "gp_section_586747625286402785": {
+      "type": "gp-section-586747625286402785",
       "settings": {
         "checksum": "76a3a5690473286e8c66a223fadf26b4334a6c96adabb84fee9ccc92160ad29f_1_1_1_0__1",
-        "ggGahaar7qy_label": "<p>Access our Club Guide</p>",
-        "ggoicz8PWPm_text": "<p>Starting a club at your university and need some help? We got you.&nbsp;</p>"
-      },
-      "type": "gp-section-586747625286402785"
+        "ggoicz8PWPm_text": "<p>Starting a club at your university and need some help? We got you.&nbsp;</p>",
+        "ggGahaar7qy_label": "<p>Access our Club Guide</p>"
+      }
     }
   },
   "order": [

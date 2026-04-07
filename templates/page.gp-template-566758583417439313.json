@@ -10,98 +10,98 @@
 {
   "sections": {
     "gp_section_566758583467770961": {
+      "type": "gp-section-566758583467770961",
       "settings": {
-        "checksum": "2ca9fd4ce928f11513330243f4f0afe40a8b80bc8ab1051d18f6a496717f7f57_1_1_1_0__1",
-        "section_preload": "true"
-      },
-      "type": "gp-section-566758583467770961"
+        "section_preload": "true",
+        "checksum": "2ca9fd4ce928f11513330243f4f0afe40a8b80bc8ab1051d18f6a496717f7f57_1_1_1_0__1"
+      }
     },
     "gp_section_566758583467836497": {
+      "type": "gp-section-566758583467836497",
       "settings": {
         "checksum": "0357a95789cd227f2048a63ef5e3ef743dd7e63c4ba108fba962a27db6c31739_1_1_1_0__1",
-        "gg4Defn9u9S_text": "<p><span style=\"color:#FF0000;font-size:23px;\"><strong>Hurry! Sale ends soon—</strong></span><span style=\"font-size:23px;\"><strong>Take $10 off </strong>our best-selling sets<strong>. </strong>Your summer stories are waiting and your wallet <strong>just got happier.</strong></span></p>",
         "ggKXBdDH0u2_text": "YOUR EXCUSE&nbsp;<br>HAS <span style=\"background-color:#FFE102;\">EXPIRED</span>",
         "gge8dcDoZWO_dayLabel": "Days",
         "gge8dcDoZWO_hourLabel": "Hours",
         "gge8dcDoZWO_minuteLabel": "Minutes",
         "gge8dcDoZWO_secondLabel": "Seconds",
-        "gge8dcDoZWO_weekLabel": "Weeks"
-      },
-      "type": "gp-section-566758583467836497"
+        "gge8dcDoZWO_weekLabel": "Weeks",
+        "gg4Defn9u9S_text": "<p><span style=\"color:#FF0000;font-size:23px;\"><strong>Hurry! Sale ends soon—</strong></span><span style=\"font-size:23px;\"><strong>Take $10 off </strong>our best-selling sets<strong>. </strong>Your summer stories are waiting and your wallet <strong>just got happier.</strong></span></p>"
+      }
     },
     "gp_section_566758583467902033": {
+      "type": "gp-section-566758583467902033",
       "settings": {
         "checksum": "754b688350e0f08918334d3c2e548a7c82283dfb9ac94b6d65c6b675e919089b_1_1_1_0__1",
         "ggEucYTBPp-_text": "<p><span style=\"font-size:19px;\">If ten bucks doesn't change your life, it'll </span><span style=\"color:#FFFFFF;font-size:19px;\"><strong>change your summer reputation. </strong></span><span style=\"color:#FFE102;font-size:19px;\">Save now</span><span style=\"color:#FEE102;font-size:19px;\">,</span><span style=\"font-size:19px;\"> and you won't be that friend scrounging for fun while </span><span style=\"color:#FFFFFF;font-size:19px;\">everyone else is already playing.</span></p><p>&nbsp;</p><p><span style=\"color:#FFFFFF;font-size:19px;\">Savings</span><span style=\"color:#FFE200;font-size:19px;\"> + </span><span style=\"color:#FFFFFF;font-size:19px;\">bragging rights </span><span style=\"color:#FFE102;font-size:19px;\">= Spikeball Domination.</span><span style=\"color:#FFFFFF;font-size:19px;\"> </span><span style=\"background-color:#FFE102;color:#000000;font-size:19px;\"><strong>The math checks out.</strong></span></p>",
         "ggbP144tFZ1_label": "<p><strong>SAVE ON WEEKENDER NOW</strong></p>"
-      },
-      "type": "gp-section-566758583467902033"
+      }
     },
     "gp_section_566758583467967569": {
+      "type": "gp-section-566758583467967569",
       "settings": {
         "checksum": "1b7ca7867d7908d6ef80067a92c3656289dc9a93786df1f015c668f9c9ce9c1a_1_1_1_0__1",
-        "gg9qgKEqzzH_text": "<p>loved by <span style=\"color:#FEE102;\"><strong>millions</strong></span> across the world</p>",
         "ggAJepD1a9__text": "<p>The “OG” Brand&nbsp;</p>",
+        "gg9qgKEqzzH_text": "<p>loved by <span style=\"color:#FEE102;\"><strong>millions</strong></span> across the world</p>",
         "ggiX3qkneu__text": "<p>loved by <span style=\"color:#FEE102;\"><strong>millions</strong></span> across the world</p>"
-      },
-      "type": "gp-section-566758583467967569"
+      }
     },
     "gp_section_566758583468098641": {
+      "type": "gp-section-566758583468098641",
       "settings": {
         "checksum": "762765062a742e518af75849e61479d821728e29c297b3a4e2b53cf5f1a373f7_1_1_1_0__1",
         "ggRfvzvhshT_text": "ALSO AVAILABLE AT"
-      },
-      "type": "gp-section-566758583468098641"
+      }
     },
     "gp_section_566758583468229713": {
+      "type": "gp-section-566758583468229713",
       "settings": {
         "checksum": "b6ac70af0ab663576f89938fccfc96085b84e2baa10686352242d282d4b31288_1_1_1_0__1"
-      },
-      "type": "gp-section-566758583468229713"
+      }
     },
     "gp_section_566758638597702737": {
+      "type": "gp-section-566758638597702737",
       "settings": {
         "checksum": "e9c94d125260103e707ae0d81db3e4e9bceba197acf83e16065edfd9e981719e_1_1_1_0__1",
-        "ggBmLuys79O_customText": "Estimated delivery between",
-        "ggLxFN7zGos_label": "Save now",
-        "ggLxFN7zGos_outOfStockLabel": "Out of stock",
-        "ggLxFN7zGos_unavailableLabel": "Unavailable",
-        "ggXigIdpHwM_text": "<p>Take $10 Off at Checkout, No Code Needed</p>",
         "ggd0mzSyb-t_text": "Spikeball Weekender Set",
         "ggspF1u_FZw_childItem_0": "<p><strong>Enhanced Design:</strong> Engineered to make first-timers look good and excuses unnecessary.</p>",
         "ggspF1u_FZw_childItem_1": "<p><strong>Beefy Construction:</strong> Built to survive your enthusiasm, not just your skill level.</p>",
-        "ggspF1u_FZw_childItem_2": "<p><strong>Travel-Optimized:</strong> Packs small, creates memories larger than life.</p>"
-      },
-      "type": "gp-section-566758638597702737"
+        "ggspF1u_FZw_childItem_2": "<p><strong>Travel-Optimized:</strong> Packs small, creates memories larger than life.</p>",
+        "ggXigIdpHwM_text": "<p>Take $10 Off at Checkout, No Code Needed</p>",
+        "ggBmLuys79O_customText": "Estimated delivery between",
+        "ggLxFN7zGos_label": "Save now",
+        "ggLxFN7zGos_outOfStockLabel": "Out of stock",
+        "ggLxFN7zGos_unavailableLabel": "Unavailable"
+      }
     },
     "gp_section_566771408156230697": {
+      "type": "gp-section-566771408156230697",
       "settings": {
         "checksum": "5645eb885c4894c15df471b0476793d231677a8451784ddaace70ee4fabd5ca9_1_1_1_0__1",
-        "gg-kKj40XiE_text": "<p>Stories Worth telling</p>",
-        "gg2IsJfKJn0_text": "<p>FREE SHIPPING OVER $75</p>",
-        "gg5Y0oESYkh_text": "<p>Stop Watching, Start Playing</p>",
-        "ggBYtsJiud3_text": "<p>You've seen it. You've wanted it. It's time you owned it. Don't be the friend who says \"next time\"—<span style=\"color:#FEE102;\"><strong>be the one who</strong></span></p><p><span style=\"color:#FEE102;\"><strong>&nbsp;brings the action.&nbsp;</strong></span></p>",
         "ggHokEDcYn__text": "ONE SET, A HUNDRED STORIES",
-        "ggNM4W9xPB7_text": "<p>ONE YEAR WARRANTY</p>",
-        "ggN_cBf66FW_text": "<p>Every dive, and victory laugh becomes legend. Four million players aren't just playing a game—they're creating memories. <span style=\"color:#FEE102;\"><strong>Your turn.</strong></span></p>",
         "ggNizWHCr2g_text": "<p>Isn't it time your summer story started with <span style=\"background-color:#FEE102;\">Spikeball?</span></p>",
         "gggPAKfvxha_text": "<p>Epic Moments Included</p>",
+        "ggN_cBf66FW_text": "<p>Every dive, and victory laugh becomes legend. Four million players aren't just playing a game—they're creating memories. <span style=\"color:#FEE102;\"><strong>Your turn.</strong></span></p>",
+        "gg-kKj40XiE_text": "<p>Stories Worth telling</p>",
+        "ggvyQHSvx19_text": "<p>Beach days that last till sunset. Backyard battles that become tradition. Strangers who become teammates. The set is just the beginning—<span style=\"color:#FEE102;\"><strong>the stories are forever.</strong></span></p>",
+        "gg5Y0oESYkh_text": "<p>Stop Watching, Start Playing</p>",
+        "ggBYtsJiud3_text": "<p>You've seen it. You've wanted it. It's time you owned it. Don't be the friend who says \"next time\"—<span style=\"color:#FEE102;\"><strong>be the one who</strong></span></p><p><span style=\"color:#FEE102;\"><strong>&nbsp;brings the action.&nbsp;</strong></span></p>",
+        "gg2IsJfKJn0_text": "<p>FREE SHIPPING OVER $75</p>",
         "ggifyMQWmie_text": "<p>30 DAY MONEY BACK GUARANTEE</p>",
-        "ggvyQHSvx19_text": "<p>Beach days that last till sunset. Backyard battles that become tradition. Strangers who become teammates. The set is just the beginning—<span style=\"color:#FEE102;\"><strong>the stories are forever.</strong></span></p>"
-      },
-      "type": "gp-section-566771408156230697"
+        "ggNM4W9xPB7_text": "<p>ONE YEAR WARRANTY</p>"
+      }
     },
     "gp_section_566772119677961257": {
+      "type": "gp-section-566772119677961257",
       "settings": {
         "checksum": "7ef5733f93e01db6128845332d9192faf9f8cb20b114102541faed5060609fc9_1_1_1_0__1"
-      },
-      "type": "gp-section-566772119677961257"
+      }
     },
     "gp_section_566797741372474449": {
+      "type": "gp-section-566797741372474449",
       "settings": {
         "checksum": "4cd6bce9fdd7f67cda0ffec3ce5dabcc61b5b06630ec3e619cb60c917c3567a7_1_1_1_0__1"
-      },
-      "type": "gp-section-566797741372474449"
+      }
     }
   },
   "order": [
