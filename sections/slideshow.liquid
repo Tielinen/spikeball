@@ -1,36 +1,36 @@
 {%- assign first_block = section.blocks | first -%}
 <style>
-    #shopify-section-{{ section.id }} {
-      --section-padding-top: {{ section.settings.padding_top }}px;
-      --section-padding-bottom: {{ section.settings.padding_bottom }}px;
-      --banner-object-fit: {{ section.settings.banner_object_fit_desktop | default: 'cover' }};
-      {%- render 'section-variables', section: section -%}
-      {%- if first_block != blank and first_block.settings.image != blank and section.settings.image_height == 'adapt' %}
-        --ratio-percent: {{ 1 | divided_by: first_block.settings.image.aspect_ratio | times: 100 }}%;
-      {% endif -%}
-    }
-
-
-    {%- assign first_block_image_mobile = first_block.settings.image_mobile | default: first_block.settings.image -%}
-    {%- if first_block != blank and first_block_image_mobile != blank and section.settings.image_height_mobile == 'adapt' %}
-      @media screen and (max-width: 767px) {
-        #shopify-section-{{ section.id }} {
-          --ratio-percent: {{ 1 | divided_by: first_block_image_mobile.aspect_ratio | times: 100 }}%;
-          --banner-object-fit: {{ section.settings.banner_object_fit_mobile | default: 'cover' }};
-        }
-      }
+  #shopify-section-{{ section.id }} {
+    --section-padding-top: {{ section.settings.padding_top }}px;
+    --section-padding-bottom: {{ section.settings.padding_bottom }}px;
+    --banner-object-fit: {{ section.settings.banner_object_fit_desktop | default: 'cover' }};
+    {%- render 'section-variables', section: section -%}
+    {%- if first_block != blank and first_block.settings.image != blank and section.settings.image_height == 'adapt' %}
+      --ratio-percent: {{ 1 | divided_by: first_block.settings.image.aspect_ratio | times: 100 }}%;
     {% endif -%}
-    @media screen and (min-width: 768px) and (max-width: 1023px) {
+  }
+
+  {%- assign first_block_image_mobile = first_block.settings.image_mobile | default: first_block.settings.image -%}
+  {%- if first_block != blank and first_block_image_mobile != blank and section.settings.image_height_mobile == 'adapt' %}
+    @media screen and (max-width: 767px) {
       #shopify-section-{{ section.id }} {
-        --banner-object-fit: {{ section.settings.banner_object_fit_tablet | default: 'cover' }};
+        --ratio-percent: {{ 1 | divided_by: first_block_image_mobile.aspect_ratio | times: 100 }}%;
+        --banner-object-fit: {{ section.settings.banner_object_fit_mobile | default: 'cover' }};
       }
     }
+  {% endif -%}
 
-    .split-words {
-      font-family: var(--united-sans);
+  @media screen and (min-width: 768px) and (max-width: 1023px) {
+    #shopify-section-{{ section.id }} {
+      --banner-object-fit: {{ section.settings.banner_object_fit_tablet | default: 'cover' }};
     }
+  }
 
-    .banner:last-child picture {
+  .split-words {
+    font-family: var(--united-sans);
+  }
+
+  .banner:last-child picture {
     position: relative;
   }
 
@@ -40,11 +40,162 @@
       height: 211px;
     }
   }
+
+  #shopify-section-{{ section.id }} .button {
+    border-color: transparent;
+    border: none !important;
+    box-shadow: none !important;
+    outline: none !important;
+  }
+
+  /* Remove the ::after pseudo-element border that the theme uses as a button overlay */
+  #shopify-section-{{ section.id }} .button::after {
+    border: none !important;
+    display: none !important;
+  }
+
+  /* Remove visible border/shadow from full-area overlay links behind buttons */
+  #shopify-section-{{ section.id }} a[aria-hidden="true"] {
+    border: none !important;
+    box-shadow: none !important;
+    outline: none !important;
+    background: transparent !important;
+    -webkit-appearance: none !important;
+    appearance: none !important;
+  }
+
+  #shopify-section-{{ section.id }} .banner-centered-text {
+    color: #ffffff;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.7), 0 0 30px rgba(0,0,0,0.4);
+  }
+
+  #shopify-section-{{ section.id }} .banner-centered-text * {
+    text-shadow: inherit;
+  }
+
+  {%- for block in section.blocks -%}
+    {%- if block.settings.color_button_gradient != blank -%}
+      #shopify-section-{{ section.id }} .slideshow-word[data-index="{{ forloop.index0 }}"] .button .btn-fill,
+      #shopify-section-{{ section.id }} .slideshow-word[data-index="{{ forloop.index0 }}"] .button {
+        background: {{ block.settings.color_button_gradient }} !important;
+      }
+    {%- elsif block.settings.color_button_background != blank -%}
+      #shopify-section-{{ section.id }} .slideshow-word[data-index="{{ forloop.index0 }}"] .button .btn-fill,
+      #shopify-section-{{ section.id }} .slideshow-word[data-index="{{ forloop.index0 }}"] .button {
+        background: {{ block.settings.color_button_background }} !important;
+        background-color: {{ block.settings.color_button_background }} !important;
+      }
+    {%- endif -%}
+    {%- if block.settings.color_button_text != blank -%}
+      #shopify-section-{{ section.id }} .slideshow-word[data-index="{{ forloop.index0 }}"] .button,
+      #shopify-section-{{ section.id }} .slideshow-word[data-index="{{ forloop.index0 }}"] .button .btn-text {
+        color: {{ block.settings.color_button_text }} !important;
+      }
+    {%- endif -%}
+    {%- if block.settings.color_button_hover_background != blank -%}
+      #shopify-section-{{ section.id }} .slideshow-word[data-index="{{ forloop.index0 }}"] .button:hover,
+      #shopify-section-{{ section.id }} .slideshow-word[data-index="{{ forloop.index0 }}"] .button:hover .btn-fill {
+        background: {{ block.settings.color_button_hover_background }} !important;
+        background-color: {{ block.settings.color_button_hover_background }} !important;
+      }
+    {%- endif -%}
+    {%- if block.settings.color_button_hover_text != blank -%}
+      #shopify-section-{{ section.id }} .slideshow-word[data-index="{{ forloop.index0 }}"] .button:hover,
+      #shopify-section-{{ section.id }} .slideshow-word[data-index="{{ forloop.index0 }}"] .button:hover .btn-text {
+        color: {{ block.settings.color_button_hover_text }} !important;
+      }
+    {%- endif -%}
+    {%- if block.settings.heading_font_weight != blank -%}
+      #shopify-section-{{ section.id }} .slideshow .banner:nth-child({{ forloop.index }}) .heading,
+      #shopify-section-{{ section.id }} .slideshow-word[data-index="{{ forloop.index0 }}"] .heading {
+        font-weight: {{ block.settings.heading_font_weight }} !important;
+      }
+    {%- endif -%}
+    {%- if block.settings.heading_shadow_color != blank -%}
+      #shopify-section-{{ section.id }} .slideshow .banner:nth-child({{ forloop.index }}) .heading,
+      #shopify-section-{{ section.id }} .slideshow-word[data-index="{{ forloop.index0 }}"] .heading {
+        text-shadow: {{ block.settings.heading_shadow_x | default: 0 }}px {{ block.settings.heading_shadow_y | default: 2 }}px {{ block.settings.heading_shadow_blur | default: 10 }}px {{ block.settings.heading_shadow_color }} !important;
+      }
+    {%- endif -%}
+    {%- if block.settings.heading_font_size_mobile != blank and block.settings.heading_font_size_mobile > 0 -%}
+      @media screen and (max-width: 767px) {
+        #shopify-section-{{ section.id }} .slideshow .banner:nth-child({{ forloop.index }}) .heading,
+        #shopify-section-{{ section.id }} .slideshow-word[data-index="{{ forloop.index0 }}"] .heading {
+          font-size: {{ block.settings.heading_font_size_mobile }}px !important;
+        }
+      }
+    {%- endif -%}
+    {%- if block.settings.heading_font_size_tablet != blank and block.settings.heading_font_size_tablet > 0 -%}
+      @media screen and (min-width: 768px) and (max-width: 1023px) {
+        #shopify-section-{{ section.id }} .slideshow .banner:nth-child({{ forloop.index }}) .heading,
+        #shopify-section-{{ section.id }} .slideshow-word[data-index="{{ forloop.index0 }}"] .heading {
+          font-size: {{ block.settings.heading_font_size_tablet }}px !important;
+        }
+      }
+    {%- endif -%}
+    {%- if block.settings.heading_font_size_laptop != blank and block.settings.heading_font_size_laptop > 0 -%}
+      @media screen and (min-width: 1024px) and (max-width: 1439px) {
+        #shopify-section-{{ section.id }} .slideshow .banner:nth-child({{ forloop.index }}) .heading,
+        #shopify-section-{{ section.id }} .slideshow-word[data-index="{{ forloop.index0 }}"] .heading {
+          font-size: {{ block.settings.heading_font_size_laptop }}px !important;
+        }
+      }
+    {%- endif -%}
+    {%- if block.settings.heading_font_size_desktop != blank and block.settings.heading_font_size_desktop > 0 -%}
+      @media screen and (min-width: 1440px) {
+        #shopify-section-{{ section.id }} .slideshow .banner:nth-child({{ forloop.index }}) .heading,
+        #shopify-section-{{ section.id }} .slideshow-word[data-index="{{ forloop.index0 }}"] .heading {
+          font-size: {{ block.settings.heading_font_size_desktop }}px !important;
+        }
+      }
+    {%- endif -%}
+    {%- if block.settings.subheading_font_size_mobile != blank and block.settings.subheading_font_size_mobile > 0 -%}
+      @media screen and (max-width: 767px) {
+        #shopify-section-{{ section.id }} .slideshow .banner:nth-child({{ forloop.index }}) .sub-heading,
+        #shopify-section-{{ section.id }} .slideshow-word[data-index="{{ forloop.index0 }}"] .sub-heading {
+          font-size: {{ block.settings.subheading_font_size_mobile }}px !important;
+        }
+      }
+    {%- endif -%}
+    {%- if block.settings.subheading_font_size_tablet != blank and block.settings.subheading_font_size_tablet > 0 -%}
+      @media screen and (min-width: 768px) and (max-width: 1023px) {
+        #shopify-section-{{ section.id }} .slideshow .banner:nth-child({{ forloop.index }}) .sub-heading,
+        #shopify-section-{{ section.id }} .slideshow-word[data-index="{{ forloop.index0 }}"] .sub-heading {
+          font-size: {{ block.settings.subheading_font_size_tablet }}px !important;
+        }
+      }
+    {%- endif -%}
+    {%- if block.settings.subheading_font_size_laptop != blank and block.settings.subheading_font_size_laptop > 0 -%}
+      @media screen and (min-width: 1024px) and (max-width: 1439px) {
+        #shopify-section-{{ section.id }} .slideshow .banner:nth-child({{ forloop.index }}) .sub-heading,
+        #shopify-section-{{ section.id }} .slideshow-word[data-index="{{ forloop.index0 }}"] .sub-heading {
+          font-size: {{ block.settings.subheading_font_size_laptop }}px !important;
+        }
+      }
+    {%- endif -%}
+    {%- if block.settings.subheading_font_size_desktop != blank and block.settings.subheading_font_size_desktop > 0 -%}
+      @media screen and (min-width: 1440px) {
+        #shopify-section-{{ section.id }} .slideshow .banner:nth-child({{ forloop.index }}) .sub-heading,
+        #shopify-section-{{ section.id }} .slideshow-word[data-index="{{ forloop.index0 }}"] .sub-heading {
+          font-size: {{ block.settings.subheading_font_size_desktop }}px !important;
+        }
+      }
+    {%- endif -%}
+    {%- if block.settings.btn_font_size_mobile != blank and block.settings.btn_font_size_mobile > 0 -%}
+      @media screen and (max-width: 767px) {
+        #shopify-section-{{ section.id }} .slideshow-word[data-index="{{ forloop.index0 }}"] .button,
+        #shopify-section-{{ section.id }} .slideshow-word[data-index="{{ forloop.index0 }}"] .button .btn-text {
+          font-size: {{ block.settings.btn_font_size_mobile }}px !important;
+        }
+      }
+    {%- endif -%}
+  {%- endfor -%}
 </style>
 
 {%- if section.blocks.size > 0 -%}
   <div class="section section--padding{% if section.settings.divider %} section--divider{% endif %}{% if section.settings.rounded %} section--rounded relative{% endif %}">
     <div class="{% unless section.settings.full_width %}page-width {% endunless %}relative">
+
       {%- if section.blocks.size > 1 and section.settings.autoplay -%}
         <button
           type="button"
@@ -63,6 +214,7 @@
           </span>
         </button>
       {%- endif -%}
+
       <slideshow-element
         class="slideshow block"
         id="Slider-{{ section.id }}"
@@ -84,7 +236,7 @@
           {%- case block.type -%}
             {%- when 'image' -%}
               <div
-                class="banner media--{{ section.settings.image_height }} mobile:media--{{ section.settings.image_height_mobile }} w-full overflow-hidden"
+                class="banner media--{{ section.settings.image_height }} mobile:media--{{ section.settings.image_height_mobile }} w-full overflow-hidden relative"
                 data-type="image"
                 {{ block.shopify_attributes }}
               >
@@ -100,73 +252,86 @@
                     paused
                   >
                     <picture class="banner_image_hero media media--height block w-full h-full relative overflow-hidden">
-  {%- if block.settings.image != blank -%}
-    {%- if block.settings.image_mobile -%}
-      <source
-        media="(max-width: 767px)"
-        srcset="{{ block.settings.image_mobile | image_url: width: '400x' }} 400w, {{ block.settings.image_mobile | image_url: width: '600x' }} 600w, {{ block.settings.image_mobile | image_url: width: '800x' }} 800w, {{ block.settings.image_mobile | image_url: width: '1000x' }} 1000w"
-        width="{{ block.settings.image_mobile.width }}"
-        height="{{ block.settings.image_mobile.height }}"
-      >
-    {%- endif -%}
-
-    {%- if block.settings.image_tablet -%}
-      <source
-        media="(min-width: 768px) and (max-width: 1023px)"
-        srcset="{{ block.settings.image_tablet | image_url: width: '768x' }} 768w, {{ block.settings.image_tablet | image_url: width: '1024x' }} 1024w"
-        width="{{ block.settings.image_tablet.width }}"
-        height="{{ block.settings.image_tablet.height }}"
-      >
-    {%- endif -%}
-
-    {%- if block.settings.image_laptop -%}
-      <source
-        media="(min-width: 1024px) and (max-width: 1439px)"
-        srcset="{{ block.settings.image_laptop | image_url: width: '1024x' }} 1024w, {{ block.settings.image_laptop | image_url: width: '1280x' }} 1280w, {{ block.settings.image_laptop | image_url: width: '1440x' }} 1440w"
-        width="{{ block.settings.image_laptop.width }}"
-        height="{{ block.settings.image_laptop.height }}"
-      >
-    {%- endif -%}
-
-    {%- assign image_position = block.settings.image_position | default: 'center center' -%}
-    {%- assign image_style = 'object-fit: var(--banner-object-fit); object-position: ' | append: image_position -%}
-
-    {{-
-      block.settings.image
-      | image_url: width: block.settings.image.width
-      | image_tag:
-        loading: loading,
-        fetchpriority: fetchpriority,
-        sizes: sizes,
-        widths: '300,400,500,600,700,800,900,1000,1200,1400,1600,1800,2000,2200,2400,2600,2800,3000,3200',
-        is: 'lazy-image',
-        class: 'banner__image',
-        style: image_style
-    -}}
-  {%- else -%}
-    {%- capture placeholder -%}{% cycle 'lifestyle-1', 'lifestyle-2' %}{%- endcapture -%}
-    {{- placeholder | placeholder_svg_tag: 'banner__image banner__overlay placeholder' -}}
-  {%- endif -%}
-</picture>
+                      {%- if block.settings.image != blank -%}
+                        {%- if block.settings.image_mobile -%}
+                          <source
+                            media="(max-width: 767px)"
+                            srcset="{{ block.settings.image_mobile | image_url: width: '400x' }} 400w, {{ block.settings.image_mobile | image_url: width: '600x' }} 600w, {{ block.settings.image_mobile | image_url: width: '800x' }} 800w, {{ block.settings.image_mobile | image_url: width: '1000x' }} 1000w"
+                            width="{{ block.settings.image_mobile.width }}"
+                            height="{{ block.settings.image_mobile.height }}"
+                          >
+                        {%- endif -%}
+                        {%- if block.settings.image_tablet -%}
+                          <source
+                            media="(min-width: 768px) and (max-width: 1023px)"
+                            srcset="{{ block.settings.image_tablet | image_url: width: '768x' }} 768w, {{ block.settings.image_tablet | image_url: width: '1024x' }} 1024w"
+                            width="{{ block.settings.image_tablet.width }}"
+                            height="{{ block.settings.image_tablet.height }}"
+                          >
+                        {%- endif -%}
+                        {%- if block.settings.image_laptop -%}
+                          <source
+                            media="(min-width: 1024px) and (max-width: 1439px)"
+                            srcset="{{ block.settings.image_laptop | image_url: width: '1024x' }} 1024w, {{ block.settings.image_laptop | image_url: width: '1280x' }} 1280w, {{ block.settings.image_laptop | image_url: width: '1440x' }} 1440w"
+                            width="{{ block.settings.image_laptop.width }}"
+                            height="{{ block.settings.image_laptop.height }}"
+                          >
+                        {%- endif -%}
+                        {%- assign image_position = block.settings.image_position | default: 'center center' -%}
+                        {%- assign image_style = 'object-fit: var(--banner-object-fit); object-position: ' | append: image_position -%}
+                        {{-
+                          block.settings.image
+                          | image_url: width: block.settings.image.width
+                          | image_tag:
+                            loading: loading,
+                            fetchpriority: fetchpriority,
+                            sizes: sizes,
+                            widths: '300,400,500,600,700,800,900,1000,1200,1400,1600,1800,2000,2200,2400,2600,2800,3000,3200',
+                            is: 'lazy-image',
+                            class: 'banner__image',
+                            style: image_style
+                        -}}
+                      {%- else -%}
+                        {%- capture placeholder -%}{% cycle 'lifestyle-1', 'lifestyle-2' %}{%- endcapture -%}
+                        {{- placeholder | placeholder_svg_tag: 'banner__image banner__overlay placeholder' -}}
+                      {%- endif -%}
+                    </picture>
                   </animate-element>
                 </media-element>
                 <span class="banner__overlay absolute top-0 left-0 w-full h-full pointer-events-none"></span>
+                {%- if block.settings.center_text_enabled -%}
+                  <div
+                    class="banner-centered-text"
+                    style="position:absolute;top:0;left:0;right:0;bottom:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:10;pointer-events:none;"
+                  >
+                    {%- if block.settings.heading != blank -%}
+                      <{{ block.settings.heading_tag }}
+                        class="heading leading-none {{ block.settings.heading_size }}"
+                        style="{% if block.settings.center_heading_color != blank %}color:{{ block.settings.center_heading_color }};{% else %}color:#ffffff;{% endif %}"
+                      >
+                        {{- block.settings.heading -}}
+                      </{{ block.settings.heading_tag }}>
+                    {%- endif -%}
+                    {%- if block.settings.sub_heading != blank -%}
+                      <div class="sub-heading" style="{% if block.settings.center_subheading_color != blank %}color:{{ block.settings.center_subheading_color }};{% else %}color:#ffffff;{% endif %}">
+                        {{ block.settings.sub_heading }}
+                      </div>
+                    {%- endif -%}
+                  </div>
+                {%- endif -%}
                 {%- if block.settings.button_label == blank and block.settings.button_link != blank -%}
                   <a
                     href="{{ block.settings.button_link }}"
-                    {% if block.settings.button_external %}
-                      target="_blank" rel="noopener"
-                    {% endif %}
+                    {% if block.settings.button_external %}target="_blank" rel="noopener"{% endif %}
                     class="block absolute top-0 left-0 w-full h-full {{ block.settings.link_classes }}"
                     aria-hidden="true"
-                    >&nbsp;</a
-                  >
+                  >&nbsp;</a>
                 {%- endif -%}
               </div>
 
             {%- when 'video' -%}
               <div
-                class="banner media--{{ section.settings.image_height }} mobile:media--{{ section.settings.image_height_mobile }} w-full overflow-hidden"
+                class="banner media--{{ section.settings.image_height }} mobile:media--{{ section.settings.image_height_mobile }} w-full overflow-hidden relative"
                 data-type="video"
                 {{ block.shopify_attributes }}
               >
@@ -198,7 +363,6 @@
                         class: 'banner__image'
                       -%}
                     {%- endif -%}
-
                     {%- render 'video',
                       sizes: sizes,
                       loading: loading,
@@ -216,16 +380,33 @@
                   </animate-element>
                 </media-element>
                 <span class="banner__overlay absolute top-0 left-0 w-full h-full pointer-events-none"></span>
+                {%- if block.settings.center_text_enabled -%}
+                  <div
+                    class="banner-centered-text"
+                    style="position:absolute;top:0;left:0;right:0;bottom:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:10;pointer-events:none;"
+                  >
+                    {%- if block.settings.heading != blank -%}
+                      <{{ block.settings.heading_tag }}
+                        class="heading leading-none {{ block.settings.heading_size }}"
+                        style="{% if block.settings.center_heading_color != blank %}color:{{ block.settings.center_heading_color }};{% else %}color:#ffffff;{% endif %}"
+                      >
+                        {{- block.settings.heading -}}
+                      </{{ block.settings.heading_tag }}>
+                    {%- endif -%}
+                    {%- if block.settings.sub_heading != blank -%}
+                      <div class="sub-heading" style="{% if block.settings.center_subheading_color != blank %}color:{{ block.settings.center_subheading_color }};{% else %}color:#ffffff;{% endif %}">
+                        {{ block.settings.sub_heading }}
+                      </div>
+                    {%- endif -%}
+                  </div>
+                {%- endif -%}
                 {%- if block.settings.button_label == blank and block.settings.button_link != blank -%}
                   <a
                     href="{{ block.settings.button_link }}"
-                    {% if block.settings.button_external %}
-                      target="_blank" rel="noopener"
-                    {% endif %}
+                    {% if block.settings.button_external %}target="_blank" rel="noopener"{% endif %}
                     class="block absolute top-0 left-0 w-full h-full {{ block.settings.link_classes }}"
                     aria-hidden="true"
-                    >&nbsp;</a
-                  >
+                  >&nbsp;</a>
                 {%- endif -%}
               </div>
           {%- endcase -%}
@@ -235,7 +416,6 @@
       <div class="page-width absolute bottom-0 left-0 w-full pointer-events-none">
         <div class="slideshow-content">
           <slideshow-words class="slideshow-words grid items-center" aria-controls="Slider-{{ section.id }}">
-            
             {%- for block in section.blocks -%}
               {%- assign mobile_button_pos = block.settings.button_position_mobile | default: block.settings.button_position -%}
               <div
@@ -243,25 +423,32 @@
                 data-index="{{ forloop.index0 }}"
                 aria-current="{% if forloop.first %}true{% else %}false{% endif %}"
               >
-                {%- if block.settings.heading != blank -%}
+                {%- if block.settings.heading != blank and block.settings.center_text_enabled != true -%}
                   {%- if block.settings.button_label != blank -%}
-                    {%- comment -%} Both text and button present - use column layout {%- endcomment -%}
+                    {{- '<!-- Both heading and button -->' -}}
                     <div class="banner__box banner__box--{{ section.settings.content_width }} w-full md:w-4/5 {% if block.settings.button_position == 'left' or block.settings.button_position == 'left-center' %}md:order-2{% else %}md:order-1{% endif %}">
                       <{{ block.settings.heading_tag }} class="heading leading-none {{ block.settings.heading_size }}">
                         <split-words class="split-words block" data-animate="fade-up-large" data-animate-delay="250">
                           {{- block.settings.heading -}}
                         </split-words>
                       </{{ block.settings.heading_tag }}>
-                      {{ block.settings.sub_heading }}
+                      <div class="sub-heading">{{ block.settings.sub_heading }}</div>
                     </div>
-                    <div class="w-full md:w-1/5 flex {% if mobile_button_pos == 'left' or mobile_button_pos == 'left-center' %}justify-start pl-4{% elsif mobile_button_pos == 'center' %}justify-center{% elsif mobile_button_pos == 'center-right' %}justify-end pr-4{% else %}justify-end pr-4{% endif %} {% if block.settings.button_position == 'left' or block.settings.button_position == 'left-center' %}md:justify-start md:order-1 md:pl-8{% elsif block.settings.button_position == 'center' %}md:justify-center md:order-2{% elsif block.settings.button_position == 'center-right' %}md:justify-end md:order-2 md:pr-8{% else %}md:justify-end md:order-2 md:pr-8{% endif %}">
-                      {%- assign btn_classes = 'button' | append: ' ' | append: 'button--' | append: block.settings.button_style | append: ' ' | append: 'button--md button--blur pointer-events-auto' | append: ' ' | append: block.settings.link_classes -%}
+                    <div class="w-full md:w-1/5 flex pointer-events-auto
+                      {% if mobile_button_pos == 'left' or mobile_button_pos == 'left-center' %}justify-start pl-4
+                      {% elsif mobile_button_pos == 'center' %}justify-center
+                      {% else %}justify-end pr-4{% endif %}
+                      {% if block.settings.button_position == 'left' or block.settings.button_position == 'left-center' %}md:justify-start md:order-1 md:pl-8
+                      {% elsif block.settings.button_position == 'center' %}md:justify-center md:order-2
+                      {% else %}md:justify-end md:order-2 md:pr-8{% endif %}"
+                    >
+                      {%- assign btn_classes = 'button button--' | append: block.settings.button_style | append: ' button--md button--blur pointer-events-auto ' | append: block.settings.link_classes -%}
                       <a
                         href="{{ block.settings.button_link }}"
                         class="{{ btn_classes }}"
                         role="link"
                         is="hover-link"
-                        style="font-family: {{ block.settings.button_font.family | escape }};"
+                        style="font-family: {{ block.settings.button_font.family | escape }};{% if block.settings.color_button_text != blank %} color: {{ block.settings.color_button_text }};{% endif %}{% if block.settings.color_button_gradient != blank %} background: {{ block.settings.color_button_gradient }};{% elsif block.settings.color_button_background != blank %} background-color: {{ block.settings.color_button_background }};{% endif %}{% if block.settings.btn_font_size %} font-size: {{ block.settings.btn_font_size }}px;{% endif %}{% if block.settings.btn_font_weight %} font-weight: {{ block.settings.btn_font_weight }};{% endif %}"
                         {% if block.settings.button_external %}target="_blank" rel="noopener"{% endif %}
                         {{ block.shopify_attributes }}
                       >
@@ -270,27 +457,34 @@
                       </a>
                     </div>
                   {%- else -%}
-                    {%- comment -%} Only text, no button {%- endcomment -%}
+                    {{- '<!-- Only heading, no button -->' -}}
                     <div class="banner__box banner__box--{{ section.settings.content_width }}">
                       <{{ block.settings.heading_tag }} class="heading leading-none {{ block.settings.heading_size }}">
                         <split-words class="split-words block" data-animate="fade-up-large" data-animate-delay="250">
                           {{- block.settings.heading -}}
                         </split-words>
                       </{{ block.settings.heading_tag }}>
-                      {{ block.settings.sub_heading }}
+                      <div class="sub-heading">{{ block.settings.sub_heading }}</div>
                     </div>
                   {%- endif -%}
                 {%- else -%}
-                  {%- comment -%} Only button, no text {%- endcomment -%}
                   {%- if block.settings.button_label != blank -%}
-                    <div class="w-full flex {% if mobile_button_pos == 'left' or mobile_button_pos == 'left-center' %}justify-start pl-4{% elsif mobile_button_pos == 'center' %}justify-center{% elsif mobile_button_pos == 'center-right' %}justify-end pr-4{% else %}justify-end pr-4{% endif %} md:absolute md:bottom-8 {% if block.settings.button_position == 'left' or block.settings.button_position == 'left-center' %}md:justify-start md:pl-8{% elsif block.settings.button_position == 'center' %}md:justify-center{% elsif block.settings.button_position == 'center-right' %}md:justify-end md:pr-8{% else %}md:justify-end md:pr-8{% endif %}" style="position:relative;">
-                      {%- assign btn_classes = 'button' | append: ' ' | append: 'button--' | append: block.settings.button_style | append: ' ' | append: 'button--md button--blur pointer-events-auto' | append: ' ' | append: block.settings.link_classes -%}
+                    {{- '<!-- Only button, no heading (or center_text_enabled) -->' -}}
+                    <div class="w-full flex pointer-events-auto
+                      {% if mobile_button_pos == 'left' or mobile_button_pos == 'left-center' %}justify-start pl-4
+                      {% elsif mobile_button_pos == 'center' %}justify-center
+                      {% else %}justify-end pr-4{% endif %}
+                      {% if block.settings.button_position == 'left' or block.settings.button_position == 'left-center' %}md:justify-start md:pl-8
+                      {% elsif block.settings.button_position == 'center' %}md:justify-center
+                      {% else %}md:justify-end md:pr-8{% endif %}"
+                    >
+                      {%- assign btn_classes = 'button button--' | append: block.settings.button_style | append: ' button--md button--blur pointer-events-auto ' | append: block.settings.link_classes -%}
                       <a
                         href="{{ block.settings.button_link }}"
                         class="{{ btn_classes }}"
                         role="link"
                         is="hover-link"
-                        style="font-family: {{ block.settings.button_font.family | escape }};"
+                        style="font-family: {{ block.settings.button_font.family | escape }};{% if block.settings.color_button_text != blank %} color: {{ block.settings.color_button_text }};{% endif %}{% if block.settings.color_button_gradient != blank %} background: {{ block.settings.color_button_gradient }};{% elsif block.settings.color_button_background != blank %} background-color: {{ block.settings.color_button_background }};{% endif %}{% if block.settings.btn_font_size %} font-size: {{ block.settings.btn_font_size }}px;{% endif %}{% if block.settings.btn_font_weight %} font-weight: {{ block.settings.btn_font_weight }};{% endif %}"
                         {% if block.settings.button_external %}target="_blank" rel="noopener"{% endif %}
                         {{ block.shopify_attributes }}
                       >
@@ -303,83 +497,43 @@
               </div>
             {%- endfor -%}
           </slideshow-words>
+
           {%- if section.blocks.size > 1 and section.settings.show_navigation -%}
-            {%- comment -%} Mobile-only controls: visible on small screens, hidden at md+ {%- endcomment -%}
             <div class="slideshow-dots-mobile flex items-center justify-between md:hidden px-4 pointer-events-auto">
-              <button
-                type="button"
-                is="previous-button"
-                class="block md:hidden pointer-events-auto"
-                aria-controls="Slider-{{ section.id }}"
-                aria-label="{{ 'general.pagination.previous' | t | escape }}"
-              >
+              <button type="button" is="previous-button" class="block md:hidden pointer-events-auto" aria-controls="Slider-{{ section.id }}" aria-label="{{ 'general.pagination.previous' | t | escape }}">
                 {%- render 'icon', icon: 'arrow-left-long', class: 'transform' -%}
               </button>
-              <slider-dots
-                class="flickity-page-dots w-auto pointer-events-auto"
-                aria-controls="Slider-{{ section.id }}"
-              >
+              <slider-dots class="flickity-page-dots w-auto pointer-events-auto" aria-controls="Slider-{{ section.id }}">
                 {%- for block in section.blocks -%}
-                  <button
-                    type="button"
-                    class="flickity-page-dot"
-                    data-index="{{ forloop.index0 }}"
-                    aria-current="{% if forloop.first %}true{% else %}false{% endif %}"
-                  >
+                  <button type="button" class="flickity-page-dot" data-index="{{ forloop.index0 }}" aria-current="{% if forloop.first %}true{% else %}false{% endif %}">
                     <span class="sr-only">{{ 'general.pagination.page' | t: number: forloop.index }}</span>
                   </button>
                 {%- endfor -%}
               </slider-dots>
-              <button
-                type="button"
-                is="next-button"
-                class="block md:hidden pointer-events-auto"
-                aria-controls="Slider-{{ section.id }}"
-                aria-label="{{ 'general.pagination.next' | t | escape }}"
-              >
+              <button type="button" is="next-button" class="block md:hidden pointer-events-auto" aria-controls="Slider-{{ section.id }}" aria-label="{{ 'general.pagination.next' | t | escape }}">
                 {%- render 'icon', icon: 'arrow-right-long', class: 'transform' -%}
               </button>
             </div>
 
-            {%- comment -%} Desktop controls (md+) - kept below for larger screens {%- endcomment -%}
             <div class="slideshow-dots flex items-end justify-between hidden md:flex">
-              <button
-                type="button"
-                is="previous-button"
-                class="hidden md:block pointer-events-auto"
-                aria-controls="Slider-{{ section.id }}"
-                aria-label="{{ 'general.pagination.previous' | t | escape }}"
-              >
+              <button type="button" is="previous-button" class="hidden md:block pointer-events-auto" aria-controls="Slider-{{ section.id }}" aria-label="{{ 'general.pagination.previous' | t | escape }}">
                 {%- render 'icon', icon: 'arrow-left-long', class: 'transform' -%}
               </button>
-              <slider-dots
-                class="flickity-page-dots w-auto pointer-events-auto"
-                aria-controls="Slider-{{ section.id }}"
-              >
+              <slider-dots class="flickity-page-dots w-auto pointer-events-auto" aria-controls="Slider-{{ section.id }}">
                 {%- for block in section.blocks -%}
-                  <button
-                    type="button"
-                    class="flickity-page-dot"
-                    data-index="{{ forloop.index0 }}"
-                    aria-current="{% if forloop.first %}true{% else %}false{% endif %}"
-                  >
+                  <button type="button" class="flickity-page-dot" data-index="{{ forloop.index0 }}" aria-current="{% if forloop.first %}true{% else %}false{% endif %}">
                     <span class="sr-only">{{ 'general.pagination.page' | t: number: forloop.index }}</span>
                   </button>
                 {%- endfor -%}
               </slider-dots>
-              <button
-                type="button"
-                is="next-button"
-                class="hidden md:block pointer-events-auto"
-                aria-controls="Slider-{{ section.id }}"
-                aria-label="{{ 'general.pagination.next' | t | escape }}"
-              >
+              <button type="button" is="next-button" class="hidden md:block pointer-events-auto" aria-controls="Slider-{{ section.id }}" aria-label="{{ 'general.pagination.next' | t | escape }}">
                 {%- render 'icon', icon: 'arrow-right-long', class: 'transform' -%}
               </button>
             </div>
           {%- endif -%}
         </div>
       </div>
+
     </div>
   </div>
 {%- endif -%}
@@ -455,10 +609,10 @@
           "label": "t:sections.global.settings.image_height.options__11.label",
           "value": "900px"
         },
-            {
-      "label": "t:sections.global.settings.image_height.options__14.label",
-      "value": "1200px"
-    },
+        {
+          "label": "t:sections.global.settings.image_height.options__14.label",
+          "value": "1200px"
+        },
         {
           "label": "t:sections.global.settings.image_height.options__12.label",
           "value": "100vh"
@@ -819,21 +973,21 @@
           "label": "t:sections.global.settings.image_mobile.label"
         },
         {
-  "type": "image_picker",
-  "id": "image_tablet",
-  "label": "Image (tablet 768px–1023px)"
-},
-{
-  "type": "image_picker",
-  "id": "image_laptop",
-  "label": "Image (laptop 1024px–1439px)"
-},
+          "type": "image_picker",
+          "id": "image_tablet",
+          "label": "Image (tablet 768px–1023px)"
+        },
+        {
+          "type": "image_picker",
+          "id": "image_laptop",
+          "label": "Image (laptop 1024px–1439px)"
+        },
         {
           "type": "header",
           "content": "t:sections.global.settings.header__heading.content"
         },
         {
-          "type": "inline_richtext",
+          "type": "html",
           "id": "heading",
           "label": "t:sections.global.settings.heading.label",
           "default": "Image slide"
@@ -914,6 +1068,113 @@
           "info": "t:sections.global.settings.heading_tag.info"
         },
         {
+          "type": "select",
+          "id": "heading_font_weight",
+          "label": "Heading font weight",
+          "options": [
+            { "value": "", "label": "Default" },
+            { "value": "300", "label": "Light" },
+            { "value": "400", "label": "Normal" },
+            { "value": "500", "label": "Medium" },
+            { "value": "600", "label": "Semi Bold" },
+            { "value": "700", "label": "Bold" },
+            { "value": "800", "label": "Extra Bold" },
+            { "value": "900", "label": "Black" }
+          ],
+          "default": ""
+        },
+        {
+          "type": "header",
+          "content": "Heading Shadow"
+        },
+        {
+          "type": "color",
+          "id": "heading_shadow_color",
+          "label": "Shadow color"
+        },
+        {
+          "type": "range",
+          "id": "heading_shadow_blur",
+          "label": "Shadow blur",
+          "min": 0,
+          "max": 40,
+          "step": 1,
+          "unit": "px",
+          "default": 10
+        },
+        {
+          "type": "range",
+          "id": "heading_shadow_x",
+          "label": "Shadow X offset",
+          "min": -20,
+          "max": 20,
+          "step": 1,
+          "unit": "px",
+          "default": 0
+        },
+        {
+          "type": "range",
+          "id": "heading_shadow_y",
+          "label": "Shadow Y offset",
+          "min": -20,
+          "max": 20,
+          "step": 1,
+          "unit": "px",
+          "default": 2
+        },
+        {
+          "type": "number",
+          "id": "heading_font_size_mobile",
+          "label": "Heading font size (mobile)",
+          "info": "Leave blank to use default"
+        },
+        {
+          "type": "number",
+          "id": "heading_font_size_tablet",
+          "label": "Heading font size (tablet)",
+          "info": "Leave blank to use default"
+        },
+        {
+          "type": "number",
+          "id": "heading_font_size_laptop",
+          "label": "Heading font size (laptop)",
+          "info": "Leave blank to use default"
+        },
+        {
+          "type": "number",
+          "id": "heading_font_size_desktop",
+          "label": "Heading font size (desktop)",
+          "info": "Leave blank to use default"
+        },
+        {
+          "type": "header",
+          "content": "Subheading Font Size"
+        },
+        {
+          "type": "number",
+          "id": "subheading_font_size_mobile",
+          "label": "Subheading font size (mobile)",
+          "info": "Leave blank to use default"
+        },
+        {
+          "type": "number",
+          "id": "subheading_font_size_tablet",
+          "label": "Subheading font size (tablet)",
+          "info": "Leave blank to use default"
+        },
+        {
+          "type": "number",
+          "id": "subheading_font_size_laptop",
+          "label": "Subheading font size (laptop)",
+          "info": "Leave blank to use default"
+        },
+        {
+          "type": "number",
+          "id": "subheading_font_size_desktop",
+          "label": "Subheading font size (desktop)",
+          "info": "Leave blank to use default"
+        },
+        {
           "type": "text",
           "id": "button_label",
           "label": "t:sections.global.settings.button_label.label",
@@ -967,6 +1228,95 @@
           "id": "button_icon",
           "label": "t:sections.global.settings.button_icon.label",
           "default": false
+        },
+        {
+          "type": "header",
+          "content": "Button Colors"
+        },
+        {
+          "type": "color",
+          "id": "color_button_text",
+          "label": "Button text color",
+          "default": "#171717"
+        },
+        {
+          "type": "color",
+          "id": "color_button_background",
+          "label": "Button background color",
+          "default": "#ffffff"
+        },
+        {
+          "type": "color_background",
+          "id": "color_button_gradient",
+          "label": "Button gradient"
+        },
+        {
+          "type": "header",
+          "content": "Button Hover Colors"
+        },
+        {
+          "type": "color",
+          "id": "color_button_hover_background",
+          "label": "Button hover background"
+        },
+        {
+          "type": "color",
+          "id": "color_button_hover_text",
+          "label": "Button hover text color"
+        },
+        {
+          "type": "header",
+          "content": "Button Typography"
+        },
+        {
+          "type": "range",
+          "id": "btn_font_size",
+          "label": "Font size",
+          "min": 10,
+          "max": 40,
+          "step": 1,
+          "unit": "px",
+          "default": 16
+        },
+        {
+          "type": "number",
+          "id": "btn_font_size_mobile",
+          "label": "Font size (mobile)",
+          "info": "Leave blank to use default"
+        },
+        {
+          "type": "select",
+          "id": "btn_font_weight",
+          "label": "Font weight",
+          "options": [
+            { "value": "300", "label": "Light" },
+            { "value": "400", "label": "Normal" },
+            { "value": "500", "label": "Medium" },
+            { "value": "600", "label": "Semi Bold" },
+            { "value": "700", "label": "Bold" },
+            { "value": "800", "label": "Extra Bold" }
+          ],
+          "default": "400"
+        },
+        {
+          "type": "header",
+          "content": "Centered Text"
+        },
+        {
+          "type": "checkbox",
+          "id": "center_text_enabled",
+          "label": "Show heading centered",
+          "default": false
+        },
+        {
+          "type": "color",
+          "id": "center_heading_color",
+          "label": "Heading color"
+        },
+        {
+          "type": "color",
+          "id": "center_subheading_color",
+          "label": "Subheading color"
         }
       ]
     },
@@ -1096,7 +1446,7 @@
           "content": "t:sections.global.settings.header__heading.content"
         },
         {
-          "type": "inline_richtext",
+          "type": "html",
           "id": "heading",
           "label": "t:sections.global.settings.heading.label",
           "default": "Video slide"
@@ -1171,6 +1521,113 @@
           "info": "t:sections.global.settings.heading_tag.info"
         },
         {
+          "type": "select",
+          "id": "heading_font_weight",
+          "label": "Heading font weight",
+          "options": [
+            { "value": "", "label": "Default" },
+            { "value": "300", "label": "Light" },
+            { "value": "400", "label": "Normal" },
+            { "value": "500", "label": "Medium" },
+            { "value": "600", "label": "Semi Bold" },
+            { "value": "700", "label": "Bold" },
+            { "value": "800", "label": "Extra Bold" },
+            { "value": "900", "label": "Black" }
+          ],
+          "default": ""
+        },
+        {
+          "type": "header",
+          "content": "Heading Shadow"
+        },
+        {
+          "type": "color",
+          "id": "heading_shadow_color",
+          "label": "Shadow color"
+        },
+        {
+          "type": "range",
+          "id": "heading_shadow_blur",
+          "label": "Shadow blur",
+          "min": 0,
+          "max": 40,
+          "step": 1,
+          "unit": "px",
+          "default": 10
+        },
+        {
+          "type": "range",
+          "id": "heading_shadow_x",
+          "label": "Shadow X offset",
+          "min": -20,
+          "max": 20,
+          "step": 1,
+          "unit": "px",
+          "default": 0
+        },
+        {
+          "type": "range",
+          "id": "heading_shadow_y",
+          "label": "Shadow Y offset",
+          "min": -20,
+          "max": 20,
+          "step": 1,
+          "unit": "px",
+          "default": 2
+        },
+        {
+          "type": "number",
+          "id": "heading_font_size_mobile",
+          "label": "Heading font size (mobile)",
+          "info": "Leave blank to use default"
+        },
+        {
+          "type": "number",
+          "id": "heading_font_size_tablet",
+          "label": "Heading font size (tablet)",
+          "info": "Leave blank to use default"
+        },
+        {
+          "type": "number",
+          "id": "heading_font_size_laptop",
+          "label": "Heading font size (laptop)",
+          "info": "Leave blank to use default"
+        },
+        {
+          "type": "number",
+          "id": "heading_font_size_desktop",
+          "label": "Heading font size (desktop)",
+          "info": "Leave blank to use default"
+        },
+        {
+          "type": "header",
+          "content": "Subheading Font Size"
+        },
+        {
+          "type": "number",
+          "id": "subheading_font_size_mobile",
+          "label": "Subheading font size (mobile)",
+          "info": "Leave blank to use default"
+        },
+        {
+          "type": "number",
+          "id": "subheading_font_size_tablet",
+          "label": "Subheading font size (tablet)",
+          "info": "Leave blank to use default"
+        },
+        {
+          "type": "number",
+          "id": "subheading_font_size_laptop",
+          "label": "Subheading font size (laptop)",
+          "info": "Leave blank to use default"
+        },
+        {
+          "type": "number",
+          "id": "subheading_font_size_desktop",
+          "label": "Subheading font size (desktop)",
+          "info": "Leave blank to use default"
+        },
+        {
           "type": "text",
           "id": "button_label",
           "label": "t:sections.global.settings.button_label.label",
@@ -1212,6 +1669,95 @@
           "id": "button_icon",
           "label": "t:sections.global.settings.button_icon.label",
           "default": false
+        },
+        {
+          "type": "header",
+          "content": "Button Colors"
+        },
+        {
+          "type": "color",
+          "id": "color_button_text",
+          "label": "Button text color",
+          "default": "#171717"
+        },
+        {
+          "type": "color",
+          "id": "color_button_background",
+          "label": "Button background color",
+          "default": "#ffffff"
+        },
+        {
+          "type": "color_background",
+          "id": "color_button_gradient",
+          "label": "Button gradient"
+        },
+        {
+          "type": "header",
+          "content": "Button Hover Colors"
+        },
+        {
+          "type": "color",
+          "id": "color_button_hover_background",
+          "label": "Button hover background"
+        },
+        {
+          "type": "color",
+          "id": "color_button_hover_text",
+          "label": "Button hover text color"
+        },
+        {
+          "type": "header",
+          "content": "Button Typography"
+        },
+        {
+          "type": "range",
+          "id": "btn_font_size",
+          "label": "Font size",
+          "min": 10,
+          "max": 40,
+          "step": 1,
+          "unit": "px",
+          "default": 16
+        },
+        {
+          "type": "number",
+          "id": "btn_font_size_mobile",
+          "label": "Font size (mobile)",
+          "info": "Leave blank to use default"
+        },
+        {
+          "type": "select",
+          "id": "btn_font_weight",
+          "label": "Font weight",
+          "options": [
+            { "value": "300", "label": "Light" },
+            { "value": "400", "label": "Normal" },
+            { "value": "500", "label": "Medium" },
+            { "value": "600", "label": "Semi Bold" },
+            { "value": "700", "label": "Bold" },
+            { "value": "800", "label": "Extra Bold" }
+          ],
+          "default": "400"
+        },
+        {
+          "type": "header",
+          "content": "Centered Text"
+        },
+        {
+          "type": "checkbox",
+          "id": "center_text_enabled",
+          "label": "Show heading centered",
+          "default": false
+        },
+        {
+          "type": "color",
+          "id": "center_heading_color",
+          "label": "Heading color"
+        },
+        {
+          "type": "color",
+          "id": "center_subheading_color",
+          "label": "Subheading color"
         }
       ]
     }
